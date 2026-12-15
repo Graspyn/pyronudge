@@ -27,6 +27,9 @@ You need **Node.js 22 or newer** and **git**. Python 3.11+ is optional (texture 
 
 Open **http://127.0.0.1:5173**.
 
+If you use SSH with GitHub, clone with `git clone git@github.com:Graspyn/pyronudge.git` instead. Everything else is the
+same.
+
 `npm run setup` does everything once: installs the packages, downloads Godot 4.7.2 (the engine that plays and renders
 effects, about 75 MB, checksum-checked) when you do not have it, installs its Web export templates, makes a Python
 environment for the texture tools, creates the database and builds the live preview player. It ends with a table of
