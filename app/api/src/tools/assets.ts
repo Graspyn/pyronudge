@@ -66,7 +66,7 @@ export const toAsset = (r: Row): Asset => ({
   createdAt: r.createdAt.toISOString(),
 });
 
-const ACCEPTED_TEXT = 'PNG, JPEG or WebP pictures up to 25 MB, MP4, WebM or MOV videos up to 200 MB, .glb characters up to 40 MB';
+const ACCEPTED_TEXT = 'PNG, JPEG or WebP pictures up to 25 MB, MP4, WebM or MOV videos up to 200 MB, .glb or .fbx characters up to 40 MB';
 
 const unsupported = (fileName: string) =>
   new ApiError(415, 'unsupported_type', `${fileName} is not a supported file. Upload ${ACCEPTED_TEXT}.`);
@@ -244,12 +244,13 @@ export function assetTools(deps: ToolDeps) {
         input.stream.resume(); // let the rest of the request drain
         throw err;
       }
-      const fileName = (input.fileName || 'file').trim().slice(0, 255);
+      let fileName = (input.fileName || 'file').trim().slice(0, 255);
       await mkdir(deps.tmpDir, { recursive: true });
       const tmp = join(deps.tmpDir, `${newId()}.upload`);
       try {
         const received = await receive({ ...input, fileName }, tmp);
-        const { mime, sha256 } = received;
+        const { sha256 } = received;
+        let { mime } = received;
         let { bytes } = received;
         const media = UPLOAD_TYPES[mime].media;
 
@@ -284,6 +285,18 @@ export function assetTools(deps: ToolDeps) {
           // Draco / meshopt meshes are unpacked here: the player cannot decode them (the stored file is the plain one;
           // the duplicate check above still uses the hash of the file as uploaded)
           let glb: Uint8Array = new Uint8Array(await readFile(tmp));
+          // an FBX file is converted to .glb by the engine and stored as one (the name ends in .glb then)
+          if (mime === 'model/fbx') {
+            if (!deps.fbx) {
+              throw new ApiError(503, 'engine_missing', `${fileName}: FBX files are converted by Godot, which is not set up here. Export the model as .glb.`);
+            }
+            const converted = await deps.fbx(Buffer.from(glb), fileName.replace(/\.fbx$/i, ''));
+            glb = new Uint8Array(converted);
+            bytes = converted.byteLength;
+            await writeFile(tmp, converted);
+            mime = 'model/gltf-binary';
+            fileName = fileName.replace(/\.fbx$/i, '') + '.glb';
+          }
           let plain: Uint8Array | null;
           try {
             plain = await decompressGlb(glb);
