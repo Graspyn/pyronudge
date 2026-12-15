@@ -153,8 +153,12 @@ export function Timeline({
       onSelect(id, e.shiftKey ? 'range' : 'toggle');
       return;
     }
-    if (!selection.has(id)) onSelect(id, 'one');
-    if (readOnly) return;
+    const inSelection = selection.has(id);
+    if (!inSelection) onSelect(id, 'one');
+    if (readOnly) {
+      if (inSelection && selection.size > 1) onSelect(id, 'one');
+      return;
+    }
     e.preventDefault();
     e.stopPropagation();
     const layer = graph.layers[index]!;
@@ -172,7 +176,9 @@ export function Timeline({
     const group = `bar:${++gesture}`;
     const target = e.currentTarget as HTMLElement;
     target.setPointerCapture(e.pointerId);
+    let moved = false;
     const move = (ev: PointerEvent) => {
+      if (ev.clientX !== x0) moved = true;
       const dt = ((ev.clientX - x0) / r.width) * axis;
       if (mode === 'move') onBarsMove(groupStarts(origin, index, snapTime(s0 + dt, ev.altKey)), group);
       else onBarChange(index, { life: Math.max(snapTime(l0 + dt, ev.altKey), ev.altKey ? 0.001 : 1 / 60) }, group);
@@ -182,6 +188,8 @@ export function Timeline({
       target.removeEventListener('pointerup', up);
       target.removeEventListener('pointercancel', up);
       onCommit();
+      // a click without a drag on a bar of a multi-selection selects just that bar (a drag moves the whole selection)
+      if (!moved && inSelection && selection.size > 1) onSelect(id, 'one');
     };
     target.addEventListener('pointermove', move);
     target.addEventListener('pointerup', up);
