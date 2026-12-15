@@ -39,14 +39,19 @@ export function newVersionAction(
  * tab comes to the front; says goodbye when the page goes. `onLatest` gets each answer's newest version.
  */
 export function useStudioPresence(state: () => StudioStateInput, onLatest: (latest: StudioReportAnswer['latest']) => void) {
-  const last = useRef<{ key: string | null; at: number; busy: boolean }>({ key: null, at: 0, busy: false });
+  const last = useRef<{ key: string | null; at: number; busy: boolean; pending: Promise<unknown> | null }>({
+    key: null,
+    at: 0,
+    busy: false,
+    pending: null,
+  });
   const tick = useEffectEvent((force = false) => {
     const s = state();
     const key = presenceKey(s);
     const l = last.current;
     if (l.busy || (!force && !shouldReport(l.key, l.at, key, Date.now()))) return;
     l.busy = true;
-    api
+    l.pending = api
       .reportStudio(STUDIO_TAB, s)
       .then((r) => {
         l.key = key;
@@ -59,6 +64,7 @@ export function useStudioPresence(state: () => StudioStateInput, onLatest: (late
       })
       .finally(() => {
         l.busy = false;
+        l.pending = null;
       });
   });
 
@@ -66,7 +72,12 @@ export function useStudioPresence(state: () => StudioStateInput, onLatest: (late
     tick(true);
     const timer = setInterval(() => tick(), CHECK_MS);
     const onVisible = () => tick(true);
-    const bye = () => api.closeStudio(STUDIO_TAB);
+    // A report still on its way could reach the API after the goodbye and mark the tab open again, so the goodbye is
+    // sent once more when that report has landed.
+    const bye = () => {
+      api.closeStudio(STUDIO_TAB);
+      void last.current.pending?.finally(() => api.closeStudio(STUDIO_TAB));
+    };
     document.addEventListener('visibilitychange', onVisible);
     window.addEventListener('pagehide', bye);
     return () => {
