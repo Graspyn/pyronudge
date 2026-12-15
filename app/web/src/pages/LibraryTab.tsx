@@ -1,5 +1,5 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useEffectEvent, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router';
 import { REFERENCE_KINDS, type Asset } from '@fx/shared';
 import { api, errorMessage, uploadAsset } from '../api';
@@ -166,16 +166,18 @@ export function LibraryTab({ projectId, readOnly }: { projectId: string; readOnl
     },
   });
 
+  // an effect event, so a key pressed right after a click acts on the newly selected asset: a listener that is
+  // registered again on each change can still hold the old one until React runs the effect after painting
+  const onKey = useEffectEvent((e: KeyboardEvent) => {
+    if (e.key !== 'Delete' || !selected || readOnly || confirming || isTyping(e.target)) return;
+    if (document.querySelector('dialog[open]')) return;
+    e.preventDefault();
+    setConfirming(selected);
+  });
   useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key !== 'Delete' || !selected || readOnly || confirming || isTyping(e.target)) return;
-      if (document.querySelector('dialog[open]')) return;
-      e.preventDefault();
-      setConfirming(selected);
-    };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [selected, readOnly, confirming]);
+  }, []);
 
   const counts = Object.fromEntries(REFERENCE_KINDS.map((k) => [k, all.filter((a) => a.kind === k).length])) as Record<RefKind, number>;
 
