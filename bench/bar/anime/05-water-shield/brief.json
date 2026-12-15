@@ -1,0 +1,11 @@
+{
+ "brief": "A water shield blooms in front of the caster and blocks a hit",
+ "look": "anime",
+ "changes": [
+  "Brief and timing: the shield bloomed but never blocked anything (no hit, it swelled); now a hit lands on it at 0.38 s with a white glint, a ripple, a droplet burst, and a small shake.",
+  "Anticipation: a few water glints gather where the shield will open.",
+  "Dissipation: bubbles and the circle linger and fade over about half a second."
+ ],
+ "verdict": "better",
+ "note": "It now blocks a hit, as asked. The perf warning after is the script time per frame (cpuMs), which varies from run to run on this machine."
+}

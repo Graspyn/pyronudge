@@ -1,0 +1,11 @@
+{
+ "brief": "A poison nova bursts around the caster and leaves a toxic pool",
+ "look": "semi_real",
+ "changes": [
+  "Timing: it swelled with no hit and was still 73 % on screen at the last frame; now it bursts on the release (a shock ring, a flare, GPU sparks, a gas wave outwards, a shake), and the pool, the gas and the glow fade out before the end (their lives ran past the end of the effect).",
+  "Palette: the whole body was toxic green (97 % saturation); the smoke is greyer now and the flat green pool card and glow under the poison-pool mark are gone, and the green light under it is dimmer, so the green reads as the accent.",
+  "Kept on the target: the brief says around the caster, but the look's main camera frames the target; anchored on the caster it fell out of frame (the side-by-side sheet showed an empty frame)."
+ ],
+ "verdict": "better",
+ "note": "A real burst and a pool that fades out inside the effect; still on the target, not the caster (the camera frames the target)."
+}

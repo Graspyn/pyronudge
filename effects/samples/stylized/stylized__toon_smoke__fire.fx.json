@@ -1,0 +1,91 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "stylized__toon_smoke__fire",
+  "name": "Toon smoke",
+  "style_pack": "stylized-mobile",
+  "target": "mobile",
+  "class": "hero",
+  "role": "strike",
+  "palette": "fire",
+  "seed": 7,
+  "scale": 1.0,
+  "tier": 2,
+  "length": 2.4,
+  "impact": 0.6,
+  "focus": [
+    0.0,
+    0.899999976158142,
+    0.0
+  ],
+  "tags": [
+    "toon_smoke",
+    "stylized"
+  ],
+  "stage": {
+    "performer": {
+      "character": "default:fighter",
+      "animation": "strike_heavy"
+    },
+    "target": {
+      "character": "default:target",
+      "animation": "hit_heavy"
+    },
+    "backdrop": "meadow",
+    "ground": "meadow"
+  },
+  "layers": [
+    {
+      "type": "smoke",
+      "toon": true,
+      "toon_steps": 3,
+      "count": 10,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "radius": 0.3,
+      "spread": 80.0,
+      "speed_min": 1.0,
+      "speed_max": 2.5,
+      "rise": 0.5,
+      "puff_life": 1.5,
+      "size_from": 0.5,
+      "size_to": 1.5,
+      "heat": 1.5,
+      "smoke_sat": 0.2,
+      "color_at": 0.8,
+      "life": 1.8,
+      "anchor": "target:chest",
+      "start_at": "contact",
+      "toon_outline": 0.06
+    },
+    {
+      "type": "smoke",
+      "toon": true,
+      "toon_steps": 2,
+      "emit": "ring",
+      "count": 12,
+      "offset": [
+        0,
+        0.15,
+        0
+      ],
+      "radius": 0.4,
+      "outward": 3.0,
+      "speed_min": 0.0,
+      "speed_max": 0.3,
+      "rise": 0.15,
+      "puff_life": 1.2,
+      "size_from": 0.3,
+      "size_to": 0.9,
+      "color_at": 0.75,
+      "smoke_sat": 0.25,
+      "life": 1.4,
+      "anchor": "target:ground",
+      "start_at": "contact",
+      "toon_outline": 0.06
+    }
+  ]
+}

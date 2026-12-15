@@ -1,0 +1,6 @@
+{
+ "rounds": 4,
+ "forced": false,
+ "eye": "at",
+ "note": "A blue cel ice cage bursts up round the frozen target, holds, charges white and shatters; the crystals' colour comes from ramp_lo_c/ramp_hi_c, which the plan hint now names."
+}

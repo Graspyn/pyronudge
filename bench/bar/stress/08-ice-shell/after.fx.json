@@ -1,0 +1,333 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "08-ice-shell",
+ "name": "ice shell",
+ "style_pack": "realistic",
+ "target": "desktop",
+ "class": "hero",
+ "role": "area",
+ "palette": "frost",
+ "seed": 7,
+ "scale": 1,
+ "tier": 2,
+ "length": 3.0,
+ "impact": 1.65,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [],
+ "layers": [
+  {
+   "type": "light",
+   "life": 3.0
+  },
+  {
+   "type": "mesh",
+   "start": 0.2,
+   "life": 2.6,
+   "shape": "sphere",
+   "segments": 24,
+   "rings": 16,
+   "offset": [
+    0,
+    0.95,
+    0
+   ],
+   "size": [
+    1.0,
+    1.25,
+    1.0
+   ],
+   "grow_from": 0.0,
+   "grow_to": 1.0,
+   "grow_ease": 3.0,
+   "fade_out": 0.05,
+   "ramp_lo": 0.35,
+   "ramp_hi": 0.95,
+   "opacity": 0.75,
+   "material": {
+    "fresnel": {
+     "amount": 1.0,
+     "power": 1.6,
+     "glow": 0.6
+    }
+   },
+   "deform": [
+    {
+     "type": "noise",
+     "amount": 0.07,
+     "freq": 5,
+     "speed": 0
+    },
+    {
+     "type": "shatter",
+     "at": 0.55,
+     "cells": 36,
+     "force": 2.0,
+     "gravity": 7,
+     "vanish": 0.5
+    }
+   ]
+  },
+  {
+   "type": "sparks",
+   "start": 1.65,
+   "life": 0.8,
+   "count": 40,
+   "speed_min": 2,
+   "speed_max": 6,
+   "cone_deg": 180,
+   "gravity": 6,
+   "ramp_lo": 0.7,
+   "ramp_hi": 1.0,
+   "origin": [
+    0,
+    1.0,
+    0
+   ],
+   "origin_radius": 0.5
+  },
+  {
+   "type": "ground_mark",
+   "start": 0.2,
+   "life": 2.8,
+   "mark": "frost",
+   "size": 2.6,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "fade_out": 0.35
+  },
+  {
+   "type": "flare",
+   "start": 1.65,
+   "life": 0.4,
+   "offset": [
+    0,
+    1.0,
+    0
+   ],
+   "size": 2.0
+  },
+  {
+   "type": "shake",
+   "start": 1.65,
+   "life": 0.35,
+   "amplitude": 0.09
+  },
+  {
+   "type": "light",
+   "start": 1.65,
+   "life": 1.2,
+   "offset": [
+    0,
+    1.0,
+    0
+   ],
+   "energy": 4.0,
+   "pop": 0.02,
+   "decay": 0.5,
+   "light_range": 4.5
+  },
+  {
+   "type": "debris",
+   "start": 1.65,
+   "life": 1.2,
+   "count": 14,
+   "ramp_lo": 0.6,
+   "ramp_hi": 1.0
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "darken"
+   ],
+   "mode": 1,
+   "offset": [
+    0,
+    0.01,
+    0
+   ],
+   "size_from": 2.2399999999999998,
+   "size_to": 2.8,
+   "size_ease": 6,
+   "fade_in": 0.03,
+   "fade_out": 0.5,
+   "start": 0.2,
+   "life": 2.7,
+   "opacity": 0.5,
+   "priority": -2,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_ice_mist",
+   "count": 6,
+   "emit": "ring",
+   "offset": [
+    0,
+    0.25,
+    0
+   ],
+   "radius": 0.7,
+   "speed_min": 0.0,
+   "speed_max": 0.3,
+   "outward": 0.8,
+   "drag": 2.0,
+   "rise": 0.0,
+   "puff_life": 1.4400000000000002,
+   "life_jitter": 0.2,
+   "size_from": 1.0,
+   "size_to": 2.0,
+   "size_jitter": 0.3,
+   "fade_in": 0.05,
+   "fade_out": 0.6,
+   "color_at": 0.22,
+   "smoke_sat": 0.3,
+   "motion": 1,
+   "six_way": 1,
+   "emit_time": 0.08,
+   "start": 0.2,
+   "life": 1.6,
+   "opacity": 0.4,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "spark_field",
+   "count": 600,
+   "offset": [
+    0,
+    0.3,
+    0
+   ],
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "spread": 70,
+   "speed_min": 3,
+   "speed_max": 7,
+   "gravity": 9.8,
+   "drag": 1.2,
+   "size": 0.012,
+   "stretch": 6,
+   "heat_from": 0.95,
+   "heat_to": 0.6,
+   "start": 1.65,
+   "life": 0.7,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_dust_burst",
+   "count": 6,
+   "emit": "ring",
+   "offset": [
+    0,
+    0.3,
+    0
+   ],
+   "radius": 0.8,
+   "speed_min": 0.0,
+   "speed_max": 0.3,
+   "outward": 1.3,
+   "drag": 2.0,
+   "rise": 0.15,
+   "puff_life": 1.08,
+   "life_jitter": 0.2,
+   "size_from": 1.0,
+   "size_to": 2.4,
+   "size_jitter": 0.3,
+   "fade_in": 0.05,
+   "fade_out": 0.5,
+   "color_at": 0.1,
+   "smoke_sat": 0.25,
+   "motion": 1,
+   "six_way": 1,
+   "emit_time": 0.08,
+   "start": 1.65,
+   "life": 1.2,
+   "opacity": 0.6,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "embers",
+   "count": 300,
+   "offset": [
+    0,
+    0.6,
+    0
+   ],
+   "extents": [
+    1.6,
+    1.0,
+    1.6
+   ],
+   "gravity": 0.3,
+   "heat_from": 0.95,
+   "heat_to": 0.7,
+   "start": 1.65,
+   "life": 1.3,
+   "anchor": "target:ground",
+   "fade_out": 0.35
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_ice_mist",
+   "count": 6,
+   "emit": "ring",
+   "offset": [
+    0,
+    0.25,
+    0
+   ],
+   "radius": 0.9,
+   "speed_min": 0.0,
+   "speed_max": 0.3,
+   "outward": 2.0,
+   "drag": 2.0,
+   "rise": 0.15,
+   "puff_life": 1.1700000000000002,
+   "life_jitter": 0.2,
+   "size_from": 1.2,
+   "size_to": 2.6,
+   "size_jitter": 0.3,
+   "fade_in": 0.05,
+   "fade_out": 0.6,
+   "color_at": 0.22,
+   "smoke_sat": 0.3,
+   "motion": 1,
+   "six_way": 1,
+   "emit_time": 0.08,
+   "start": 1.65,
+   "life": 1.3,
+   "opacity": 0.5,
+   "anchor": "target:ground"
+  }
+ ],
+ "stage": {
+  "target": {
+   "animation": "hit_heavy",
+   "motions": [
+    {
+     "type": "freeze",
+     "start": 0.6,
+     "end": 1.65
+    },
+    {
+     "type": "knockback",
+     "start": 1.65,
+     "end": 2.2,
+     "distance": 0.8,
+     "height": 0.2
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,282 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "buff_aura__holy__w1_p3_blade__221",
+  "name": "paladin__buff_aura__holy",
+  "style_pack": "stylized-mobile",
+  "target": "mobile",
+  "class": "medium",
+  "palette": "holy",
+  "seed": 221,
+  "scale": 1.0,
+  "tier": 2,
+  "length": 1.55,
+  "impact": 0.0,
+  "focus": [
+    0.0,
+    0.899999976158142,
+    0.0
+  ],
+  "tags": [
+    "buff_aura",
+    "holy",
+    "w1",
+    "p3",
+    "blade",
+    "swirl",
+    "class_medium"
+  ],
+  "layers": [
+    {
+      "type": "sprite",
+      "textures": [
+        "ring_ck"
+      ],
+      "mode": 1,
+      "size_from": 0.0,
+      "size_to": 2.678,
+      "pop": 0.4,
+      "fade_out": 0.3,
+      "random_spin": false,
+      "spin_speed": 1.2,
+      "life": 1.5,
+      "ramp_lo": 0.36
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "disc_ck"
+      ],
+      "mode": 1,
+      "size_to": 2.678,
+      "fade_in": 0.2,
+      "fade_out": 0.4,
+      "life": 1.5,
+      "ramp_lo": 0.3,
+      "ramp_hi": 0.7,
+      "opacity": 0.75
+    },
+    {
+      "type": "shape",
+      "kind": 2,
+      "texture": "band_soft",
+      "radius_from": 0.7725,
+      "radius_to": 0.8755,
+      "width_to": 1.957,
+      "uv_scroll": [
+        0.300000011920929,
+        0.0
+      ],
+      "fade_in": 0.15,
+      "noise_amount": 0.45,
+      "life": 1.4,
+      "additive": true,
+      "ramp_lo": 0.5,
+      "ramp_hi": 0.95,
+      "brightness": 0.6
+    },
+    {
+      "type": "sprite",
+      "mode": 1,
+      "offset": [
+        0.0,
+        0.0199999995529652,
+        0.0
+      ],
+      "size_from": 1.3596,
+      "size_to": 2.266,
+      "size_ease": 4.0,
+      "fade_in": 0.12,
+      "random_spin": false,
+      "life": 1.45,
+      "additive": true,
+      "ramp_lo": 0.6,
+      "ramp_hi": 0.92,
+      "brightness": 0.5
+    },
+    {
+      "type": "shape",
+      "kind": 4,
+      "texture": "band",
+      "radius_from": 0.9785,
+      "radius_to": 0.9785,
+      "width": 0.3,
+      "width_to": 2.163,
+      "uv_scroll": [
+        -0.800000011920929,
+        0.0
+      ],
+      "spin_speed": 4.0,
+      "fade_in": 0.15,
+      "start": 0.05,
+      "life": 1.2,
+      "ramp_lo": 0.69,
+      "cool": 0.15,
+      "toon": true,
+      "outline": 0.25
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "glow_hard"
+      ],
+      "orient": 1,
+      "origin": [
+        0.0,
+        0.200000002980232,
+        0.0
+      ],
+      "origin_radius": 0.7,
+      "cone_deg": 25.0,
+      "speed_min": 0.64,
+      "speed_max": 1.76,
+      "gravity": -0.6,
+      "drag": 1.0,
+      "life_min": 0.6,
+      "size": 0.12,
+      "size_jitter": 0.5,
+      "delay_jitter": 0.2,
+      "start": 0.05,
+      "life": 1.0,
+      "additive": true,
+      "ramp_lo": 0.6
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "feather"
+      ],
+      "orient": 1,
+      "count": 8,
+      "origin": [
+        0.0,
+        0.400000005960464,
+        0.0
+      ],
+      "origin_radius": 0.56,
+      "cone_deg": 75.0,
+      "speed_min": 1.4,
+      "speed_max": 3.0,
+      "gravity": 1.2,
+      "drag": 2.6,
+      "life_min": 0.8,
+      "size": 0.55,
+      "spin_speed": 2.0,
+      "spiral": 1.5,
+      "spiral_radius": 0.25,
+      "start": 0.1,
+      "life": 1.2,
+      "ramp_lo": 0.7
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "count": 5,
+      "offset": [
+        0.0,
+        0.899999976158142,
+        0.0
+      ],
+      "spread": 0.927,
+      "on_ring": true,
+      "size_from": 0.0,
+      "size_to": 0.34,
+      "pop": 0.5,
+      "fade_out": 0.3,
+      "orbit": 3.0,
+      "bob": 0.2,
+      "life": 1.4,
+      "additive": true,
+      "ramp_lo": 0.6
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "offset": [
+        0.0,
+        0.899999976158142,
+        0.0
+      ],
+      "size_from": 0.44496,
+      "size_to": 0.618,
+      "size_ease": 5.0,
+      "fade_out": 0.7,
+      "random_spin": false,
+      "life": 0.09,
+      "additive": true,
+      "ramp_lo": 0.8,
+      "on_top": true,
+      "priority": 1
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "offset": [
+        0.0,
+        0.899999976158142,
+        0.0
+      ],
+      "size_from": 0.6798,
+      "size_to": 1.0506,
+      "size_ease": 5.0,
+      "fade_out": 0.6,
+      "random_spin": false,
+      "life": 0.14,
+      "ramp_lo": 0.6,
+      "ramp_hi": 0.9,
+      "opacity": 0.85
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glint_ck"
+      ],
+      "count": 3,
+      "offset": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "spread": 1.0,
+      "rise": 0.4,
+      "size_from": 0.0,
+      "size_to": 0.42,
+      "pop": 0.6,
+      "size_jitter": 0.35,
+      "fade_out": 0.4,
+      "spin_speed": 1.0,
+      "copy_delay": 0.05,
+      "delay_jitter": 0.06,
+      "start": 0.2,
+      "life": 0.32,
+      "min_tier": 1,
+      "ramp_lo": 0.55
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "darken"
+      ],
+      "mode": 1,
+      "offset": [
+        0.0,
+        0.0020000000949949,
+        0.0
+      ],
+      "size_from": 2.1424,
+      "size_to": 2.9458,
+      "size_ease": 5.0,
+      "fade_in": 0.04,
+      "random_spin": false,
+      "life": 1.3,
+      "opacity": 0.75,
+      "priority": -2
+    }
+  ]
+}

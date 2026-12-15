@@ -1,0 +1,63 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "name": "Heavy swing",
+  "length": 1.1,
+  "impact": 0.4917,
+  "layers": [
+    {
+      "type": "trail",
+      "anchor_follow": "continuous",
+      "width": 0.3,
+      "start": 0.434,
+      "life": 0.091
+    },
+    {
+      "type": "sprite",
+      "anchor": "target:chest",
+      "start_at": "impact",
+      "life": 0.3
+    },
+    {
+      "type": "trail",
+      "anchor": "hand_r"
+    }
+  ],
+  "role": "strike",
+  "stage": {
+    "performer": {
+      "character": "default:fighter",
+      "animation": "strike_heavy",
+      "start": 0,
+      "events": {
+        "contact": 0.4917,
+        "recover": 0.8417,
+        "step_l": 0.55,
+        "step_r": 0.5333,
+        "windup": 0.3917
+      }
+    }
+  },
+  "phases": [
+    {
+      "end": 0.3917,
+      "name": "anticipation",
+      "start": 0
+    },
+    {
+      "end": 0.4917,
+      "name": "strike",
+      "start": 0.3917
+    },
+    {
+      "end": 0.8417,
+      "name": "follow_through",
+      "start": 0.4917
+    },
+    {
+      "end": 1.1,
+      "name": "recovery",
+      "start": 0.8417
+    }
+  ]
+}

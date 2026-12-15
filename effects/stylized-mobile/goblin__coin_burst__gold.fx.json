@@ -1,0 +1,225 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "coin_burst__gold__w0_p0_blade__181",
+  "name": "goblin__coin_burst__gold",
+  "style_pack": "stylized-mobile",
+  "target": "mobile",
+  "class": "light",
+  "palette": "gold",
+  "seed": 181,
+  "scale": 0.85,
+  "tier": 2,
+  "length": 1.0625,
+  "impact": 0.0425,
+  "focus": [
+    0.0,
+    0.699999988079071,
+    0.200000002980232
+  ],
+  "tags": [
+    "coin_burst",
+    "gold",
+    "w0",
+    "p0",
+    "blade",
+    "",
+    "class_light"
+  ],
+  "layers": [
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "offset": [
+        0.0,
+        0.699999988079071,
+        0.200000002980232
+      ],
+      "size_from": 0.5508,
+      "size_to": 0.765,
+      "size_ease": 5.0,
+      "fade_out": 0.7,
+      "random_spin": false,
+      "start": 0.0425,
+      "life": 0.0765,
+      "additive": true,
+      "ramp_lo": 0.8,
+      "on_top": true,
+      "priority": 1
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "offset": [
+        0.0,
+        0.699999988079071,
+        0.200000002980232
+      ],
+      "size_from": 0.8415,
+      "size_to": 1.3005,
+      "size_ease": 5.0,
+      "fade_out": 0.6,
+      "random_spin": false,
+      "start": 0.0425,
+      "life": 0.119,
+      "ramp_lo": 0.6,
+      "ramp_hi": 0.9,
+      "opacity": 0.85,
+      "on_top": true
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "impact0",
+        "impact1"
+      ],
+      "offset": [
+        0.0,
+        0.699999988079071,
+        0.200000002980232
+      ],
+      "size_from": 0.50575,
+      "size_to": 1.7,
+      "pop": 0.35,
+      "fade_out": 0.3,
+      "erosion_to": 0.5,
+      "noise_amount": 0.4,
+      "noise_scale": 1.5,
+      "start": 0.0425,
+      "life": 0.18254,
+      "ramp_lo": 0.44,
+      "ramp_hi": 0.9,
+      "cool": 0.18,
+      "toon": true,
+      "outline": 0.22,
+      "on_top": true
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "ring_ck"
+      ],
+      "mode": 1,
+      "offset": [
+        0.0,
+        0.0,
+        0.200000002980232
+      ],
+      "size_from": 0.45,
+      "size_to": 2.55,
+      "size_ease": 3.0,
+      "fade_out": 0.75,
+      "noise_scale": 2.0,
+      "start": 0.0425,
+      "life": 0.272,
+      "ramp_lo": 0.36,
+      "opacity": 0.85
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "coin_ck"
+      ],
+      "orient": 1,
+      "count": 8,
+      "origin": [
+        0.0,
+        0.300000011920929,
+        0.200000002980232
+      ],
+      "cone_deg": 50.0,
+      "speed_min": 3.5,
+      "speed_max": 6.5,
+      "gravity": 16.0,
+      "drag": 0.3,
+      "bounce": 0.5,
+      "friction": 0.3,
+      "life_min": 0.8,
+      "size": 0.4,
+      "size_jitter": 0.15,
+      "spin_speed": 3.0,
+      "shrink": 0.25,
+      "start": 0.0425,
+      "life": 0.935,
+      "on_top": true
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "spark_ck"
+      ],
+      "count": 6,
+      "origin": [
+        0.0,
+        0.600000023841858,
+        0.200000002980232
+      ],
+      "cone_deg": 80.0,
+      "speed_min": 2.7,
+      "gravity": 11.0,
+      "drag": 2.2,
+      "bounce": 0.3,
+      "life_min": 0.22,
+      "size": 0.2,
+      "stretch": 2.4,
+      "heat_min": 0.55,
+      "start": 0.0425,
+      "life": 0.450854,
+      "additive": true,
+      "ramp_lo": 0.3,
+      "brightness": 1.1,
+      "on_top": true
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glint_ck"
+      ],
+      "offset": [
+        0.0,
+        0.899999976158142,
+        0.200000002980232
+      ],
+      "spread": 1.0,
+      "rise": 0.3,
+      "size_from": 0.0,
+      "size_to": 0.42,
+      "pop": 0.6,
+      "size_jitter": 0.35,
+      "fade_out": 0.4,
+      "spin_speed": 1.0,
+      "copy_delay": 0.05,
+      "delay_jitter": 0.06,
+      "start": 0.1445,
+      "life": 0.272,
+      "min_tier": 1,
+      "ramp_lo": 0.55,
+      "on_top": true
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "darken"
+      ],
+      "mode": 1,
+      "offset": [
+        0.0,
+        0.0020000000949949,
+        0.200000002980232
+      ],
+      "size_from": 2.04,
+      "size_to": 2.805,
+      "size_ease": 5.0,
+      "fade_in": 0.04,
+      "random_spin": false,
+      "start": 0.0425,
+      "life": 0.3825,
+      "opacity": 0.75,
+      "priority": -2
+    }
+  ]
+}

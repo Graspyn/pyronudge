@@ -1,0 +1,11 @@
+{
+ "brief": "An ice shell grows round the target and shatters",
+ "look": "semi_real",
+ "changes": [
+  "Grit: cold lit mist round the growing shell, then a GPU burst of ice glints, a dust ring, drifting frost motes and a mist wave when it shatters.",
+  "Density: from 7 layers and 54 pieces to 13 layers and about 1,000 GPU pieces.",
+  "Timing: the frozen ground and the mist fade out at the end."
+ ],
+ "verdict": "better",
+ "note": "The stress set is all semi-real (realistic pack): the first builds had the hard shapes but little of the look (few layers, no grit, tails that stopped at the last frame). The after builds keep the shapes and add the grit the look asks for."
+}

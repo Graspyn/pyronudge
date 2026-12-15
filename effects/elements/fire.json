@@ -1,0 +1,641 @@
+{
+  "format": "fxelementkit",
+  "version": 1,
+  "element": "fire",
+  "palette": "fire",
+  "title": "Fire: simulated fire, embers, ash and a scorch mark",
+  "words": [
+    "fire",
+    "fiery",
+    "flame*",
+    "burn*",
+    "blaz*",
+    "lava",
+    "inferno",
+    "ember*",
+    "magma",
+    "scorch*",
+    "pyro*",
+    "hot",
+    "feuer*",
+    "flamm*",
+    "brenn*",
+    "glut"
+  ],
+  "signature": [
+    "fire",
+    "flame",
+    "ember",
+    "(^|_)ash(_|$)",
+    "scorch",
+    "explosion",
+    "fb_burst"
+  ],
+  "signature_types": [],
+  "replace": {
+    "shape": {
+      "realistic": "lib_shape_ember",
+      "stylized": "lib_shape_ember_toon"
+    },
+    "puff": {
+      "realistic": "lib_sim_fire_body",
+      "stylized": "lib_sim_fire_body_toon"
+    },
+    "single": {
+      "realistic": "lib_pt_flame_tongue",
+      "stylized": "pt_flame_a"
+    }
+  },
+  "mark": {
+    "ground_mark": {
+      "texture": "lib_pt_scorch",
+      "glow": 1.0,
+      "glow_end": 0,
+      "cool_time": 0.7,
+      "cool_drop": 0.4
+    },
+    "sprite": {
+      "realistic": {
+        "textures": [
+          "lib_pt_scorch"
+        ],
+        "ramp_lo": 0.0,
+        "ramp_hi": 0.6
+      },
+      "stylized": {
+        "textures": [
+          "pt_scorch"
+        ],
+        "ramp_lo": 0.0,
+        "ramp_hi": 0.6
+      }
+    }
+  },
+  "swaps": [
+    {
+      "label": "dust to rolling fire",
+      "textures": [
+        "^lib_sim_dust",
+        "^lib_lit_dust",
+        "^lib_fb_dust",
+        "^lib_pt_dust_cloud$",
+        "^fb_dust_sty"
+      ],
+      "to": {
+        "realistic": "lib_sim_fire_body",
+        "stylized": "lib_sim_fire_body_toon"
+      },
+      "set": {
+        "ramp_lo": 0,
+        "ramp_hi": 0.9
+      }
+    },
+    {
+      "label": "rocks glowing hot",
+      "textures": [
+        "^lib_shape_(rock|debris)",
+        "^lib_pt_rock_chunk$"
+      ],
+      "set": {
+        "heat_min": 0.45,
+        "heat_max": 0.8
+      }
+    },
+    {
+      "label": "3D debris heated",
+      "types": [
+        "debris"
+      ],
+      "set": {
+        "emission": 0.6,
+        "color_at": 0.45
+      }
+    },
+    {
+      "label": "smoke darkened",
+      "types": [
+        "smoke"
+      ],
+      "set": {
+        "color_at": 0.3,
+        "smoke_sat": 0.6
+      }
+    }
+  ],
+  "parts": {
+    "fireball": {
+      "label": "simulated fire",
+      "tag": "flame",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sprite",
+          "grid": [
+            8,
+            8
+          ],
+          "frames": 64,
+          "count": 5,
+          "offset": [
+            0,
+            0.5,
+            0
+          ],
+          "spread": 0.9,
+          "on_ring": true,
+          "outward": 0.9,
+          "rise": 0.4,
+          "size_from": 1.2,
+          "size_to": 2.2,
+          "size_jitter": 0.3,
+          "fade_out": 0.4,
+          "delay_jitter": 0.08,
+          "fb_rate": 0,
+          "start": 0.03,
+          "life": 1.1,
+          "ramp_lo": 0.0,
+          "ramp_hi": 1.0,
+          "opacity": 0.6,
+          "textures": [
+            "lib_sim_fire_body"
+          ],
+          "motion": 1.0
+        },
+        "stylized": {
+          "type": "sprite",
+          "grid": [
+            8,
+            8
+          ],
+          "frames": 64,
+          "count": 5,
+          "offset": [
+            0,
+            0.5,
+            0
+          ],
+          "spread": 0.9,
+          "on_ring": true,
+          "outward": 0.9,
+          "rise": 0.4,
+          "size_from": 1.2,
+          "size_to": 2.2,
+          "size_jitter": 0.3,
+          "fade_out": 0.4,
+          "delay_jitter": 0.08,
+          "fb_rate": 0,
+          "start": 0.03,
+          "life": 1.1,
+          "ramp_lo": 0.0,
+          "ramp_hi": 1.0,
+          "opacity": 0.6,
+          "textures": [
+            "lib_sim_fire_body_toon"
+          ],
+          "toon": true,
+          "outline": 0.22
+        }
+      }
+    },
+    "explosion": {
+      "label": "simulated explosion",
+      "tag": "flame",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sprite",
+          "textures": [
+            "lib_sim_explosion"
+          ],
+          "grid": [
+            8,
+            8
+          ],
+          "frames": 64,
+          "offset": [
+            0,
+            0.9,
+            0
+          ],
+          "size_from": 2.4,
+          "size_to": 3.4,
+          "size_ease": 2,
+          "fade_out": 0.3,
+          "random_spin": false,
+          "fb_rate": 0,
+          "life": 1.3,
+          "ramp_hi": 0.85,
+          "motion": 1.0
+        },
+        "stylized": {
+          "type": "sprite",
+          "textures": [
+            "lib_sim_explosion_toon"
+          ],
+          "grid": [
+            8,
+            8
+          ],
+          "frames": 64,
+          "offset": [
+            0,
+            0.9,
+            0
+          ],
+          "size_from": 2.4,
+          "size_to": 3.4,
+          "size_ease": 2,
+          "fade_out": 0.3,
+          "random_spin": false,
+          "fb_rate": 0,
+          "life": 1.1,
+          "toon": true,
+          "outline": 0.22
+        }
+      }
+    },
+    "cinders": {
+      "label": "low smouldering fire",
+      "tag": "flame",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sprite",
+          "grid": [
+            8,
+            8
+          ],
+          "frames": 64,
+          "count": 3,
+          "offset": [
+            0,
+            0.3,
+            0
+          ],
+          "spread": 0.9,
+          "on_ring": true,
+          "outward": 0.5,
+          "rise": 0.2,
+          "size_from": 0.8,
+          "size_to": 1.5,
+          "size_jitter": 0.3,
+          "fade_out": 0.4,
+          "delay_jitter": 0.08,
+          "fb_rate": 0,
+          "start": 0.03,
+          "life": 1.5,
+          "ramp_lo": 0.0,
+          "ramp_hi": 0.6,
+          "opacity": 0.85,
+          "textures": [
+            "lib_sim_fire_body"
+          ],
+          "motion": 1.0
+        },
+        "stylized": {
+          "type": "sprite",
+          "grid": [
+            8,
+            8
+          ],
+          "frames": 64,
+          "count": 3,
+          "offset": [
+            0,
+            0.3,
+            0
+          ],
+          "spread": 0.9,
+          "on_ring": true,
+          "outward": 0.5,
+          "rise": 0.2,
+          "size_from": 0.8,
+          "size_to": 1.5,
+          "size_jitter": 0.3,
+          "fade_out": 0.4,
+          "delay_jitter": 0.08,
+          "fb_rate": 0,
+          "start": 0.03,
+          "life": 1.5,
+          "ramp_lo": 0.0,
+          "ramp_hi": 0.6,
+          "opacity": 0.85,
+          "textures": [
+            "lib_sim_fire_body_toon"
+          ],
+          "toon": true,
+          "outline": 0.22
+        }
+      }
+    },
+    "embers": {
+      "label": "embers",
+      "tag": "embers",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 30,
+          "origin": [
+            0,
+            0.3,
+            0
+          ],
+          "origin_radius": 1.4,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 25,
+          "speed_min": 0.4,
+          "speed_max": 1.1,
+          "gravity": -0.8,
+          "drag": 0.6,
+          "life_min": 1.0,
+          "size": 0.07,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 1.2,
+          "delay_jitter": 0.3,
+          "heat_min": 0.75,
+          "heat_max": 1.0,
+          "shrink": 0.3,
+          "start": 0.05,
+          "life": 2.0,
+          "textures": [
+            "lib_shape_ember"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "cell_rate": 14
+        },
+        "stylized": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 30,
+          "origin": [
+            0,
+            0.3,
+            0
+          ],
+          "origin_radius": 1.4,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 25,
+          "speed_min": 0.4,
+          "speed_max": 1.1,
+          "gravity": -0.8,
+          "drag": 0.6,
+          "life_min": 1.0,
+          "size": 0.112,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 1.2,
+          "delay_jitter": 0.3,
+          "heat_min": 0.75,
+          "heat_max": 1.0,
+          "shrink": 0.3,
+          "start": 0.05,
+          "life": 2.0,
+          "textures": [
+            "lib_shape_ember_toon"
+          ],
+          "toon": true,
+          "outline": 0.22,
+          "cells": [
+            4,
+            4
+          ],
+          "cell_rate": 14
+        }
+      }
+    },
+    "ash": {
+      "label": "falling ash",
+      "tag": "ash",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 22,
+          "origin": [
+            0,
+            0.3,
+            0
+          ],
+          "origin_radius": 1.2,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 25,
+          "speed_min": 0.4,
+          "speed_max": 1.1,
+          "gravity": -0.4,
+          "drag": 0.6,
+          "life_min": 1.1,
+          "size": 0.08,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 1.2,
+          "delay_jitter": 0.5,
+          "heat_min": 0.1,
+          "heat_max": 0.4,
+          "shrink": 0.3,
+          "start": 0.05,
+          "life": 2.2,
+          "textures": [
+            "lib_shape_ash"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "cell_rate": 10
+        },
+        "stylized": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 22,
+          "origin": [
+            0,
+            0.3,
+            0
+          ],
+          "origin_radius": 1.2,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 25,
+          "speed_min": 0.4,
+          "speed_max": 1.1,
+          "gravity": -0.4,
+          "drag": 0.6,
+          "life_min": 1.1,
+          "size": 0.128,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 1.2,
+          "delay_jitter": 0.5,
+          "heat_min": 0.1,
+          "heat_max": 0.4,
+          "shrink": 0.3,
+          "start": 0.05,
+          "life": 2.2,
+          "textures": [
+            "lib_shape_ash_toon"
+          ],
+          "toon": true,
+          "outline": 0.22,
+          "cells": [
+            4,
+            4
+          ],
+          "cell_rate": 10
+        }
+      }
+    },
+    "smoke": {
+      "label": "rising smoke",
+      "tag": "mist",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sprite",
+          "grid": [
+            8,
+            8
+          ],
+          "frames": 64,
+          "count": 3,
+          "offset": [
+            0,
+            1.2,
+            0
+          ],
+          "spread": 0.9,
+          "on_ring": true,
+          "outward": 0.2,
+          "rise": 0.8,
+          "size_from": 2.0,
+          "size_to": 3.4,
+          "size_jitter": 0.3,
+          "fade_out": 0.4,
+          "delay_jitter": 0.08,
+          "fb_rate": 0,
+          "start": 0.35,
+          "life": 1.6,
+          "ramp_lo": 0.0,
+          "ramp_hi": 0.3,
+          "opacity": 0.55,
+          "textures": [
+            "lib_sim_smoke_puff"
+          ],
+          "motion": 1.0
+        },
+        "stylized": {
+          "type": "sprite",
+          "grid": [
+            8,
+            8
+          ],
+          "frames": 64,
+          "count": 3,
+          "offset": [
+            0,
+            1.2,
+            0
+          ],
+          "spread": 0.9,
+          "on_ring": true,
+          "outward": 0.2,
+          "rise": 0.8,
+          "size_from": 2.0,
+          "size_to": 3.4,
+          "size_jitter": 0.3,
+          "fade_out": 0.4,
+          "delay_jitter": 0.08,
+          "fb_rate": 0,
+          "start": 0.35,
+          "life": 1.6,
+          "ramp_lo": 0.0,
+          "ramp_hi": 0.3,
+          "opacity": 0.55,
+          "textures": [
+            "lib_sim_smoke_puff_toon"
+          ],
+          "toon": true,
+          "outline": 0.22
+        }
+      }
+    },
+    "haze": {
+      "label": "heat haze",
+      "tag": "haze",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "distort",
+          "shape": "ring",
+          "facing": "ground",
+          "offset": [
+            0,
+            0.05,
+            0
+          ],
+          "size": 3,
+          "size_from": 0.3,
+          "grow": 3,
+          "strength": 0.45,
+          "decay": 1.8,
+          "life": 0.4
+        },
+        "stylized": null
+      }
+    }
+  },
+  "light": {
+    "color_at": 0.75,
+    "flicker": 0.3
+  },
+  "sound": {
+    "cues": [
+      "explosion",
+      "embers"
+    ],
+    "words": "fiery, burning, roaring flames"
+  },
+  "directions": {
+    "close": [
+      "fireball",
+      "embers"
+    ],
+    "bold": [
+      "explosion",
+      "fireball",
+      "embers",
+      "ash",
+      "haze"
+    ],
+    "other": {
+      "label": "smouldering",
+      "parts": [
+        "cinders",
+        "smoke",
+        "ash",
+        "embers"
+      ]
+    }
+  }
+}

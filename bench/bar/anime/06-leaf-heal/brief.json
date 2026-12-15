@@ -1,0 +1,11 @@
+{
+ "brief": "A healing bloom of leaves spirals up around the caster",
+ "look": "anime",
+ "changes": [
+  "Palette: the anime nature palette (forest shade, leaf green, lime-gold light, warm white core) in place of the stock one.",
+  "Timing: the bloom now opens at the top with a crisp pop (a big glint and a petal burst) instead of only swelling.",
+  "Dissipation: the circle and the spiral fade out over the last half second instead of dropping at the end."
+ ],
+ "verdict": "even",
+ "note": "The palette and the fade-out changed, but the pop at the top did not register as a hit and the score did not move (8.8 to 8.4; the perf warning is script time, which varies run to run). A stronger, larger bloom would be the next step."
+}

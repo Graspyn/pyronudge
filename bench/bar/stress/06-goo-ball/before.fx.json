@@ -1,0 +1,109 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "06-goo-ball",
+ "name": "goo ball",
+ "style_pack": "realistic",
+ "target": "desktop",
+ "class": "hero",
+ "role": "area",
+ "palette": "nature",
+ "seed": 7,
+ "scale": 1,
+ "tier": 2,
+ "length": 3.0,
+ "impact": 0.35,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [],
+ "layers": [
+  {
+   "type": "light",
+   "life": 3.0
+  },
+  {
+   "type": "blobs",
+   "start": 0.3,
+   "life": 2.6,
+   "mode": "erupt",
+   "count": 12,
+   "offset": [
+    0,
+    0.2,
+    0
+   ],
+   "radius": 0.2,
+   "speed": 4.2,
+   "cone_deg": 45,
+   "gather": [
+    [
+     0,
+     0
+    ],
+    [
+     0.45,
+     0
+    ],
+    [
+     0.85,
+     1
+    ]
+   ],
+   "gather_grow": 1.0,
+   "bumps": 0.03,
+   "ramp_lo": 0.25,
+   "ramp_hi": 0.85,
+   "shrink_out": 0.1
+  },
+  {
+   "type": "ground_mark",
+   "start": 0.3,
+   "life": 2.7,
+   "mark": "scorch",
+   "size": 2.6,
+   "offset": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "type": "shake",
+   "start": 0.35,
+   "life": 0.35,
+   "amplitude": 0.07
+  },
+  {
+   "type": "light",
+   "start": 0.35,
+   "life": 1.2,
+   "offset": [
+    0,
+    0.6,
+    0
+   ],
+   "energy": 3.0,
+   "pop": 0.02,
+   "decay": 0.5,
+   "light_range": 4.5
+  }
+ ],
+ "stage": {
+  "target": {
+   "animation": "hit_heavy",
+   "motions": [
+    {
+     "type": "lift",
+     "start": 0.4,
+     "end": 0.9,
+     "height": 0.5,
+     "ease": 2,
+     "back": 0.5
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,334 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "stylized__heavy_slam",
+  "name": "Heavy ground slam",
+  "style_pack": "stylized-mobile",
+  "target": "mobile",
+  "class": "medium",
+  "role": "strike",
+  "palette": "gold",
+  "seed": 7,
+  "scale": 1,
+  "tier": 2,
+  "length": 1.6,
+  "impact": 0.55,
+  "focus": [
+    0,
+    0.9,
+    0
+  ],
+  "tags": [
+    "heavy_slam",
+    "stylized"
+  ],
+  "stage": {
+    "ground": "calm",
+    "target": {
+      "animation": "hit_heavy",
+      "character": "default:target"
+    },
+    "backdrop": "calm",
+    "performer": {
+      "animation": "strike_heavy",
+      "character": "default:fighter"
+    }
+  },
+  "layers": [
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "size_from": 0.15,
+      "size_to": 1,
+      "size_ease": 0.6,
+      "fade_out": 0.05,
+      "start": 0.05,
+      "life": 0.35,
+      "additive": true,
+      "ramp_lo": 0.6,
+      "on_top": true,
+      "anchor": "weapon_tip",
+      "anchor_follow": "continuous",
+      "start_at": "windup"
+    },
+    {
+      "type": "spark_field",
+      "count": 60,
+      "emit": "point",
+      "offset": [
+        0,
+        0.2,
+        0
+      ],
+      "radius": 0.1,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "spread": 50,
+      "speed_min": 0.5,
+      "speed_max": 1.5,
+      "gravity": 0,
+      "drag": 1.6,
+      "size": 0.025,
+      "stretch": 4,
+      "core": 0.5,
+      "core_width": 0.3,
+      "tail_fade": 1,
+      "heat_from": 0.86,
+      "heat_to": 0.5,
+      "collide": false,
+      "start": 0.05,
+      "life": 0.35,
+      "intensity": 1.4,
+      "anchor": "weapon_tip",
+      "start_at": "windup",
+      "anchor_follow": "continuous"
+    },
+    {
+      "type": "trail",
+      "window": 0.24,
+      "width": 0.16,
+      "texture": "slash_paint",
+      "span_to": "weapon_grip",
+      "span": 0.85,
+      "fill": "sheet",
+      "start": 0.06,
+      "life": 0.28,
+      "ramp_lo": 0.5,
+      "intensity": 2,
+      "anchor": "weapon_tip",
+      "anchor_follow": "continuous",
+      "start_at": "windup"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "darken"
+      ],
+      "mode": 1,
+      "offset": [
+        0,
+        0.01,
+        0
+      ],
+      "size_from": 3.4,
+      "size_to": 4.2,
+      "size_ease": 6,
+      "fade_out": 0.5,
+      "life": 1.4,
+      "opacity": 0.5,
+      "priority": -2,
+      "anchor": "target:ground",
+      "start_at": "contact"
+    },
+    {
+      "type": "ground_mark",
+      "mark": "crack",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "size": 2.8,
+      "grow": 0.25,
+      "fade_out": 0.5,
+      "cool_time": 0.8,
+      "glow": 1.4,
+      "start": 0,
+      "life": 1.5,
+      "anchor": "target:ground",
+      "start_at": "contact"
+    },
+    {
+      "type": "smoke",
+      "texture": "lib_sim_smoke_puff_toon",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "count": 10,
+      "emit": "ring",
+      "offset": [
+        0,
+        0.2,
+        0
+      ],
+      "radius": 0.6,
+      "speed_min": 1.5,
+      "speed_max": 3,
+      "outward": 2.0,
+      "drag": 2.5,
+      "rise": 0.2,
+      "puff_life": 0.8,
+      "life_jitter": 0.3,
+      "size_from": 0.5,
+      "size_to": 1.1,
+      "spin": 0.3,
+      "fade_in": 0.03,
+      "fade_out": 0.5,
+      "color_at": 0.4,
+      "smoke_sat": 0.35,
+      "motion": 1,
+      "toon_steps": 3,
+      "dissolve": 0.5,
+      "start": 0.02,
+      "life": 1.0,
+      "pop_in": 0.1,
+      "pop_ease": "back",
+      "pop_amount": 0.3,
+      "anchor": "target:ground",
+      "start_at": "contact"
+    },
+    {
+      "type": "spark_field",
+      "count": 220,
+      "emit": "ring",
+      "offset": [
+        0,
+        0.2,
+        0
+      ],
+      "radius": 0.4,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "spread": 35,
+      "speed_min": 3,
+      "speed_max": 7,
+      "gravity": 6,
+      "drag": 1.6,
+      "size": 0.025,
+      "stretch": 9,
+      "core": 0.5,
+      "core_width": 0.3,
+      "tail_fade": 1,
+      "heat_from": 0.86,
+      "heat_to": 0.5,
+      "collide": true,
+      "start": 0,
+      "life": 0.8,
+      "intensity": 1.8,
+      "anchor": "target:ground",
+      "start_at": "contact",
+      "outward": 2.5
+    },
+    {
+      "type": "debris",
+      "toon": true,
+      "start_at": "contact",
+      "anchor": "target:ground",
+      "shape": 0,
+      "count": 11,
+      "origin": [
+        0,
+        0.25,
+        0
+      ],
+      "size": 0.34,
+      "size_jitter": 0.45,
+      "speed_min": 4,
+      "speed_max": 7.5,
+      "cone_deg": 50,
+      "gravity": 16,
+      "bounce": 0.45,
+      "tumble": 10,
+      "tint": [
+        0.64,
+        0.62,
+        0.68,
+        1
+      ],
+      "spawn_pop": 0.06,
+      "land_squash": 0.6,
+      "life": 1.05
+    },
+    {
+      "type": "impact_frame",
+      "style": "none",
+      "hitstop": 0.1,
+      "start": 0,
+      "life": 0.12,
+      "start_at": "contact"
+    },
+    {
+      "type": "shake",
+      "amplitude": 0.22,
+      "frequency": 22,
+      "life": 0.34,
+      "start_at": "contact"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "shock_ck"
+      ],
+      "mode": 1,
+      "offset": [
+        0,
+        0.04,
+        0
+      ],
+      "size_from": 0.6,
+      "size_to": 3.6,
+      "size_ease": 5,
+      "fade_out": 0.6,
+      "random_spin": false,
+      "start": 0,
+      "life": 0.38,
+      "ramp_lo": 0.4,
+      "ramp_hi": 0.9,
+      "additive": true,
+      "intensity": 1.2,
+      "pop_in": 0.06,
+      "pop_ease": "back",
+      "pop_amount": 0.35,
+      "anchor": "target:ground",
+      "start_at": "contact"
+    },
+    {
+      "type": "distort",
+      "shape": "ring",
+      "facing": "ground",
+      "offset": [
+        0,
+        0.05,
+        0
+      ],
+      "size": 3.2,
+      "size_from": 0.3,
+      "strength": 0.8,
+      "rim": 0.3,
+      "color_at": 0.7,
+      "start": 0,
+      "life": 0.45,
+      "anchor": "target:ground",
+      "start_at": "contact"
+    },
+    {
+      "type": "light",
+      "offset": [
+        0,
+        0.8,
+        0.3
+      ],
+      "energy": 3,
+      "light_range": 2.4,
+      "color_at": 0.6,
+      "pop": 0.03,
+      "hold": 0.1,
+      "decay": 0.5,
+      "start": 0,
+      "life": 0.7,
+      "follow": true,
+      "anchor": "target:ground",
+      "start_at": "contact"
+    }
+  ]
+}

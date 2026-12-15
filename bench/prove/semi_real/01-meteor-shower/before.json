@@ -1,0 +1,16 @@
+{
+ "rounds": 5,
+ "score": 9.2,
+ "verdict": "at the bar",
+ "criteria": {
+  "shape": 10,
+  "palette": 8.1,
+  "timing": 10,
+  "density": 10,
+  "readability": 7.2,
+  "perf": 10
+ },
+ "eye": "near",
+ "note": "dense lit impacts; falling rocks only read from the side, iso frames too tight to show the fall; the first build kept the exemplar's central blast",
+ "sheet": "before/semi_real_01-meteor-shower.jpg"
+}

@@ -1,0 +1,516 @@
+{
+  "format": "fxelementkit",
+  "version": 1,
+  "element": "arcane",
+  "palette": "arcane",
+  "title": "Arcane: a rune circle, magic wisps, motes and crystals",
+  "words": [
+    "arcane",
+    "magic*",
+    "mystic*",
+    "mana",
+    "rune*",
+    "purple",
+    "violet",
+    "spell*",
+    "sorcer*",
+    "eldritch",
+    "magie",
+    "magisch*",
+    "lila",
+    "zauber*"
+  ],
+  "signature": [
+    "magic_circle",
+    "rune",
+    "circle_arcane"
+  ],
+  "signature_types": [],
+  "replace": {
+    "shape": {
+      "realistic": "lib_shape_wisp",
+      "stylized": "lib_shape_wisp_toon"
+    },
+    "puff": {
+      "realistic": "lib_sim_wisp",
+      "stylized": "lib_sim_wisp_toon"
+    },
+    "single": {
+      "realistic": "lib_spark_star4",
+      "stylized": "sparkle"
+    }
+  },
+  "mark": {
+    "ground_mark": {
+      "texture": "lib_pt_magic_circle",
+      "glow": 1.0,
+      "glow_end": 0.2,
+      "cool_time": 0.8,
+      "spin": 0.6
+    },
+    "sprite": {
+      "realistic": {
+        "textures": [
+          "lib_pt_magic_circle"
+        ],
+        "ramp_lo": 0.5,
+        "ramp_hi": 1.0
+      },
+      "stylized": {
+        "textures": [
+          "pt_circle_arcane_a"
+        ],
+        "ramp_lo": 0.5,
+        "ramp_hi": 1.0
+      }
+    }
+  },
+  "swaps": [
+    {
+      "label": "dust to magic haze",
+      "textures": [
+        "^lib_sim_dust",
+        "^lib_lit_dust",
+        "^lib_fb_dust",
+        "^lib_pt_dust_cloud$",
+        "^fb_dust_sty"
+      ],
+      "set": {
+        "ramp_lo": 0.4,
+        "ramp_hi": 0.8,
+        "opacity": 0.45
+      }
+    },
+    {
+      "label": "3D debris to glassy crystal",
+      "types": [
+        "debris"
+      ],
+      "set": {
+        "color_at": 0.7,
+        "metallic": 0.4,
+        "emission": 0.4
+      }
+    }
+  ],
+  "parts": {
+    "wisps": {
+      "label": "magic wisps",
+      "tag": "wisps",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 12,
+          "origin": [
+            0,
+            0.3,
+            0
+          ],
+          "origin_radius": 0.9,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 25,
+          "speed_min": 0.4,
+          "speed_max": 1.1,
+          "gravity": -0.3,
+          "drag": 0.6,
+          "life_min": 0.9,
+          "size": 0.32,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 1.2,
+          "delay_jitter": 0.6,
+          "heat_min": 0.6,
+          "heat_max": 0.9,
+          "shrink": 0.3,
+          "start": 0.05,
+          "life": 1.8,
+          "spiral": 1.2,
+          "spiral_radius": 0.25,
+          "textures": [
+            "lib_shape_wisp"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "cell_rate": 0
+        },
+        "stylized": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 12,
+          "origin": [
+            0,
+            0.3,
+            0
+          ],
+          "origin_radius": 0.9,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 25,
+          "speed_min": 0.4,
+          "speed_max": 1.1,
+          "gravity": -0.3,
+          "drag": 0.6,
+          "life_min": 0.9,
+          "size": 0.512,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 1.2,
+          "delay_jitter": 0.6,
+          "heat_min": 0.6,
+          "heat_max": 0.9,
+          "shrink": 0.3,
+          "start": 0.05,
+          "life": 1.8,
+          "spiral": 1.2,
+          "spiral_radius": 0.25,
+          "textures": [
+            "lib_shape_wisp_toon"
+          ],
+          "toon": true,
+          "outline": 0.22,
+          "cells": [
+            4,
+            4
+          ],
+          "cell_rate": 0
+        }
+      }
+    },
+    "spiral": {
+      "label": "spiralling wisp trails",
+      "tag": "wisps",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sprite",
+          "grid": [
+            8,
+            8
+          ],
+          "frames": 64,
+          "count": 4,
+          "offset": [
+            0,
+            0.6,
+            0
+          ],
+          "spread": 0.9,
+          "on_ring": true,
+          "outward": 0.3,
+          "rise": 0.6,
+          "size_from": 1.0,
+          "size_to": 1.8,
+          "size_jitter": 0.3,
+          "fade_out": 0.4,
+          "delay_jitter": 0.08,
+          "fb_rate": 0,
+          "start": 0.03,
+          "life": 1.3,
+          "ramp_lo": 0.4,
+          "ramp_hi": 1.0,
+          "opacity": 0.8,
+          "textures": [
+            "lib_sim_wisp"
+          ],
+          "motion": 1.0
+        },
+        "stylized": {
+          "type": "sprite",
+          "grid": [
+            8,
+            8
+          ],
+          "frames": 64,
+          "count": 4,
+          "offset": [
+            0,
+            0.6,
+            0
+          ],
+          "spread": 0.9,
+          "on_ring": true,
+          "outward": 0.3,
+          "rise": 0.6,
+          "size_from": 1.0,
+          "size_to": 1.8,
+          "size_jitter": 0.3,
+          "fade_out": 0.4,
+          "delay_jitter": 0.08,
+          "fb_rate": 0,
+          "start": 0.03,
+          "life": 1.3,
+          "ramp_lo": 0.4,
+          "ramp_hi": 1.0,
+          "opacity": 0.8,
+          "textures": [
+            "lib_sim_wisp_toon"
+          ],
+          "toon": true,
+          "outline": 0.22
+        }
+      }
+    },
+    "runes": {
+      "label": "a spinning rune circle",
+      "tag": "runes",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sprite",
+          "mode": 1,
+          "offset": [
+            0,
+            0.025,
+            0
+          ],
+          "size_from": 1.6,
+          "size_to": 2.6,
+          "size_ease": 3,
+          "fade_in": 0.05,
+          "fade_out": 0.45,
+          "random_spin": false,
+          "spin_speed": 0.8,
+          "life": 1.2,
+          "ramp_lo": 0.5,
+          "ramp_hi": 1.0,
+          "additive": true,
+          "textures": [
+            "lib_pt_magic_circle"
+          ]
+        },
+        "stylized": {
+          "type": "sprite",
+          "mode": 1,
+          "offset": [
+            0,
+            0.025,
+            0
+          ],
+          "size_from": 1.6,
+          "size_to": 2.6,
+          "size_ease": 3,
+          "fade_in": 0.05,
+          "fade_out": 0.45,
+          "random_spin": false,
+          "spin_speed": 0.8,
+          "life": 1.2,
+          "ramp_lo": 0.5,
+          "ramp_hi": 1.0,
+          "additive": true,
+          "textures": [
+            "magic_circle"
+          ]
+        }
+      }
+    },
+    "motes": {
+      "label": "glinting motes",
+      "tag": "glints",
+      "place": "hit",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 10,
+          "origin": [
+            0,
+            0.6,
+            0
+          ],
+          "origin_radius": 0.8,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 90,
+          "speed_min": 0.3,
+          "speed_max": 1.2,
+          "gravity": 0,
+          "drag": 1,
+          "life_min": 0.4,
+          "size": 0.18,
+          "size_jitter": 0.4,
+          "stretch": 1,
+          "spin_speed": 0,
+          "delay_jitter": 0.25,
+          "heat_min": 0.85,
+          "heat_max": 1.0,
+          "shrink": 0.8,
+          "start": 0.02,
+          "life": 0.8,
+          "additive": true,
+          "textures": [
+            "lib_spark_star4"
+          ]
+        },
+        "stylized": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 10,
+          "origin": [
+            0,
+            0.6,
+            0
+          ],
+          "origin_radius": 0.8,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 90,
+          "speed_min": 0.3,
+          "speed_max": 1.2,
+          "gravity": 0,
+          "drag": 1,
+          "life_min": 0.4,
+          "size": 0.24,
+          "size_jitter": 0.4,
+          "stretch": 1,
+          "spin_speed": 0,
+          "delay_jitter": 0.25,
+          "heat_min": 0.85,
+          "heat_max": 1.0,
+          "shrink": 0.8,
+          "start": 0.02,
+          "life": 0.8,
+          "additive": true,
+          "textures": [
+            "sparkle"
+          ]
+        }
+      }
+    },
+    "crystals": {
+      "label": "arcane crystals",
+      "tag": "shards",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "textures": [
+            "lib_shape_crystal"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "orient": 1,
+          "count": 8,
+          "origin": [
+            0,
+            0.4,
+            0
+          ],
+          "origin_radius": 0.4,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 50,
+          "speed_min": 3,
+          "speed_max": 6.5,
+          "gravity": 9,
+          "drag": 0.8,
+          "bounce": 0.25,
+          "friction": 0.5,
+          "life_min": 0.65,
+          "size": 0.18,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 0,
+          "cell_rate": 20,
+          "heat_min": 0.55,
+          "heat_max": 0.9,
+          "shrink": 0.3,
+          "life": 1.3
+        },
+        "stylized": {
+          "type": "sparks",
+          "textures": [
+            "lib_shape_crystal_toon"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "orient": 1,
+          "count": 8,
+          "origin": [
+            0,
+            0.4,
+            0
+          ],
+          "origin_radius": 0.4,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 50,
+          "speed_min": 3,
+          "speed_max": 6.5,
+          "gravity": 9,
+          "drag": 0.8,
+          "bounce": 0.25,
+          "friction": 0.5,
+          "life_min": 0.65,
+          "size": 0.27,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 0,
+          "cell_rate": 20,
+          "heat_min": 0.55,
+          "heat_max": 0.9,
+          "shrink": 0.3,
+          "life": 1.3,
+          "toon": true,
+          "outline": 0.22
+        }
+      }
+    }
+  },
+  "light": {
+    "color_at": 0.75
+  },
+  "sound": {
+    "cues": [
+      "twinkle",
+      "charge"
+    ],
+    "words": "arcane, magical, shimmering"
+  },
+  "directions": {
+    "close": [
+      "wisps",
+      "motes"
+    ],
+    "bold": [
+      "runes",
+      "spiral",
+      "wisps",
+      "motes",
+      "crystals"
+    ],
+    "other": {
+      "label": "rune-bound",
+      "parts": [
+        "runes",
+        "crystals"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "description": "A spinning lightning strike: the character spins and a ring of lightning arcs sweeps around them, ending in a bright burst. Match the motion of the reference video.",
+  "role": "style",
+  "target": "mobile",
+  "references": [
+    {
+      "file": "key.png",
+      "role": "style",
+      "note": "the colours and shapes"
+    }
+  ],
+  "runtimeFiles": [
+    {
+      "file": "spin-strike.mp4",
+      "from": "../../reference/spin-strike.mp4",
+      "role": "motion",
+      "note": "the motion",
+      "preview": "../../reference/spin-strike-sheet.jpg"
+    }
+  ]
+}

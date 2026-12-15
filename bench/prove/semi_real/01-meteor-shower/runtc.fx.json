@@ -1,0 +1,614 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "realistic__projectile",
+ "name": "Meteor shower",
+ "style_pack": "realistic",
+ "target": "desktop",
+ "class": "medium",
+ "role": "area",
+ "palette": "fire",
+ "seed": 7,
+ "scale": 1,
+ "tier": 2,
+ "length": 3,
+ "impact": 0.75,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [
+  "projectile",
+  "realistic"
+ ],
+ "stage": {
+  "ground": "grit",
+  "target": {
+   "animation": "hit_heavy",
+   "character": "default:target"
+  },
+  "backdrop": "grit",
+  "performer": {
+   "animation": "cast",
+   "character": "default:fighter"
+  }
+ },
+ "sounds": [
+  {
+   "bus": "whoosh",
+   "gain": -0.2,
+   "asset": "lib:launch",
+   "start": 0.33
+  },
+  {
+   "bus": "whoosh",
+   "gain": -0.2,
+   "asset": "lib:fly",
+   "start": 0.33
+  },
+  {
+   "bus": "whoosh",
+   "gain": -3.3,
+   "asset": "lib:launch",
+   "pitch": -0.6,
+   "start": 0.6
+  },
+  {
+   "bus": "whoosh",
+   "gain": -3.3,
+   "asset": "lib:fly",
+   "pitch": -0.51,
+   "start": 0.6
+  },
+  {
+   "bus": "sfx",
+   "gain": -1.9,
+   "asset": "lib:rubble",
+   "start": 0.75
+  },
+  {
+   "bus": "impact",
+   "gain": -0.5,
+   "asset": "lib:boom",
+   "start": 0.75
+  },
+  {
+   "bus": "whoosh",
+   "gain": -4.7,
+   "asset": "lib:launch",
+   "pitch": -0.61,
+   "start": 0.8
+  },
+  {
+   "bus": "whoosh",
+   "gain": -4.7,
+   "asset": "lib:fly",
+   "pitch": -0.52,
+   "start": 0.8
+  },
+  {
+   "bus": "whoosh",
+   "gain": -5.8,
+   "asset": "lib:launch",
+   "pitch": -0.55,
+   "start": 1
+  },
+  {
+   "bus": "whoosh",
+   "gain": -5.8,
+   "asset": "lib:fly",
+   "pitch": -0.56,
+   "start": 1
+  }
+ ],
+ "finish": true,
+ "layers": [
+  {
+   "type": "ground_mark",
+   "mark": "molten",
+   "size": 2.8,
+   "grow": 0.2,
+   "fade_out": 0.5,
+   "glow": 1.4,
+   "cool_time": 2,
+   "charred": 0.9,
+   "embers": 0.4,
+   "start": 0.75,
+   "life": 2,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_fire_burst",
+   "count": 3,
+   "emit": "point",
+   "offset": [
+    0,
+    0.4,
+    0
+   ],
+   "radius": 0.3,
+   "speed_min": 0.2,
+   "speed_max": 0.8,
+   "outward": 0.6,
+   "drag": 2,
+   "rise": 0.6,
+   "puff_life": 0.8,
+   "size_from": 1,
+   "size_to": 1.7,
+   "color_at": 0.06,
+   "smoke_sat": 0.4,
+   "motion": 1,
+   "six_way": 1,
+   "sheet_glow": 3.5,
+   "glow_lo": 0.45,
+   "glow_hi": 0.92,
+   "fire": 0.4,
+   "start": 0.75,
+   "life": 0.9,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_fire_loop",
+   "count": 14,
+   "emit": "disc",
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "radius": 1,
+   "emit_time": 0.9,
+   "speed_min": 0,
+   "speed_max": 0,
+   "rise": 0,
+   "puff_life": 1.3,
+   "life_jitter": 0.3,
+   "size_from": 0.9,
+   "size_to": 1.35,
+   "spin": 0,
+   "fade_in": 0.12,
+   "fade_out": 0.4,
+   "color_at": 0.06,
+   "smoke_sat": 0.5,
+   "depth_fade": 0.05,
+   "six_way": 1,
+   "sheet_glow": 3.2,
+   "glow_lo": 0.42,
+   "glow_hi": 0.9,
+   "loop_cycles": 1.6,
+   "fire": 1,
+   "upright": true,
+   "start": 0.77,
+   "life": 1.8,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_smoke_column",
+   "count": 3,
+   "emit": "disc",
+   "offset": [
+    0,
+    0.9,
+    0
+   ],
+   "radius": 0.5,
+   "emit_time": 0.6,
+   "speed_min": 0,
+   "speed_max": 0.2,
+   "rise": 0.6,
+   "puff_life": 1.4,
+   "size_from": 1.2,
+   "size_to": 2.2,
+   "fade_in": 0.2,
+   "fade_out": 0.6,
+   "color_at": 0.03,
+   "smoke_sat": 0.1,
+   "six_way": 1,
+   "loop_cycles": 1,
+   "upright": true,
+   "start": 1.1,
+   "life": 1.8,
+   "opacity": 0.6,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "spark_field",
+   "count": 400,
+   "offset": [
+    0,
+    0.2,
+    0
+   ],
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "spread": 60,
+   "speed_min": 3,
+   "speed_max": 7,
+   "gravity": 8,
+   "drag": 1,
+   "size": 0.016,
+   "stretch": 5,
+   "heat_from": 1,
+   "heat_to": 0.4,
+   "start": 0.75,
+   "life": 1.1,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "embers",
+   "count": 80,
+   "offset": [
+    0,
+    0.4,
+    0
+   ],
+   "radius": 0.9,
+   "start": 0.85,
+   "life": 2.2,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "debris",
+   "count": 9,
+   "origin": [
+    0,
+    0.2,
+    0
+   ],
+   "speed_min": 2.5,
+   "speed_max": 5,
+   "cone_deg": 45,
+   "gravity": 14,
+   "bounce": 0.3,
+   "size": 0.16,
+   "size_jitter": 0.4,
+   "tumble": 8,
+   "color_at": 0.1,
+   "chunk": "rock",
+   "heat": 3,
+   "heat_time": 1.2,
+   "start": 0.75,
+   "life": 1.8,
+   "anchor": "target:ground",
+   "id": "chunks"
+  },
+  {
+   "type": "distort",
+   "shape": "heat",
+   "offset": [
+    0,
+    0.8,
+    0
+   ],
+   "size": 1.6,
+   "height": 1.8,
+   "strength": 0.3,
+   "start": 0.8,
+   "life": 1.8,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "light",
+   "offset": [
+    0,
+    0.7,
+    0.3
+   ],
+   "energy": 1.4,
+   "light_range": 3,
+   "color_at": 0.55,
+   "pop": 0.02,
+   "hold": 0.9,
+   "decay": 0.6,
+   "flicker": 0.35,
+   "start": 0.75,
+   "life": 2,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "flare",
+   "offset": [
+    0,
+    0.4,
+    0
+   ],
+   "size": 1.3,
+   "streak": 2,
+   "pop": 0.02,
+   "decay": 0.08,
+   "start": 0.75,
+   "life": 0.14,
+   "intensity": 1.4,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "shake",
+   "amplitude": 0.12,
+   "frequency": 24,
+   "start": 0.75,
+   "life": 0.3
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_shape_rock"
+   ],
+   "orient": 1,
+   "count": 9,
+   "origin": [
+    -0.9,
+    3.6,
+    -0.5
+   ],
+   "origin_radius": 1.7,
+   "direction": [
+    0.3,
+    -1,
+    0.15
+   ],
+   "cone_deg": 4,
+   "speed_min": 6,
+   "speed_max": 7.5,
+   "gravity": 4,
+   "drag": 0,
+   "bounce": 0,
+   "life_min": 0.9,
+   "size": 0.4,
+   "size_jitter": 0.35,
+   "stretch": 1,
+   "spin_speed": 6,
+   "delay_jitter": 0.75,
+   "heat_min": 0.1,
+   "heat_max": 0.2,
+   "shrink": 0.1,
+   "cells": [
+    4,
+    4
+   ],
+   "cell_rate": 14,
+   "ribbon": 0.35,
+   "ribbon_width": 2.2,
+   "ribbon_texture": "lib_streak_hot",
+   "start": 0.3,
+   "life": 1.5,
+   "intensity": 1.5,
+   "id": "meteors"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_fire_loop",
+   "count": 4,
+   "emit": "disc",
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "radius": 0.28,
+   "emit_time": 0.35,
+   "speed_min": 0,
+   "speed_max": 0,
+   "rise": 0,
+   "puff_life": 1.1,
+   "life_jitter": 0.3,
+   "size_from": 0.65,
+   "size_to": 0.95,
+   "spin": 0,
+   "fade_in": 0.08,
+   "fade_out": 0.4,
+   "color_at": 0.06,
+   "smoke_sat": 0.5,
+   "depth_fade": 0.05,
+   "six_way": 1,
+   "sheet_glow": 3.2,
+   "glow_lo": 0.42,
+   "glow_hi": 0.9,
+   "loop_cycles": 1.5,
+   "fire": 1,
+   "upright": true,
+   "life": 1.4,
+   "spawn_from": "meteors",
+   "spawn_on": "hit",
+   "spawn_max": 6
+  },
+  {
+   "type": "ground_mark",
+   "mark": "char",
+   "size": 1,
+   "grow": 0.1,
+   "fade_out": 0.5,
+   "glow": 1.2,
+   "cool_time": 1.2,
+   "life": 1.5,
+   "spawn_from": "meteors",
+   "spawn_on": "hit",
+   "spawn_max": 6
+  },
+  {
+   "type": "spark_field",
+   "count": 90,
+   "offset": [
+    0,
+    0.1,
+    0
+   ],
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "spread": 65,
+   "speed_min": 2.5,
+   "speed_max": 6,
+   "gravity": 9,
+   "drag": 1,
+   "size": 0.016,
+   "stretch": 5,
+   "heat_from": 1,
+   "heat_to": 0.4,
+   "life": 0.8,
+   "spawn_from": "meteors",
+   "spawn_on": "hit",
+   "spawn_max": 6
+  },
+  {
+   "type": "projectile",
+   "head_texture": "lib_pt_rock_chunk",
+   "head_size": 0.95,
+   "from": [
+    -1.7,
+    4.2,
+    -0.8
+   ],
+   "to": [
+    0,
+    0.15,
+    0
+   ],
+   "arc_height": 0,
+   "trail_len": 14,
+   "trail_width": 0.5541666666666666,
+   "trail_texture": "lib_pt_energy_trail",
+   "head_spin": 4,
+   "halo_size": 0,
+   "body_count": 0,
+   "puff_rate": 70,
+   "puff_life": 0.35,
+   "puff_size": 0.8075,
+   "puff_texture": "lib_pt_flame_tongue",
+   "puff_jitter": 0.1,
+   "puff_rise": 0.4,
+   "puff_spread": 0.25,
+   "puff_heat": [
+    0.85,
+    0.15
+   ],
+   "puff_additive": false,
+   "start": 0.33,
+   "life": 0.42,
+   "ramp_lo": 0,
+   "ramp_hi": 0.62
+  },
+  {
+   "type": "projectile",
+   "head_texture": "lib_pt_rock_chunk",
+   "head_size": 0.65,
+   "from": [
+    -2.3,
+    4,
+    0.2
+   ],
+   "to": [
+    -0.75,
+    0.1,
+    0.75
+   ],
+   "arc_height": 0,
+   "trail_len": 14,
+   "trail_width": 0.37916666666666665,
+   "trail_texture": "lib_pt_energy_trail",
+   "head_spin": 4,
+   "halo_size": 0,
+   "body_count": 0,
+   "puff_rate": 70,
+   "puff_life": 0.35,
+   "puff_size": 0.5525,
+   "puff_texture": "lib_pt_flame_tongue",
+   "puff_jitter": 0.1,
+   "puff_rise": 0.4,
+   "puff_spread": 0.25,
+   "puff_heat": [
+    0.85,
+    0.15
+   ],
+   "puff_additive": false,
+   "start": 0.6,
+   "life": 0.42,
+   "ramp_lo": 0,
+   "ramp_hi": 0.62
+  },
+  {
+   "type": "projectile",
+   "head_texture": "lib_pt_rock_chunk",
+   "head_size": 0.65,
+   "from": [
+    -0.9,
+    4.2,
+    -1.4
+   ],
+   "to": [
+    0.7,
+    0.1,
+    -0.45
+   ],
+   "arc_height": 0,
+   "trail_len": 14,
+   "trail_width": 0.37916666666666665,
+   "trail_texture": "lib_pt_energy_trail",
+   "head_spin": 4,
+   "halo_size": 0,
+   "body_count": 0,
+   "puff_rate": 70,
+   "puff_life": 0.35,
+   "puff_size": 0.5525,
+   "puff_texture": "lib_pt_flame_tongue",
+   "puff_jitter": 0.1,
+   "puff_rise": 0.4,
+   "puff_spread": 0.25,
+   "puff_heat": [
+    0.85,
+    0.15
+   ],
+   "puff_additive": false,
+   "start": 0.8,
+   "life": 0.42,
+   "ramp_lo": 0,
+   "ramp_hi": 0.62
+  },
+  {
+   "type": "projectile",
+   "head_texture": "lib_pt_rock_chunk",
+   "head_size": 0.7,
+   "from": [
+    -1.6,
+    4.1,
+    0.4
+   ],
+   "to": [
+    0.3,
+    0.1,
+    0.95
+   ],
+   "arc_height": 0,
+   "trail_len": 14,
+   "trail_width": 0.40833333333333327,
+   "trail_texture": "lib_pt_energy_trail",
+   "head_spin": 4,
+   "halo_size": 0,
+   "body_count": 0,
+   "puff_rate": 70,
+   "puff_life": 0.35,
+   "puff_size": 0.595,
+   "puff_texture": "lib_pt_flame_tongue",
+   "puff_jitter": 0.1,
+   "puff_rise": 0.4,
+   "puff_spread": 0.25,
+   "puff_heat": [
+    0.85,
+    0.15
+   ],
+   "puff_additive": false,
+   "start": 1,
+   "life": 0.42,
+   "ramp_lo": 0,
+   "ramp_hi": 0.62
+  }
+ ]
+}

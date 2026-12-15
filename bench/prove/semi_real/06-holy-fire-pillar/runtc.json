@@ -1,0 +1,31 @@
+{
+ "effectId": "01a2748d-1fba-770f-b313-ee4038416f3e",
+ "rounds": 5,
+ "forced": false,
+ "eye": "near",
+ "note": "The recipe made wider and taller on a holy circle: a clear column of gold fire from the side. From the iso camera it is still a bright plume over the circle rather than a pillar, the same gap as in 96c.",
+ "exemplar": "realistic__campfire",
+ "recipesReturned": [
+  "fiery_landing",
+  "fire_column"
+ ],
+ "recipesUsed": [
+  "fire_column"
+ ],
+ "calls": {
+  "total": 24,
+  "plan_parts": 1,
+  "get_effect_catalogue": 1,
+  "compose_effect": 1,
+  "use_exemplar": 1,
+  "edits": 5,
+  "get_effect": 5,
+  "update_effect_layers": 3,
+  "set_stage": 1,
+  "render_clip": 3,
+  "check_bar": 3,
+  "auto_sound": 2,
+  "finish_effect": 2,
+  "look_check": 1
+ }
+}

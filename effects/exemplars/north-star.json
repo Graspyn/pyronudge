@@ -1,0 +1,22 @@
+{
+ "format": "fx-north-star",
+ "version": 1,
+ "about": "The north stars of each look (spec 92e): the three effects every new effect of that look is compared with side by side by check_bar. Chosen from the exemplars by their bar score (npm run exemplar-bar) and by eye; the owner's picks on the rating page replace them once a look has enough picks (DATA_DIR/judge/bar.json).",
+ "looks": {
+  "anime": [
+   { "name": "anime__area_fire", "why": "Cel fire tongues in three hard tones with a dark edge burst up round the target with curled ribbons of flame light, petals and sparks, then a cel smoke puff: hand-drawn frames, crisp on the hit and slow to burn down." },
+   { "name": "anime__spin_strike", "why": "Wind as clean teal crescents that wrap the performer, leaves riding the swirl and star glints at the hit: big elegant silhouettes with fine detail at the edges." },
+   { "name": "anime__charge_release", "why": "Ice crystal shards and a glyph circle: a quick gather, a sharp release and shards that hang and fade, in one saturated colour family with a white core." }
+  ],
+  "semi_real": [
+   { "name": "realistic__heavy_slam", "why": "Lit rock chunks that tumble and land with dust, a molten crater decal whose cracks cool, sparks and lit smoke: many layers of grit, dark grounds with a molten accent, a hard hit and a long tail." },
+   { "name": "realistic__area_ice", "why": "Ice shards, cold lit mist and a frost pool: desaturated mass with a cold blue accent that reads from the high isometric camera." },
+   { "name": "realistic__projectile", "why": "A burning shot that ends in a simulated explosion, motion-blurred sparks, embers and lit debris: dense and cheap, dark smoke under a hot orange accent." }
+  ],
+  "stylized": [
+   { "name": "stylized__projectile", "why": "A puffy fire ball that pops in white-yellow, cools to orange and leaves dark toon smoke puffs: chunky 3D volume, bright colour and a snappy pop at the hit." },
+   { "name": "stylized__area_fire", "why": "A field of outlined fire tongues that pop up round a tall flame, hot puffs rolling off into smoke: one idea, readable at phone size from the game camera with few large pieces." },
+   { "name": "stylized__heavy_slam", "why": "Toon rock chunks that pop in, bounce and squash where they land, a low ring of dust puffs rolling out over a crater: bouncy, playful and well inside the mobile budget." }
+  ]
+ }
+}

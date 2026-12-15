@@ -1,0 +1,462 @@
+{
+  "format": "fxelementkit",
+  "version": 1,
+  "element": "toxic",
+  "palette": "toxic",
+  "title": "Toxic: droplets, splats, bubbling and a poison pool",
+  "words": [
+    "toxic",
+    "poison*",
+    "acid*",
+    "venom*",
+    "plague",
+    "miasma",
+    "corrosive",
+    "noxious",
+    "gift*",
+    "säure*",
+    "ätzend*"
+  ],
+  "signature": [
+    "gas",
+    "bubble",
+    "droplet",
+    "splat",
+    "puddle",
+    "pool",
+    "^drop$",
+    "pt_drop"
+  ],
+  "signature_types": [],
+  "replace": {
+    "shape": {
+      "realistic": "lib_shape_droplet",
+      "stylized": "lib_shape_droplet_toon"
+    },
+    "puff": {
+      "realistic": "lib_fb_gas_soft",
+      "stylized": "lib_fb_gas_toon"
+    },
+    "single": {
+      "realistic": "lib_pt_bubble",
+      "stylized": "bubble"
+    }
+  },
+  "mark": {
+    "ground_mark": {
+      "texture": "lib_pt_scorch",
+      "glow": 0.8,
+      "glow_end": 0.2,
+      "cool_time": 1.2,
+      "ramp_lo": 0.3,
+      "ramp_hi": 0.75
+    },
+    "sprite": {
+      "realistic": {
+        "textures": [
+          "pool"
+        ],
+        "ramp_lo": 0.35,
+        "ramp_hi": 0.75
+      },
+      "stylized": {
+        "textures": [
+          "pt_puddle_b"
+        ],
+        "ramp_lo": 0.35,
+        "ramp_hi": 0.75
+      }
+    }
+  },
+  "swaps": [
+    {
+      "label": "dust to poison gas",
+      "textures": [
+        "^lib_sim_dust",
+        "^lib_lit_dust",
+        "^lib_fb_dust",
+        "^lib_pt_dust_cloud$",
+        "^fb_dust_sty"
+      ],
+      "to": {
+        "realistic": "lib_fb_gas_soft",
+        "stylized": "lib_fb_gas_toon"
+      },
+      "set": {
+        "ramp_lo": 0.38,
+        "ramp_hi": 0.8,
+        "opacity": 0.5
+      }
+    },
+    {
+      "label": "smoke to poison gas",
+      "types": [
+        "smoke"
+      ],
+      "set": {
+        "color_at": 0.6,
+        "smoke_sat": 0.9
+      }
+    }
+  ],
+  "parts": {
+    "droplets": {
+      "label": "flying droplets",
+      "tag": "droplets",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "textures": [
+            "lib_shape_droplet"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "orient": 1,
+          "count": 14,
+          "origin": [
+            0,
+            0.4,
+            0
+          ],
+          "origin_radius": 0.4,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 60,
+          "speed_min": 2.5,
+          "speed_max": 6,
+          "gravity": 12,
+          "drag": 0.8,
+          "bounce": 0.25,
+          "friction": 0.5,
+          "life_min": 0.5,
+          "size": 0.1,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 0,
+          "cell_rate": 0,
+          "heat_min": 0.6,
+          "heat_max": 0.9,
+          "shrink": 0.3,
+          "life": 1.0
+        },
+        "stylized": {
+          "type": "sparks",
+          "textures": [
+            "lib_shape_droplet_toon"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "orient": 1,
+          "count": 14,
+          "origin": [
+            0,
+            0.4,
+            0
+          ],
+          "origin_radius": 0.4,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 60,
+          "speed_min": 2.5,
+          "speed_max": 6,
+          "gravity": 12,
+          "drag": 0.8,
+          "bounce": 0.25,
+          "friction": 0.5,
+          "life_min": 0.5,
+          "size": 0.15,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 0,
+          "cell_rate": 0,
+          "heat_min": 0.6,
+          "heat_max": 0.9,
+          "shrink": 0.3,
+          "life": 1.0,
+          "toon": true,
+          "outline": 0.22
+        }
+      }
+    },
+    "splats": {
+      "label": "splats on the ground",
+      "tag": "splats",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "textures": [
+            "lib_shape_splat"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "orient": 1,
+          "count": 6,
+          "origin": [
+            0,
+            0.03,
+            0
+          ],
+          "origin_radius": 1.2,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 5,
+          "speed_min": 0,
+          "speed_max": 0.05,
+          "gravity": 0,
+          "drag": 4,
+          "life_min": 1.2,
+          "size": 0.3,
+          "size_jitter": 0.4,
+          "stretch": 1,
+          "spin_speed": 0,
+          "delay_jitter": 0.3,
+          "heat_min": 0.4,
+          "heat_max": 0.7,
+          "shrink": 0.1,
+          "start": 0.1,
+          "life": 1.8
+        },
+        "stylized": {
+          "type": "sparks",
+          "textures": [
+            "lib_shape_splat_toon"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "orient": 1,
+          "count": 6,
+          "origin": [
+            0,
+            0.03,
+            0
+          ],
+          "origin_radius": 1.2,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 5,
+          "speed_min": 0,
+          "speed_max": 0.05,
+          "gravity": 0,
+          "drag": 4,
+          "life_min": 1.2,
+          "size": 0.45,
+          "size_jitter": 0.4,
+          "stretch": 1,
+          "spin_speed": 0,
+          "delay_jitter": 0.3,
+          "heat_min": 0.4,
+          "heat_max": 0.7,
+          "shrink": 0.1,
+          "start": 0.1,
+          "life": 1.8,
+          "toon": true,
+          "outline": 0.22
+        }
+      }
+    },
+    "bubbles": {
+      "label": "bubbling",
+      "tag": "bubbles",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 10,
+          "origin": [
+            0,
+            0.3,
+            0
+          ],
+          "origin_radius": 1.0,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 25,
+          "speed_min": 0.4,
+          "speed_max": 1.1,
+          "gravity": -0.3,
+          "drag": 0.6,
+          "life_min": 1.0,
+          "size": 0.12,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 1.2,
+          "delay_jitter": 1.0,
+          "heat_min": 0.75,
+          "heat_max": 0.95,
+          "shrink": 0.3,
+          "start": 0.05,
+          "life": 2.0,
+          "textures": [
+            "lib_pt_bubble"
+          ]
+        },
+        "stylized": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 10,
+          "origin": [
+            0,
+            0.3,
+            0
+          ],
+          "origin_radius": 1.0,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 25,
+          "speed_min": 0.4,
+          "speed_max": 1.1,
+          "gravity": -0.3,
+          "drag": 0.6,
+          "life_min": 1.0,
+          "size": 0.192,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 1.2,
+          "delay_jitter": 1.0,
+          "heat_min": 0.75,
+          "heat_max": 0.95,
+          "shrink": 0.3,
+          "start": 0.05,
+          "life": 2.0,
+          "textures": [
+            "bubble"
+          ],
+          "toon": true,
+          "outline": 0.22
+        }
+      }
+    },
+    "gas": {
+      "label": "a lingering gas cloud",
+      "tag": "mist",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sprite",
+          "grid": [
+            8,
+            8
+          ],
+          "frames": 64,
+          "count": 4,
+          "offset": [
+            0,
+            0.5,
+            0
+          ],
+          "spread": 0.9,
+          "on_ring": true,
+          "outward": 0.3,
+          "rise": 0.25,
+          "size_from": 1.4,
+          "size_to": 2.6,
+          "size_jitter": 0.3,
+          "fade_out": 0.4,
+          "delay_jitter": 0.08,
+          "fb_rate": 0,
+          "start": 0.1,
+          "life": 2.2,
+          "ramp_lo": 0.38,
+          "ramp_hi": 0.8,
+          "opacity": 0.5,
+          "textures": [
+            "lib_fb_gas_soft"
+          ],
+          "motion": 1.0
+        },
+        "stylized": {
+          "type": "sprite",
+          "grid": [
+            8,
+            8
+          ],
+          "frames": 64,
+          "count": 4,
+          "offset": [
+            0,
+            0.5,
+            0
+          ],
+          "spread": 0.9,
+          "on_ring": true,
+          "outward": 0.3,
+          "rise": 0.25,
+          "size_from": 1.4,
+          "size_to": 2.6,
+          "size_jitter": 0.3,
+          "fade_out": 0.4,
+          "delay_jitter": 0.08,
+          "fb_rate": 0,
+          "start": 0.1,
+          "life": 2.2,
+          "ramp_lo": 0.38,
+          "ramp_hi": 0.8,
+          "opacity": 0.5,
+          "textures": [
+            "lib_fb_gas_toon"
+          ],
+          "toon": true,
+          "outline": 0.22
+        }
+      }
+    }
+  },
+  "light": {
+    "color_at": 0.6
+  },
+  "sound": {
+    "cues": [
+      "bubbles",
+      "drips"
+    ],
+    "words": "toxic, bubbling acid, wet hiss"
+  },
+  "directions": {
+    "close": [
+      "droplets",
+      "bubbles"
+    ],
+    "bold": [
+      "gas",
+      "droplets",
+      "splats",
+      "bubbles"
+    ],
+    "other": {
+      "label": "acid",
+      "parts": [
+        "splats",
+        "droplets"
+      ]
+    }
+  }
+}

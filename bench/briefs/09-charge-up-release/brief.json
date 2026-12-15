@@ -1,0 +1,12 @@
+{
+  "description": "A charge-up with release: energy gathers into a growing purple orb for about 0.8 seconds, then a forward blast fires from it.",
+  "role": "style",
+  "target": "mobile",
+  "references": [
+    {
+      "file": "key.png",
+      "role": "style",
+      "note": "the colours and shapes"
+    }
+  ]
+}

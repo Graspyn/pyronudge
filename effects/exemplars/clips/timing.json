@@ -1,0 +1,3586 @@
+{
+  "anime__area_fire": {
+    "hash": "1bfaf8c595878e20",
+    "facts": {
+      "step": 0.033,
+      "length": 1.8,
+      "impact": 0.5,
+      "empty": false,
+      "onset": 0.3,
+      "impactFrame": null,
+      "beats": [],
+      "riseFrames": null,
+      "anticipation": {
+        "present": true,
+        "from": 0.3,
+        "seconds": 0.667,
+        "level": 0.98
+      },
+      "peak": {
+        "t": 1,
+        "coverage": 0.292,
+        "light": 0.067,
+        "white": 0.005
+      },
+      "holdS": 1.067,
+      "fadeS": 0.267,
+      "fadeShape": "linear",
+      "endsAt": 1.7,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "anime__area_ice": {
+    "hash": "10ed4ee79d55168b",
+    "facts": {
+      "step": 0.033,
+      "length": 1.8,
+      "impact": 0.5,
+      "empty": false,
+      "onset": 0.233,
+      "impactFrame": 0.533,
+      "beats": [
+        {
+          "t": 0.533,
+          "rise": 0.19
+        },
+        {
+          "t": 0.6,
+          "rise": 0.17
+        },
+        {
+          "t": 0.633,
+          "rise": 0.18
+        }
+      ],
+      "riseFrames": 4,
+      "anticipation": {
+        "present": true,
+        "from": 0.233,
+        "seconds": 0.267,
+        "level": 0.17
+      },
+      "peak": {
+        "t": 1.467,
+        "coverage": 0.313,
+        "light": 0.157,
+        "white": 0.139
+      },
+      "holdS": 1,
+      "fadeS": 0.067,
+      "fadeShape": "linear",
+      "endsAt": 1.733,
+      "atEnd": 0.01,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 1
+    }
+  },
+  "anime__beam": {
+    "hash": "554425f777ac2bfb",
+    "facts": {
+      "step": 0.033,
+      "length": 1.8,
+      "impact": 0.62,
+      "empty": false,
+      "onset": 0.433,
+      "impactFrame": 0.667,
+      "beats": [
+        {
+          "t": 0.667,
+          "rise": 0.28
+        },
+        {
+          "t": 0.7,
+          "rise": 0.22
+        }
+      ],
+      "riseFrames": 3,
+      "anticipation": {
+        "present": true,
+        "from": 0.433,
+        "seconds": 0.2,
+        "level": 0.07
+      },
+      "peak": {
+        "t": 1.2,
+        "coverage": 0.173,
+        "light": 0.05,
+        "white": 0.029
+      },
+      "holdS": 0.733,
+      "fadeS": 0.167,
+      "fadeShape": "linear",
+      "endsAt": 1.6,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "anime__charge_release": {
+    "hash": "fdd1b034ea144ee4",
+    "facts": {
+      "step": 0.033,
+      "length": 1.6,
+      "impact": 0.66,
+      "empty": false,
+      "onset": 0.1,
+      "impactFrame": 0.7,
+      "beats": [
+        {
+          "t": 0.7,
+          "rise": 0.45
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0.1,
+        "seconds": 0.567,
+        "level": 0.32
+      },
+      "peak": {
+        "t": 0.767,
+        "coverage": 0.395,
+        "light": 0.156,
+        "white": 0.105
+      },
+      "holdS": 0.7,
+      "fadeS": 0.1,
+      "fadeShape": "late_drop",
+      "endsAt": 1.6,
+      "atEnd": 0.04,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "anime__dash": {
+    "hash": "5e46295f95164d04",
+    "facts": {
+      "step": 0.033,
+      "length": 0.9,
+      "impact": 0.36,
+      "empty": false,
+      "onset": 0.3,
+      "impactFrame": 0.4,
+      "beats": [
+        {
+          "t": 0.4,
+          "rise": 0.53
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": false,
+        "from": 0.3,
+        "seconds": 0.067,
+        "level": 0.28
+      },
+      "peak": {
+        "t": 0.433,
+        "coverage": 0.376,
+        "light": 0.091,
+        "white": 0.025
+      },
+      "holdS": 0.233,
+      "fadeS": 0.133,
+      "fadeShape": "linear",
+      "endsAt": 0.8,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "anime__heal_aura": {
+    "hash": "8ef762f30c1c15e0",
+    "facts": {
+      "step": 0.033,
+      "length": 1.6,
+      "impact": 0.2,
+      "empty": false,
+      "onset": 0.033,
+      "impactFrame": null,
+      "beats": [],
+      "riseFrames": null,
+      "anticipation": {
+        "present": true,
+        "from": 0.033,
+        "seconds": 0.467,
+        "level": 0.91
+      },
+      "peak": {
+        "t": 0.533,
+        "coverage": 0.302,
+        "light": 0.114,
+        "white": 0.072
+      },
+      "holdS": 1.3,
+      "fadeS": 0.1,
+      "fadeShape": "late_drop",
+      "endsAt": 1.467,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "anime__heavy_slam": {
+    "hash": "9a96174d6d9175b7",
+    "facts": {
+      "step": 0.033,
+      "length": 1.6,
+      "impact": 0.55,
+      "empty": false,
+      "onset": 0.467,
+      "impactFrame": 0.567,
+      "beats": [
+        {
+          "t": 0.467,
+          "rise": 0.23
+        },
+        {
+          "t": 0.567,
+          "rise": 0.53
+        },
+        {
+          "t": 0.6,
+          "rise": 0.29
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": false,
+        "from": 0.467,
+        "seconds": 0.067,
+        "level": 0.23
+      },
+      "peak": {
+        "t": 0.633,
+        "coverage": 0.337,
+        "light": 0.104,
+        "white": 0.055
+      },
+      "holdS": 0.367,
+      "fadeS": 0.333,
+      "fadeShape": "ease_out",
+      "endsAt": 1.533,
+      "atEnd": 0.01,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "anime__light_hit": {
+    "hash": "74bc6211bdd3788d",
+    "facts": {
+      "step": 0.033,
+      "length": 0.9,
+      "impact": 0.35,
+      "empty": false,
+      "onset": 0.3,
+      "impactFrame": 0.3,
+      "beats": [
+        {
+          "t": 0.3,
+          "rise": 0.53
+        },
+        {
+          "t": 0.367,
+          "rise": 0.28
+        }
+      ],
+      "riseFrames": 3,
+      "anticipation": {
+        "present": false,
+        "from": null,
+        "seconds": 0,
+        "level": 0
+      },
+      "peak": {
+        "t": 0.4,
+        "coverage": 0.23,
+        "light": 0.069,
+        "white": 0.022
+      },
+      "holdS": 0.3,
+      "fadeS": 0.1,
+      "fadeShape": "late_drop",
+      "endsAt": 0.767,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "anime__lightning_strike": {
+    "hash": "7179b9ec6d47b4a0",
+    "facts": {
+      "step": 0.033,
+      "length": 1.4,
+      "impact": 0.5,
+      "empty": false,
+      "onset": 0.133,
+      "impactFrame": 0.5,
+      "beats": [
+        {
+          "t": 0.5,
+          "rise": 0.3
+        }
+      ],
+      "riseFrames": 2,
+      "anticipation": {
+        "present": true,
+        "from": 0.133,
+        "seconds": 0.333,
+        "level": 0.35
+      },
+      "peak": {
+        "t": 0.733,
+        "coverage": 0.276,
+        "light": 0.065,
+        "white": 0.044
+      },
+      "holdS": 0.4,
+      "fadeS": 0.267,
+      "fadeShape": "ease_out",
+      "endsAt": 1.233,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "anime__projectile": {
+    "hash": "6b64036d493fca87",
+    "facts": {
+      "step": 0.033,
+      "length": 1.4,
+      "impact": 0.62,
+      "empty": false,
+      "onset": 0.167,
+      "impactFrame": 0.667,
+      "beats": [
+        {
+          "t": 0.633,
+          "rise": 0.18
+        },
+        {
+          "t": 0.667,
+          "rise": 0.46
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0.167,
+        "seconds": 0.467,
+        "level": 0.22
+      },
+      "peak": {
+        "t": 0.7,
+        "coverage": 0.241,
+        "light": 0.064,
+        "white": 0.034
+      },
+      "holdS": 0.167,
+      "fadeS": 0.2,
+      "fadeShape": "ease_out",
+      "endsAt": 1.1,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "anime__shield_block": {
+    "hash": "dfac5f788d00597c",
+    "facts": {
+      "step": 0.033,
+      "length": 1.2,
+      "impact": 0.2,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.233,
+      "beats": [
+        {
+          "t": 0.233,
+          "rise": 0.51
+        },
+        {
+          "t": 0.267,
+          "rise": 0.18
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.2,
+        "level": 0.19
+      },
+      "peak": {
+        "t": 0.333,
+        "coverage": 0.338,
+        "light": 0.061,
+        "white": 0.005
+      },
+      "holdS": 0.433,
+      "fadeS": 0.133,
+      "fadeShape": "linear",
+      "endsAt": 0.867,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "anime__spin_strike": {
+    "hash": "e535f4d332897fea",
+    "facts": {
+      "step": 0.033,
+      "length": 1.5,
+      "impact": 0.45,
+      "empty": false,
+      "onset": 0.3,
+      "impactFrame": 0.5,
+      "beats": [
+        {
+          "t": 0.3,
+          "rise": 0.42
+        },
+        {
+          "t": 0.367,
+          "rise": 0.21
+        },
+        {
+          "t": 0.467,
+          "rise": 0.24
+        },
+        {
+          "t": 0.5,
+          "rise": 0.27
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0.3,
+        "seconds": 0.167,
+        "level": 0.6
+      },
+      "peak": {
+        "t": 0.533,
+        "coverage": 0.435,
+        "light": 0.127,
+        "white": 0.039
+      },
+      "holdS": 0.267,
+      "fadeS": 0.233,
+      "fadeShape": "ease_out",
+      "endsAt": 1.067,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "anime_manga__beam": {
+    "hash": "84d9d6ed5c1a0946",
+    "facts": {
+      "step": 0.033,
+      "length": 1.8,
+      "impact": 0.62,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.633,
+      "beats": [
+        {
+          "t": 0.633,
+          "rise": 0.24
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.6,
+        "level": 0.59
+      },
+      "peak": {
+        "t": 0.8,
+        "coverage": 0.347,
+        "light": 0.021,
+        "white": 0
+      },
+      "holdS": 0.867,
+      "fadeS": 0.267,
+      "fadeShape": "late_drop",
+      "endsAt": 1.8,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "anime_manga__charge_release": {
+    "hash": "9325a882efc341d3",
+    "facts": {
+      "step": 0.033,
+      "length": 1.6,
+      "impact": 1,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 1,
+      "beats": [
+        {
+          "t": 1,
+          "rise": 2.09
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.967,
+        "level": 0.61
+      },
+      "peak": {
+        "t": 1.1,
+        "coverage": 0.424,
+        "light": 0.071,
+        "white": 0.027
+      },
+      "holdS": 0.3,
+      "fadeS": 0.267,
+      "fadeShape": "ease_out",
+      "endsAt": 1.6,
+      "atEnd": 0,
+      "flashFrames": 1,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "anime_manga__dash": {
+    "hash": "769474b5944e2d45",
+    "facts": {
+      "step": 0.033,
+      "length": 0.9,
+      "impact": 0.45,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.1,
+      "beats": [
+        {
+          "t": 0.1,
+          "rise": 0.46
+        },
+        {
+          "t": 0.133,
+          "rise": 0.17
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": false,
+        "from": 0,
+        "seconds": 0.067,
+        "level": 0.31
+      },
+      "peak": {
+        "t": 0.167,
+        "coverage": 0.464,
+        "light": 0.14,
+        "white": 0.077
+      },
+      "holdS": 0.2,
+      "fadeS": 0.567,
+      "fadeShape": "ease_out",
+      "endsAt": 0.9,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "anime_manga__heavy_slam": {
+    "hash": "e2de72e2c66a78b7",
+    "facts": {
+      "step": 0.033,
+      "length": 1.6,
+      "impact": 0.55,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.567,
+      "beats": [
+        {
+          "t": 0.567,
+          "rise": 0.18
+        }
+      ],
+      "riseFrames": 2,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.533,
+        "level": 0.46
+      },
+      "peak": {
+        "t": 0.7,
+        "coverage": 0.551,
+        "light": 0.051,
+        "white": 0
+      },
+      "holdS": 0.767,
+      "fadeS": 0.267,
+      "fadeShape": "late_drop",
+      "endsAt": 1.6,
+      "atEnd": 0.07,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "anime_manga__light_hit": {
+    "hash": "9de14854d63a2ad4",
+    "facts": {
+      "step": 0.033,
+      "length": 0.9,
+      "impact": 0.35,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.333,
+      "beats": [
+        {
+          "t": 0.333,
+          "rise": 0.25
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.3,
+        "level": 0.4
+      },
+      "peak": {
+        "t": 0.433,
+        "coverage": 0.482,
+        "light": 0.085,
+        "white": 0.036
+      },
+      "holdS": 0.267,
+      "fadeS": 0.267,
+      "fadeShape": "ease_out",
+      "endsAt": 0.9,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "anime_manga__lightning_strike": {
+    "hash": "22de89506bc19ee1",
+    "facts": {
+      "step": 0.033,
+      "length": 1.4,
+      "impact": 0.5,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.5,
+      "beats": [
+        {
+          "t": 0.5,
+          "rise": 2.29
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.467,
+        "level": 0.38
+      },
+      "peak": {
+        "t": 0.633,
+        "coverage": 0.424,
+        "light": 0.047,
+        "white": 0.01
+      },
+      "holdS": 0.333,
+      "fadeS": 0.533,
+      "fadeShape": "ease_out",
+      "endsAt": 1.4,
+      "atEnd": 0.01,
+      "flashFrames": 1,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "dark_fantasy__death_dissolve": {
+    "hash": "7c1a3ed04a5323ec",
+    "facts": {
+      "step": 0.033,
+      "length": 2.2,
+      "impact": 0.3,
+      "empty": false,
+      "onset": 0.133,
+      "impactFrame": 0.833,
+      "beats": [
+        {
+          "t": 0.833,
+          "rise": 0.38
+        }
+      ],
+      "riseFrames": 4,
+      "anticipation": {
+        "present": true,
+        "from": 0.133,
+        "seconds": 0.667,
+        "level": 0.19
+      },
+      "peak": {
+        "t": 1.433,
+        "coverage": 0.258,
+        "light": 0.07,
+        "white": 0
+      },
+      "holdS": 0.933,
+      "fadeS": 0.233,
+      "fadeShape": "linear",
+      "endsAt": 2.133,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "dark_fantasy__debuff": {
+    "hash": "e8019f14ca66d914",
+    "facts": {
+      "step": 0.033,
+      "length": 2,
+      "impact": 0.6,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.6,
+      "beats": [
+        {
+          "t": 0.6,
+          "rise": 9
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.567,
+        "level": 0.22
+      },
+      "peak": {
+        "t": 1.167,
+        "coverage": 0.098,
+        "light": 0.029,
+        "white": 0
+      },
+      "holdS": 1.233,
+      "fadeS": 0.133,
+      "fadeShape": "late_drop",
+      "endsAt": 2,
+      "atEnd": 0.03,
+      "flashFrames": 1,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "dark_fantasy__heavy_slam": {
+    "hash": "9d3f32dd2b6a6802",
+    "facts": {
+      "step": 0.033,
+      "length": 2.1,
+      "impact": 0.55,
+      "empty": false,
+      "onset": 0.267,
+      "impactFrame": 0.567,
+      "beats": [
+        {
+          "t": 0.567,
+          "rise": 0.92
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0.267,
+        "seconds": 0.267,
+        "level": 0.16
+      },
+      "peak": {
+        "t": 0.567,
+        "coverage": 0.225,
+        "light": 0.068,
+        "white": 0.003
+      },
+      "holdS": 0.133,
+      "fadeS": 1.267,
+      "fadeShape": "ease_out",
+      "endsAt": 2.1,
+      "atEnd": 0.06,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "dark_fantasy__poison_cloud": {
+    "hash": "d9c5357c15de1964",
+    "facts": {
+      "step": 0.033,
+      "length": 2.8,
+      "impact": 0.95,
+      "empty": false,
+      "onset": 0.8,
+      "impactFrame": null,
+      "beats": [],
+      "riseFrames": null,
+      "anticipation": {
+        "present": true,
+        "from": 0.8,
+        "seconds": 1.7,
+        "level": 1
+      },
+      "peak": {
+        "t": 2.533,
+        "coverage": 0.285,
+        "light": 0.084,
+        "white": 0
+      },
+      "holdS": 2.3,
+      "fadeS": 0,
+      "fadeShape": "none",
+      "endsAt": 2.8,
+      "atEnd": 0.92,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "dark_fantasy__summon": {
+    "hash": "58bf10a9082e921a",
+    "facts": {
+      "step": 0.033,
+      "length": 2.2,
+      "impact": 0.95,
+      "empty": false,
+      "onset": 0.333,
+      "impactFrame": 0.967,
+      "beats": [
+        {
+          "t": 0.967,
+          "rise": 0.65
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0.333,
+        "seconds": 0.6,
+        "level": 0.17
+      },
+      "peak": {
+        "t": 1.1,
+        "coverage": 0.422,
+        "light": 0.198,
+        "white": 0.066
+      },
+      "holdS": 0.633,
+      "fadeS": 0.267,
+      "fadeShape": "linear",
+      "endsAt": 1.967,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "dark_fantasy__weapon_enchant": {
+    "hash": "5a9395f2f989ce56",
+    "facts": {
+      "step": 0.033,
+      "length": 1.9,
+      "impact": 1,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 1,
+      "beats": [
+        {
+          "t": 0.933,
+          "rise": 0.29
+        },
+        {
+          "t": 0.967,
+          "rise": 0.4
+        },
+        {
+          "t": 1,
+          "rise": 2.86
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.967,
+        "level": 0.6
+      },
+      "peak": {
+        "t": 0.967,
+        "coverage": 0.194,
+        "light": 0.087,
+        "white": 0.008
+      },
+      "holdS": 1.267,
+      "fadeS": 0.533,
+      "fadeShape": "ease_out",
+      "endsAt": 1.9,
+      "atEnd": 0.01,
+      "flashFrames": 1,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "painterly__area_fire": {
+    "hash": "d3982e276b4e2cbc",
+    "facts": {
+      "step": 0.033,
+      "length": 1.8,
+      "impact": 0.5,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.5,
+      "beats": [
+        {
+          "t": 0.5,
+          "rise": 2.39
+        },
+        {
+          "t": 0.567,
+          "rise": 0.21
+        }
+      ],
+      "riseFrames": 4,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.467,
+        "level": 0.14
+      },
+      "peak": {
+        "t": 0.8,
+        "coverage": 0.286,
+        "light": 0.023,
+        "white": 0
+      },
+      "holdS": 0.567,
+      "fadeS": 0.7,
+      "fadeShape": "ease_out",
+      "endsAt": 1.8,
+      "atEnd": 0.07,
+      "flashFrames": 1,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "painterly__campfire": {
+    "hash": "55d1ee5228ff3725",
+    "facts": {
+      "step": 0.033,
+      "length": 2.4,
+      "impact": 0,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": null,
+      "beats": [],
+      "riseFrames": null,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 1.267,
+        "level": 0.99
+      },
+      "peak": {
+        "t": 1.3,
+        "coverage": 0.172,
+        "light": 0.025,
+        "white": 0
+      },
+      "holdS": 2.167,
+      "fadeS": 0.533,
+      "fadeShape": "linear",
+      "endsAt": 2.4,
+      "atEnd": 0.22,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "painterly__heal_aura": {
+    "hash": "b29516e9167af042",
+    "facts": {
+      "step": 0.033,
+      "length": 1.6,
+      "impact": 0.2,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": null,
+      "beats": [],
+      "riseFrames": null,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.3,
+        "level": 0.89
+      },
+      "peak": {
+        "t": 0.333,
+        "coverage": 0.369,
+        "light": 0.114,
+        "white": 0.018
+      },
+      "holdS": 1.033,
+      "fadeS": 0.433,
+      "fadeShape": "linear",
+      "endsAt": 1.567,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "painterly__projectile": {
+    "hash": "b56faad848e0d461",
+    "facts": {
+      "step": 0.033,
+      "length": 1.4,
+      "impact": 0.5,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.5,
+      "beats": [
+        {
+          "t": 0.5,
+          "rise": 4.31
+        },
+        {
+          "t": 0.567,
+          "rise": 0.23
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.467,
+        "level": 0.5
+      },
+      "peak": {
+        "t": 0.6,
+        "coverage": 0.139,
+        "light": 0.047,
+        "white": 0.015
+      },
+      "holdS": 0.767,
+      "fadeS": 0.433,
+      "fadeShape": "linear",
+      "endsAt": 1.4,
+      "atEnd": 0.14,
+      "flashFrames": 1,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "painterly__summon": {
+    "hash": "3695b48d508f4bbd",
+    "facts": {
+      "step": 0.033,
+      "length": 2.2,
+      "impact": 0.95,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.967,
+      "beats": [
+        {
+          "t": 0.967,
+          "rise": 0.28
+        },
+        {
+          "t": 1,
+          "rise": 0.26
+        }
+      ],
+      "riseFrames": 2,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.933,
+        "level": 0.19
+      },
+      "peak": {
+        "t": 1.133,
+        "coverage": 0.236,
+        "light": 0.097,
+        "white": 0
+      },
+      "holdS": 0.667,
+      "fadeS": 0.333,
+      "fadeShape": "ease_out",
+      "endsAt": 2.133,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "painterly__waterfall_mist": {
+    "hash": "92bb4a47264d2a90",
+    "facts": {
+      "step": 0.033,
+      "length": 2.4,
+      "impact": 0,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": null,
+      "beats": [],
+      "riseFrames": null,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.833,
+        "level": 0.97
+      },
+      "peak": {
+        "t": 0.867,
+        "coverage": 0.222,
+        "light": 0.049,
+        "white": 0
+      },
+      "holdS": 2.1,
+      "fadeS": 0.3,
+      "fadeShape": "late_drop",
+      "endsAt": 2.4,
+      "atEnd": 0.07,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "pixel__area_ice": {
+    "hash": "e84a800d67c1a32a",
+    "facts": {
+      "step": 0.033,
+      "length": 1.8,
+      "impact": 0.5,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.5,
+      "beats": [
+        {
+          "t": 0.5,
+          "rise": 1.17
+        }
+      ],
+      "riseFrames": 3,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.467,
+        "level": 0.32
+      },
+      "peak": {
+        "t": 1.4,
+        "coverage": 0.323,
+        "light": 0.125,
+        "white": 0.111
+      },
+      "holdS": 0.933,
+      "fadeS": 0.333,
+      "fadeShape": "ease_out",
+      "endsAt": 1.8,
+      "atEnd": 0.04,
+      "flashFrames": 1,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "pixel__death_dissolve": {
+    "hash": "8c84bdf5a1c8445b",
+    "facts": {
+      "step": 0.033,
+      "length": 2.2,
+      "impact": 0.3,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": null,
+      "beats": [],
+      "riseFrames": null,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 1.2,
+        "level": 0.98
+      },
+      "peak": {
+        "t": 1.233,
+        "coverage": 0.34,
+        "light": 0.018,
+        "white": 0
+      },
+      "holdS": 1.967,
+      "fadeS": 0.2,
+      "fadeShape": "late_drop",
+      "endsAt": 2.2,
+      "atEnd": 0.01,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "pixel__light_hit": {
+    "hash": "897cdc7a8f978457",
+    "facts": {
+      "step": 0.033,
+      "length": 0.9,
+      "impact": 0.35,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.333,
+      "beats": [
+        {
+          "t": 0.3,
+          "rise": 0.18
+        },
+        {
+          "t": 0.333,
+          "rise": 0.27
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.3,
+        "level": 0.43
+      },
+      "peak": {
+        "t": 0.433,
+        "coverage": 0.495,
+        "light": 0.12,
+        "white": 0.073
+      },
+      "holdS": 0.233,
+      "fadeS": 0.3,
+      "fadeShape": "ease_out",
+      "endsAt": 0.9,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "pixel__pickup": {
+    "hash": "c2f9f43d3c1aec51",
+    "facts": {
+      "step": 0.033,
+      "length": 1.6,
+      "impact": 0.55,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": null,
+      "beats": [],
+      "riseFrames": null,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.633,
+        "level": 0.88
+      },
+      "peak": {
+        "t": 0.667,
+        "coverage": 0.23,
+        "light": 0.045,
+        "white": 0.009
+      },
+      "holdS": 1.433,
+      "fadeS": 0.133,
+      "fadeShape": "late_drop",
+      "endsAt": 1.6,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "pixel__projectile": {
+    "hash": "6d2bb618bd738636",
+    "facts": {
+      "step": 0.033,
+      "length": 1.4,
+      "impact": 0.5,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.5,
+      "beats": [
+        {
+          "t": 0.5,
+          "rise": 2.06
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.467,
+        "level": 0.72
+      },
+      "peak": {
+        "t": 0.6,
+        "coverage": 0.235,
+        "light": 0.057,
+        "white": 0.018
+      },
+      "holdS": 0.733,
+      "fadeS": 0.167,
+      "fadeShape": "late_drop",
+      "endsAt": 1.4,
+      "atEnd": 0.02,
+      "flashFrames": 1,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "pixel__torch": {
+    "hash": "8ad9157af0ce630f",
+    "facts": {
+      "step": 0.033,
+      "length": 2.4,
+      "impact": 0,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": null,
+      "beats": [],
+      "riseFrames": null,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 1.1,
+        "level": 1
+      },
+      "peak": {
+        "t": 1.133,
+        "coverage": 0.222,
+        "light": 0.026,
+        "white": 0
+      },
+      "holdS": 2.2,
+      "fadeS": 0.2,
+      "fadeShape": "late_drop",
+      "endsAt": 2.4,
+      "atEnd": 0.03,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__area_fire": {
+    "hash": "513025a62f491673",
+    "facts": {
+      "step": 0.033,
+      "length": 2.6,
+      "impact": 0.5,
+      "empty": false,
+      "onset": 0.533,
+      "impactFrame": 0.533,
+      "beats": [
+        {
+          "t": 0.533,
+          "rise": 0.84
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": false,
+        "from": null,
+        "seconds": 0,
+        "level": 0
+      },
+      "peak": {
+        "t": 0.6,
+        "coverage": 0.412,
+        "light": 0.164,
+        "white": 0.017
+      },
+      "holdS": 1,
+      "fadeS": 0.567,
+      "fadeShape": "linear",
+      "endsAt": 2.267,
+      "atEnd": 0.01,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__area_ice": {
+    "hash": "ecbcef9496b26f01",
+    "facts": {
+      "step": 0.033,
+      "length": 2.4,
+      "impact": 0.5,
+      "empty": false,
+      "onset": 0.533,
+      "impactFrame": 0.533,
+      "beats": [
+        {
+          "t": 0.533,
+          "rise": 0.61
+        },
+        {
+          "t": 0.567,
+          "rise": 0.18
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": false,
+        "from": null,
+        "seconds": 0,
+        "level": 0
+      },
+      "peak": {
+        "t": 1.1,
+        "coverage": 0.367,
+        "light": 0.15,
+        "white": 0
+      },
+      "holdS": 1.267,
+      "fadeS": 0.333,
+      "fadeShape": "linear",
+      "endsAt": 2.233,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__beam": {
+    "hash": "222e7389f9470a14",
+    "facts": {
+      "step": 0.033,
+      "length": 1.8,
+      "impact": 0.62,
+      "empty": false,
+      "onset": 0.033,
+      "impactFrame": 0.7,
+      "beats": [
+        {
+          "t": 0.667,
+          "rise": 0.2
+        },
+        {
+          "t": 0.7,
+          "rise": 0.62
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0.033,
+        "seconds": 0.633,
+        "level": 0.18
+      },
+      "peak": {
+        "t": 0.7,
+        "coverage": 0.235,
+        "light": 0.07,
+        "white": 0.004
+      },
+      "holdS": 0.833,
+      "fadeS": 0.167,
+      "fadeShape": "late_drop",
+      "endsAt": 1.767,
+      "atEnd": 0.01,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__buff": {
+    "hash": "a6a1874f34bfb90d",
+    "facts": {
+      "step": 0.033,
+      "length": 1.9,
+      "impact": 0.35,
+      "empty": false,
+      "onset": 0.367,
+      "impactFrame": 0.367,
+      "beats": [
+        {
+          "t": 0.367,
+          "rise": 0.71
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": false,
+        "from": null,
+        "seconds": 0,
+        "level": 0
+      },
+      "peak": {
+        "t": 0.467,
+        "coverage": 0.373,
+        "light": 0.14,
+        "white": 0.001
+      },
+      "holdS": 0.9,
+      "fadeS": 0.467,
+      "fadeShape": "linear",
+      "endsAt": 1.767,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__campfire": {
+    "hash": "16feed64f23c5fd8",
+    "facts": {
+      "step": 0.033,
+      "length": 2.4,
+      "impact": 0,
+      "empty": false,
+      "onset": 0.033,
+      "impactFrame": 0.033,
+      "beats": [
+        {
+          "t": 0.033,
+          "rise": 0.49
+        }
+      ],
+      "riseFrames": 3,
+      "anticipation": {
+        "present": false,
+        "from": null,
+        "seconds": 0,
+        "level": 0
+      },
+      "peak": {
+        "t": 1.567,
+        "coverage": 0.47,
+        "light": 0.124,
+        "white": 0
+      },
+      "holdS": 2.667,
+      "fadeS": 0,
+      "fadeShape": "late_drop",
+      "endsAt": 2.4,
+      "atEnd": 0.62,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__charge_release": {
+    "hash": "6627d184513342b7",
+    "facts": {
+      "step": 0.033,
+      "length": 2,
+      "impact": 1,
+      "empty": false,
+      "onset": 0.067,
+      "impactFrame": 1.033,
+      "beats": [
+        {
+          "t": 0.9,
+          "rise": 0.26
+        },
+        {
+          "t": 1.033,
+          "rise": 0.54
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0.067,
+        "seconds": 0.933,
+        "level": 0.7
+      },
+      "peak": {
+        "t": 1.067,
+        "coverage": 0.196,
+        "light": 0.054,
+        "white": 0
+      },
+      "holdS": 0.367,
+      "fadeS": 0.033,
+      "fadeShape": "late_drop",
+      "endsAt": 1.467,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__dash": {
+    "hash": "3f8c72e63673d0e4",
+    "facts": {
+      "step": 0.033,
+      "length": 1.4,
+      "impact": 0.45,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.4,
+      "beats": [
+        {
+          "t": 0.067,
+          "rise": 0.17
+        },
+        {
+          "t": 0.1,
+          "rise": 0.17
+        },
+        {
+          "t": 0.4,
+          "rise": 0.46
+        },
+        {
+          "t": 0.467,
+          "rise": 0.34
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.367,
+        "level": 0.44
+      },
+      "peak": {
+        "t": 0.467,
+        "coverage": 0.228,
+        "light": 0.074,
+        "white": 0.003
+      },
+      "holdS": 0.367,
+      "fadeS": 0.633,
+      "fadeShape": "ease_out",
+      "endsAt": 1.4,
+      "atEnd": 0.09,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__death_dissolve": {
+    "hash": "def4cc455d20ac06",
+    "facts": {
+      "step": 0.033,
+      "length": 2.2,
+      "impact": 0.3,
+      "empty": false,
+      "onset": 0.333,
+      "impactFrame": 0.833,
+      "beats": [
+        {
+          "t": 0.833,
+          "rise": 0.43
+        }
+      ],
+      "riseFrames": 5,
+      "anticipation": {
+        "present": true,
+        "from": 0.333,
+        "seconds": 0.467,
+        "level": 0.12
+      },
+      "peak": {
+        "t": 1.467,
+        "coverage": 0.258,
+        "light": 0.04,
+        "white": 0
+      },
+      "holdS": 0.933,
+      "fadeS": 0.233,
+      "fadeShape": "linear",
+      "endsAt": 2,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__debuff": {
+    "hash": "8ef2ac6c14b2974a",
+    "facts": {
+      "step": 0.033,
+      "length": 2,
+      "impact": 0.6,
+      "empty": false,
+      "onset": 0.6,
+      "impactFrame": 0.6,
+      "beats": [
+        {
+          "t": 0.6,
+          "rise": 5.66
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": false,
+        "from": null,
+        "seconds": 0,
+        "level": 0.01
+      },
+      "peak": {
+        "t": 1.1,
+        "coverage": 0.148,
+        "light": 0.038,
+        "white": 0
+      },
+      "holdS": 1,
+      "fadeS": 0.3,
+      "fadeShape": "ease_out",
+      "endsAt": 1.9,
+      "atEnd": 0,
+      "flashFrames": 1,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__heal_aura": {
+    "hash": "5bd8cf35b7873aa1",
+    "facts": {
+      "step": 0.033,
+      "length": 1.6,
+      "impact": 0.3,
+      "empty": false,
+      "onset": 0.067,
+      "impactFrame": null,
+      "beats": [],
+      "riseFrames": null,
+      "anticipation": {
+        "present": true,
+        "from": 0.067,
+        "seconds": 0.667,
+        "level": 0.96
+      },
+      "peak": {
+        "t": 0.767,
+        "coverage": 0.325,
+        "light": 0.181,
+        "white": 0.002
+      },
+      "holdS": 1.1,
+      "fadeS": 0.2,
+      "fadeShape": "linear",
+      "endsAt": 1.5,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__heavy_slam": {
+    "hash": "6a62a8aa0cb557b3",
+    "facts": {
+      "step": 0.033,
+      "length": 2.1,
+      "impact": 0.55,
+      "empty": false,
+      "onset": 0.3,
+      "impactFrame": 0.567,
+      "beats": [
+        {
+          "t": 0.567,
+          "rise": 0.82
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0.3,
+        "seconds": 0.233,
+        "level": 0.09
+      },
+      "peak": {
+        "t": 0.667,
+        "coverage": 0.347,
+        "light": 0.151,
+        "white": 0.007
+      },
+      "holdS": 0.967,
+      "fadeS": 0.533,
+      "fadeShape": "linear",
+      "endsAt": 2.1,
+      "atEnd": 0.06,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__landing": {
+    "hash": "d867e2081ef2e937",
+    "facts": {
+      "step": 0.033,
+      "length": 1.9,
+      "impact": 0.3,
+      "empty": false,
+      "onset": 0.3,
+      "impactFrame": 0.8,
+      "beats": [
+        {
+          "t": 0.8,
+          "rise": 2.83
+        },
+        {
+          "t": 0.867,
+          "rise": 0.18
+        }
+      ],
+      "riseFrames": 4,
+      "anticipation": {
+        "present": true,
+        "from": 0.3,
+        "seconds": 0.467,
+        "level": 0.27
+      },
+      "peak": {
+        "t": 1.333,
+        "coverage": 0.239,
+        "light": 0.048,
+        "white": 0
+      },
+      "holdS": 0.8,
+      "fadeS": 0.133,
+      "fadeShape": "linear",
+      "endsAt": 1.767,
+      "atEnd": 0,
+      "flashFrames": 1,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__light_hit": {
+    "hash": "fc7e736aa44cb6f4",
+    "facts": {
+      "step": 0.033,
+      "length": 1.4,
+      "impact": 0.35,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.367,
+      "beats": [
+        {
+          "t": 0.3,
+          "rise": 0.24
+        },
+        {
+          "t": 0.367,
+          "rise": 0.51
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.333,
+        "level": 0.4
+      },
+      "peak": {
+        "t": 0.433,
+        "coverage": 0.301,
+        "light": 0.127,
+        "white": 0.015
+      },
+      "holdS": 0.5,
+      "fadeS": 0.433,
+      "fadeShape": "linear",
+      "endsAt": 1.4,
+      "atEnd": 0.05,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__lightning_strike": {
+    "hash": "ab8e66e5941a66db",
+    "facts": {
+      "step": 0.033,
+      "length": 2,
+      "impact": 0.5,
+      "empty": false,
+      "onset": 0.5,
+      "impactFrame": 0.5,
+      "beats": [
+        {
+          "t": 0.5,
+          "rise": 0.76
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": false,
+        "from": null,
+        "seconds": 0,
+        "level": 0
+      },
+      "peak": {
+        "t": 0.667,
+        "coverage": 0.509,
+        "light": 0.176,
+        "white": 0.028
+      },
+      "holdS": 0.4,
+      "fadeS": 0.1,
+      "fadeShape": "late_drop",
+      "endsAt": 1.133,
+      "atEnd": 0.01,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__pickup": {
+    "hash": "4fb1550f46e24945",
+    "facts": {
+      "step": 0.033,
+      "length": 1.6,
+      "impact": 0.55,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.567,
+      "beats": [
+        {
+          "t": 0.033,
+          "rise": 0.62
+        },
+        {
+          "t": 0.567,
+          "rise": 0.47
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.533,
+        "level": 0.89
+      },
+      "peak": {
+        "t": 0.667,
+        "coverage": 0.105,
+        "light": 0.036,
+        "white": 0
+      },
+      "holdS": 0.3,
+      "fadeS": 0.2,
+      "fadeShape": "linear",
+      "endsAt": 1.067,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__poison_cloud": {
+    "hash": "f9443038d4b36afc",
+    "facts": {
+      "step": 0.033,
+      "length": 2.8,
+      "impact": 0.95,
+      "empty": false,
+      "onset": 0.9,
+      "impactFrame": null,
+      "beats": [],
+      "riseFrames": null,
+      "anticipation": {
+        "present": true,
+        "from": 0.9,
+        "seconds": 1.433,
+        "level": 1
+      },
+      "peak": {
+        "t": 2.367,
+        "coverage": 0.354,
+        "light": 0.099,
+        "white": 0
+      },
+      "holdS": 2.2,
+      "fadeS": 0,
+      "fadeShape": "late_drop",
+      "endsAt": 2.8,
+      "atEnd": 0.81,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__portal": {
+    "hash": "2ef9fe31e3187887",
+    "facts": {
+      "step": 0.033,
+      "length": 2.4,
+      "impact": 0.4,
+      "empty": false,
+      "onset": 0.3,
+      "impactFrame": 0.3,
+      "beats": [
+        {
+          "t": 0.3,
+          "rise": 1.64
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": false,
+        "from": null,
+        "seconds": 0,
+        "level": 0
+      },
+      "peak": {
+        "t": 1.267,
+        "coverage": 0.468,
+        "light": 0.174,
+        "white": 0.01
+      },
+      "holdS": 1.667,
+      "fadeS": 0.267,
+      "fadeShape": "late_drop",
+      "endsAt": 2.267,
+      "atEnd": 0,
+      "flashFrames": 1,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__projectile": {
+    "hash": "d286f2cfd286d811",
+    "facts": {
+      "step": 0.033,
+      "length": 2,
+      "impact": 0.45,
+      "empty": false,
+      "onset": 0.033,
+      "impactFrame": 0.467,
+      "beats": [
+        {
+          "t": 0.033,
+          "rise": 0.7
+        },
+        {
+          "t": 0.467,
+          "rise": 0.22
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0.033,
+        "seconds": 0.4,
+        "level": 0.83
+      },
+      "peak": {
+        "t": 0.533,
+        "coverage": 0.288,
+        "light": 0.094,
+        "white": 0
+      },
+      "holdS": 0.7,
+      "fadeS": 0.4,
+      "fadeShape": "linear",
+      "endsAt": 1.667,
+      "atEnd": 0.01,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__shield_block": {
+    "hash": "2d97b585a22ca628",
+    "facts": {
+      "step": 0.033,
+      "length": 1.5,
+      "impact": 0.35,
+      "empty": false,
+      "onset": 0.2,
+      "impactFrame": 0.2,
+      "beats": [
+        {
+          "t": 0.2,
+          "rise": 2.36
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": false,
+        "from": null,
+        "seconds": 0,
+        "level": 0.01
+      },
+      "peak": {
+        "t": 0.367,
+        "coverage": 0.424,
+        "light": 0.168,
+        "white": 0.005
+      },
+      "holdS": 0.4,
+      "fadeS": 0.3,
+      "fadeShape": "ease_out",
+      "endsAt": 0.9,
+      "atEnd": 0,
+      "flashFrames": 1,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__spin_strike": {
+    "hash": "3414e6253df91125",
+    "facts": {
+      "step": 0.033,
+      "length": 3,
+      "impact": 0.6,
+      "empty": false,
+      "onset": 0.133,
+      "impactFrame": 0.6,
+      "beats": [
+        {
+          "t": 0.6,
+          "rise": 0.54
+        },
+        {
+          "t": 1.133,
+          "rise": 0.21
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0.133,
+        "seconds": 0.433,
+        "level": 0.35
+      },
+      "peak": {
+        "t": 0.967,
+        "coverage": 0.693,
+        "light": 0.384,
+        "white": 0.06
+      },
+      "holdS": 0.833,
+      "fadeS": 0.567,
+      "fadeShape": "linear",
+      "endsAt": 2.5,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 21,
+      "burnFrames": 0
+    }
+  },
+  "realistic__summon": {
+    "hash": "31271a71b7af637a",
+    "facts": {
+      "step": 0.033,
+      "length": 2.2,
+      "impact": 0.95,
+      "empty": false,
+      "onset": 0.333,
+      "impactFrame": 0.967,
+      "beats": [
+        {
+          "t": 0.967,
+          "rise": 0.53
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0.333,
+        "seconds": 0.6,
+        "level": 0.21
+      },
+      "peak": {
+        "t": 1.267,
+        "coverage": 0.406,
+        "light": 0.227,
+        "white": 0.058
+      },
+      "holdS": 0.867,
+      "fadeS": 0.2,
+      "fadeShape": "late_drop",
+      "endsAt": 2.167,
+      "atEnd": 0.01,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__torch": {
+    "hash": "7c892d55dcc6acdd",
+    "facts": {
+      "step": 0.033,
+      "length": 2.4,
+      "impact": 0,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.033,
+      "beats": [
+        {
+          "t": 0.033,
+          "rise": 0.27
+        }
+      ],
+      "riseFrames": 6,
+      "anticipation": {
+        "present": false,
+        "from": null,
+        "seconds": 0,
+        "level": 0
+      },
+      "peak": {
+        "t": 1.567,
+        "coverage": 0.179,
+        "light": 0.056,
+        "white": 0
+      },
+      "holdS": 2.333,
+      "fadeS": 0.333,
+      "fadeShape": "linear",
+      "endsAt": 2.4,
+      "atEnd": 0.26,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__waterfall_mist": {
+    "hash": "2f24f118267dea44",
+    "facts": {
+      "step": 0.033,
+      "length": 2.4,
+      "impact": 0,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.033,
+      "beats": [
+        {
+          "t": 0.033,
+          "rise": 0.19
+        }
+      ],
+      "riseFrames": 15,
+      "anticipation": {
+        "present": false,
+        "from": null,
+        "seconds": 0,
+        "level": 0
+      },
+      "peak": {
+        "t": 2.133,
+        "coverage": 0.426,
+        "light": 0.181,
+        "white": 0
+      },
+      "holdS": 2.667,
+      "fadeS": 0,
+      "fadeShape": "none",
+      "endsAt": 2.4,
+      "atEnd": 1,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "realistic__weapon_enchant": {
+    "hash": "7eaa4cf2e873c284",
+    "facts": {
+      "step": 0.033,
+      "length": 1.9,
+      "impact": 1,
+      "empty": false,
+      "onset": 0.333,
+      "impactFrame": 1,
+      "beats": [
+        {
+          "t": 0.333,
+          "rise": 0.25
+        },
+        {
+          "t": 0.933,
+          "rise": 0.29
+        },
+        {
+          "t": 0.967,
+          "rise": 0.39
+        },
+        {
+          "t": 1,
+          "rise": 2.75
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0.333,
+        "seconds": 0.633,
+        "level": 0.61
+      },
+      "peak": {
+        "t": 0.967,
+        "coverage": 0.192,
+        "light": 0.097,
+        "white": 0.008
+      },
+      "holdS": 1.333,
+      "fadeS": 0.133,
+      "fadeShape": "late_drop",
+      "endsAt": 1.8,
+      "atEnd": 0,
+      "flashFrames": 1,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "scifi_hologram__beam": {
+    "hash": "723f9e5cf49e3e06",
+    "facts": {
+      "step": 0.033,
+      "length": 1.8,
+      "impact": 0.62,
+      "empty": false,
+      "onset": 0.633,
+      "impactFrame": 0.7,
+      "beats": [
+        {
+          "t": 0.667,
+          "rise": 0.18
+        },
+        {
+          "t": 0.7,
+          "rise": 0.66
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": false,
+        "from": 0.633,
+        "seconds": 0.033,
+        "level": 0.16
+      },
+      "peak": {
+        "t": 0.7,
+        "coverage": 0.15,
+        "light": 0.067,
+        "white": 0
+      },
+      "holdS": 0.767,
+      "fadeS": 0.067,
+      "fadeShape": "late_drop",
+      "endsAt": 1.667,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "scifi_hologram__dash": {
+    "hash": "0c867876ad044620",
+    "facts": {
+      "step": 0.033,
+      "length": 1.4,
+      "impact": 0.45,
+      "empty": false,
+      "onset": 0.1,
+      "impactFrame": 0.1,
+      "beats": [
+        {
+          "t": 0.1,
+          "rise": 0.44
+        },
+        {
+          "t": 0.133,
+          "rise": 0.28
+        }
+      ],
+      "riseFrames": 2,
+      "anticipation": {
+        "present": false,
+        "from": null,
+        "seconds": 0,
+        "level": 0.01
+      },
+      "peak": {
+        "t": 0.2,
+        "coverage": 0.43,
+        "light": 0.265,
+        "white": 0
+      },
+      "holdS": 0.2,
+      "fadeS": 0.433,
+      "fadeShape": "ease_out",
+      "endsAt": 0.867,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "scifi_hologram__pickup": {
+    "hash": "975eb52610ba0935",
+    "facts": {
+      "step": 0.033,
+      "length": 1.6,
+      "impact": 0.55,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.6,
+      "beats": [
+        {
+          "t": 0.033,
+          "rise": 0.59
+        },
+        {
+          "t": 0.433,
+          "rise": 0.19
+        },
+        {
+          "t": 0.6,
+          "rise": 0.17
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.567,
+        "level": 1
+      },
+      "peak": {
+        "t": 0.433,
+        "coverage": 0.065,
+        "light": 0.024,
+        "white": 0
+      },
+      "holdS": 0.5,
+      "fadeS": 0.733,
+      "fadeShape": "ease_out",
+      "endsAt": 1.533,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "scifi_hologram__portal": {
+    "hash": "afc8867051c122fa",
+    "facts": {
+      "step": 0.033,
+      "length": 2.4,
+      "impact": 0.4,
+      "empty": false,
+      "onset": 0.3,
+      "impactFrame": 0.3,
+      "beats": [
+        {
+          "t": 0.3,
+          "rise": 2
+        },
+        {
+          "t": 0.767,
+          "rise": 0.19
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": false,
+        "from": null,
+        "seconds": 0,
+        "level": 0.01
+      },
+      "peak": {
+        "t": 0.433,
+        "coverage": 0.316,
+        "light": 0.129,
+        "white": 0
+      },
+      "holdS": 1.767,
+      "fadeS": 0.2,
+      "fadeShape": "late_drop",
+      "endsAt": 2.267,
+      "atEnd": 0,
+      "flashFrames": 1,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "scifi_hologram__shield_block": {
+    "hash": "84c6c266bb951ffc",
+    "facts": {
+      "step": 0.033,
+      "length": 1.5,
+      "impact": 0.35,
+      "empty": false,
+      "onset": 0.2,
+      "impactFrame": 0.433,
+      "beats": [
+        {
+          "t": 0.2,
+          "rise": 2.8
+        },
+        {
+          "t": 0.267,
+          "rise": 0.17
+        },
+        {
+          "t": 0.433,
+          "rise": 0.2
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0.2,
+        "seconds": 0.2,
+        "level": 0.98
+      },
+      "peak": {
+        "t": 0.433,
+        "coverage": 0.301,
+        "light": 0.13,
+        "white": 0
+      },
+      "holdS": 0.167,
+      "fadeS": 0.3,
+      "fadeShape": "ease_out",
+      "endsAt": 1.033,
+      "atEnd": 0,
+      "flashFrames": 1,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "scifi_hologram__summon": {
+    "hash": "31ae2f5c798305c6",
+    "facts": {
+      "step": 0.033,
+      "length": 2.2,
+      "impact": 0.95,
+      "empty": false,
+      "onset": 0.333,
+      "impactFrame": 0.967,
+      "beats": [
+        {
+          "t": 0.967,
+          "rise": 0.42
+        },
+        {
+          "t": 1.033,
+          "rise": 0.17
+        },
+        {
+          "t": 1.1,
+          "rise": 0.28
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0.333,
+        "seconds": 0.6,
+        "level": 0.2
+      },
+      "peak": {
+        "t": 1.267,
+        "coverage": 0.372,
+        "light": 0.198,
+        "white": 0
+      },
+      "holdS": 0.767,
+      "fadeS": 0.167,
+      "fadeShape": "late_drop",
+      "endsAt": 1.933,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "stylized__area_fire": {
+    "hash": "f03309c4dfcf3621",
+    "facts": {
+      "step": 0.033,
+      "length": 1.8,
+      "impact": 0.5,
+      "empty": false,
+      "onset": 0.533,
+      "impactFrame": 0.533,
+      "beats": [
+        {
+          "t": 0.533,
+          "rise": 0.26
+        },
+        {
+          "t": 0.567,
+          "rise": 0.19
+        }
+      ],
+      "riseFrames": 5,
+      "anticipation": {
+        "present": false,
+        "from": null,
+        "seconds": 0,
+        "level": 0.03
+      },
+      "peak": {
+        "t": 1,
+        "coverage": 0.173,
+        "light": 0.022,
+        "white": 0
+      },
+      "holdS": 0.8,
+      "fadeS": 0.2,
+      "fadeShape": "linear",
+      "endsAt": 1.8,
+      "atEnd": 0.03,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "stylized__area_ice": {
+    "hash": "05756cbcb41543c4",
+    "facts": {
+      "step": 0.033,
+      "length": 1.8,
+      "impact": 0.5,
+      "empty": false,
+      "onset": 0.533,
+      "impactFrame": 0.533,
+      "beats": [
+        {
+          "t": 0.533,
+          "rise": 0.27
+        },
+        {
+          "t": 0.567,
+          "rise": 0.17
+        }
+      ],
+      "riseFrames": 5,
+      "anticipation": {
+        "present": false,
+        "from": null,
+        "seconds": 0,
+        "level": 0.02
+      },
+      "peak": {
+        "t": 1.4,
+        "coverage": 0.275,
+        "light": 0.133,
+        "white": 0.128
+      },
+      "holdS": 0.9,
+      "fadeS": 0.067,
+      "fadeShape": "ease_out",
+      "endsAt": 1.8,
+      "atEnd": 0.02,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 1
+    }
+  },
+  "stylized__beam": {
+    "hash": "8282262bf6c50d21",
+    "facts": {
+      "step": 0.033,
+      "length": 1.8,
+      "impact": 0.62,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.7,
+      "beats": [
+        {
+          "t": 0.667,
+          "rise": 0.21
+        },
+        {
+          "t": 0.7,
+          "rise": 0.33
+        },
+        {
+          "t": 0.733,
+          "rise": 0.17
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.667,
+        "level": 0.24
+      },
+      "peak": {
+        "t": 1.167,
+        "coverage": 0.099,
+        "light": 0.025,
+        "white": 0.013
+      },
+      "holdS": 0.767,
+      "fadeS": 0.133,
+      "fadeShape": "linear",
+      "endsAt": 1.7,
+      "atEnd": 0.02,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "stylized__buff": {
+    "hash": "dfa3aef84a28a9a6",
+    "facts": {
+      "step": 0.033,
+      "length": 1.9,
+      "impact": 0.35,
+      "empty": false,
+      "onset": 0.1,
+      "impactFrame": 0.4,
+      "beats": [
+        {
+          "t": 0.4,
+          "rise": 0.25
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0.1,
+        "seconds": 0.267,
+        "level": 0.33
+      },
+      "peak": {
+        "t": 0.6,
+        "coverage": 0.296,
+        "light": 0.075,
+        "white": 0.014
+      },
+      "holdS": 1.133,
+      "fadeS": 0.267,
+      "fadeShape": "late_drop",
+      "endsAt": 1.867,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "stylized__campfire": {
+    "hash": "56be42a2e993a426",
+    "facts": {
+      "step": 0.033,
+      "length": 2.4,
+      "impact": 0,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.033,
+      "beats": [
+        {
+          "t": 0.033,
+          "rise": 0.24
+        }
+      ],
+      "riseFrames": 4,
+      "anticipation": {
+        "present": false,
+        "from": null,
+        "seconds": 0,
+        "level": 0
+      },
+      "peak": {
+        "t": 1.1,
+        "coverage": 0.258,
+        "light": 0.024,
+        "white": 0
+      },
+      "holdS": 2.667,
+      "fadeS": 0,
+      "fadeShape": "late_drop",
+      "endsAt": 2.4,
+      "atEnd": 0.54,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "stylized__charge_release": {
+    "hash": "7aeec6aea57b573b",
+    "facts": {
+      "step": 0.033,
+      "length": 1.6,
+      "impact": 1,
+      "empty": false,
+      "onset": 0.133,
+      "impactFrame": 1.033,
+      "beats": [
+        {
+          "t": 0.9,
+          "rise": 0.35
+        },
+        {
+          "t": 1.033,
+          "rise": 0.32
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0.133,
+        "seconds": 0.867,
+        "level": 0.81
+      },
+      "peak": {
+        "t": 1.067,
+        "coverage": 0.217,
+        "light": 0.049,
+        "white": 0.02
+      },
+      "holdS": 0.233,
+      "fadeS": 0.3,
+      "fadeShape": "ease_out",
+      "endsAt": 1.6,
+      "atEnd": 0.02,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "stylized__dash": {
+    "hash": "befa349e9a1b59de",
+    "facts": {
+      "step": 0.033,
+      "length": 1.2,
+      "impact": 0.45,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.4,
+      "beats": [
+        {
+          "t": 0.4,
+          "rise": 0.51
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.367,
+        "level": 0.41
+      },
+      "peak": {
+        "t": 0.5,
+        "coverage": 0.103,
+        "light": 0.034,
+        "white": 0.031
+      },
+      "holdS": 0.2,
+      "fadeS": 0.233,
+      "fadeShape": "ease_out",
+      "endsAt": 0.867,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "stylized__death_dissolve": {
+    "hash": "54aee4ba47c85773",
+    "facts": {
+      "step": 0.033,
+      "length": 2.2,
+      "impact": 0.3,
+      "empty": false,
+      "onset": 0.833,
+      "impactFrame": null,
+      "beats": [
+        {
+          "t": 0.833,
+          "rise": 0.24
+        }
+      ],
+      "riseFrames": null,
+      "anticipation": {
+        "present": true,
+        "from": 0.833,
+        "seconds": 0.433,
+        "level": 0.97
+      },
+      "peak": {
+        "t": 1.3,
+        "coverage": 0.215,
+        "light": 0.008,
+        "white": 0
+      },
+      "holdS": 0.767,
+      "fadeS": 0.233,
+      "fadeShape": "linear",
+      "endsAt": 2.033,
+      "atEnd": 0.01,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "stylized__debuff": {
+    "hash": "9b03e4a54da713d7",
+    "facts": {
+      "step": 0.033,
+      "length": 2,
+      "impact": 0.6,
+      "empty": false,
+      "onset": 0.467,
+      "impactFrame": 0.633,
+      "beats": [
+        {
+          "t": 0.633,
+          "rise": 0.56
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0.467,
+        "seconds": 0.133,
+        "level": 0.22
+      },
+      "peak": {
+        "t": 0.667,
+        "coverage": 0.078,
+        "light": 0.002,
+        "white": 0
+      },
+      "holdS": 1.133,
+      "fadeS": 0.233,
+      "fadeShape": "late_drop",
+      "endsAt": 2,
+      "atEnd": 0.04,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "stylized__heal_aura": {
+    "hash": "2cf3be043902e0cc",
+    "facts": {
+      "step": 0.033,
+      "length": 1.6,
+      "impact": 0.2,
+      "empty": false,
+      "onset": 0.033,
+      "impactFrame": 0.133,
+      "beats": [
+        {
+          "t": 0.1,
+          "rise": 0.18
+        },
+        {
+          "t": 0.133,
+          "rise": 0.22
+        },
+        {
+          "t": 0.167,
+          "rise": 0.17
+        }
+      ],
+      "riseFrames": 2,
+      "anticipation": {
+        "present": false,
+        "from": 0.033,
+        "seconds": 0.067,
+        "level": 0.13
+      },
+      "peak": {
+        "t": 0.3,
+        "coverage": 0.435,
+        "light": 0.155,
+        "white": 0.077
+      },
+      "holdS": 0.7,
+      "fadeS": 0.533,
+      "fadeShape": "linear",
+      "endsAt": 1.467,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "stylized__heavy_slam": {
+    "hash": "7d8a7c37f308a0c7",
+    "facts": {
+      "step": 0.033,
+      "length": 1.6,
+      "impact": 0.55,
+      "empty": false,
+      "onset": 0.3,
+      "impactFrame": 0.567,
+      "beats": [
+        {
+          "t": 0.567,
+          "rise": 0.36
+        },
+        {
+          "t": 0.6,
+          "rise": 0.24
+        }
+      ],
+      "riseFrames": 2,
+      "anticipation": {
+        "present": true,
+        "from": 0.3,
+        "seconds": 0.233,
+        "level": 0.18
+      },
+      "peak": {
+        "t": 0.767,
+        "coverage": 0.353,
+        "light": 0.068,
+        "white": 0.001
+      },
+      "holdS": 0.6,
+      "fadeS": 0.733,
+      "fadeShape": "ease_out",
+      "endsAt": 1.6,
+      "atEnd": 0.12,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "stylized__landing": {
+    "hash": "1ce53e54e340fc28",
+    "facts": {
+      "step": 0.033,
+      "length": 1.9,
+      "impact": 0.3,
+      "empty": false,
+      "onset": 0.467,
+      "impactFrame": 0.833,
+      "beats": [
+        {
+          "t": 0.833,
+          "rise": 0.44
+        }
+      ],
+      "riseFrames": 2,
+      "anticipation": {
+        "present": true,
+        "from": 0.467,
+        "seconds": 0.333,
+        "level": 0.11
+      },
+      "peak": {
+        "t": 1.133,
+        "coverage": 0.209,
+        "light": 0.011,
+        "white": 0
+      },
+      "holdS": 0.567,
+      "fadeS": 0.233,
+      "fadeShape": "ease_out",
+      "endsAt": 1.767,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "stylized__light_hit": {
+    "hash": "5e885fda6c797e40",
+    "facts": {
+      "step": 0.033,
+      "length": 0.9,
+      "impact": 0.35,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.367,
+      "beats": [
+        {
+          "t": 0.3,
+          "rise": 0.32
+        },
+        {
+          "t": 0.333,
+          "rise": 0.21
+        },
+        {
+          "t": 0.367,
+          "rise": 0.34
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.333,
+        "level": 0.45
+      },
+      "peak": {
+        "t": 0.367,
+        "coverage": 0.219,
+        "light": 0.095,
+        "white": 0.027
+      },
+      "holdS": 0.133,
+      "fadeS": 0.2,
+      "fadeShape": "ease_out",
+      "endsAt": 0.767,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "stylized__lightning_strike": {
+    "hash": "8353d27f60e51123",
+    "facts": {
+      "step": 0.033,
+      "length": 1.4,
+      "impact": 0.5,
+      "empty": false,
+      "onset": 0.433,
+      "impactFrame": 0.5,
+      "beats": [
+        {
+          "t": 0.5,
+          "rise": 0.38
+        },
+        {
+          "t": 0.533,
+          "rise": 0.37
+        }
+      ],
+      "riseFrames": 2,
+      "anticipation": {
+        "present": false,
+        "from": 0.433,
+        "seconds": 0.033,
+        "level": 0.07
+      },
+      "peak": {
+        "t": 0.567,
+        "coverage": 0.182,
+        "light": 0.051,
+        "white": 0.021
+      },
+      "holdS": 0.3,
+      "fadeS": 0.333,
+      "fadeShape": "ease_out",
+      "endsAt": 1.233,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "stylized__pickup": {
+    "hash": "2a6110c3d5b9b2ee",
+    "facts": {
+      "step": 0.033,
+      "length": 1.6,
+      "impact": 0.55,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.6,
+      "beats": [
+        {
+          "t": 0.567,
+          "rise": 0.37
+        },
+        {
+          "t": 0.6,
+          "rise": 0.43
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.567,
+        "level": 0.11
+      },
+      "peak": {
+        "t": 0.633,
+        "coverage": 0.231,
+        "light": 0.071,
+        "white": 0.013
+      },
+      "holdS": 0.4,
+      "fadeS": 0.267,
+      "fadeShape": "linear",
+      "endsAt": 1.367,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "stylized__poison_cloud": {
+    "hash": "912163cb03649ef0",
+    "facts": {
+      "step": 0.033,
+      "length": 2.2,
+      "impact": 0.5,
+      "empty": false,
+      "onset": 0.467,
+      "impactFrame": 0.533,
+      "beats": [
+        {
+          "t": 0.533,
+          "rise": 0.42
+        }
+      ],
+      "riseFrames": 3,
+      "anticipation": {
+        "present": false,
+        "from": 0.467,
+        "seconds": 0.033,
+        "level": 0.05
+      },
+      "peak": {
+        "t": 1.4,
+        "coverage": 0.162,
+        "light": 0.02,
+        "white": 0
+      },
+      "holdS": 1.667,
+      "fadeS": 0.3,
+      "fadeShape": "linear",
+      "endsAt": 2.2,
+      "atEnd": 0.49,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "stylized__portal": {
+    "hash": "47b7f13d205137f2",
+    "facts": {
+      "step": 0.033,
+      "length": 2.4,
+      "impact": 0.4,
+      "empty": false,
+      "onset": 0.333,
+      "impactFrame": null,
+      "beats": [
+        {
+          "t": 2.067,
+          "rise": 0.22
+        }
+      ],
+      "riseFrames": null,
+      "anticipation": {
+        "present": true,
+        "from": 0.333,
+        "seconds": 1.167,
+        "level": 1
+      },
+      "peak": {
+        "t": 1.533,
+        "coverage": 0.351,
+        "light": 0.069,
+        "white": 0.034
+      },
+      "holdS": 1.8,
+      "fadeS": 0.067,
+      "fadeShape": "late_drop",
+      "endsAt": 2.233,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "stylized__projectile": {
+    "hash": "bb93a0616e3c7cbb",
+    "facts": {
+      "step": 0.033,
+      "length": 1.4,
+      "impact": 0.5,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.533,
+      "beats": [
+        {
+          "t": 0.533,
+          "rise": 0.56
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.5,
+        "level": 0.31
+      },
+      "peak": {
+        "t": 0.567,
+        "coverage": 0.161,
+        "light": 0.05,
+        "white": 0.013
+      },
+      "holdS": 0.267,
+      "fadeS": 0.533,
+      "fadeShape": "ease_out",
+      "endsAt": 1.4,
+      "atEnd": 0.03,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "stylized__shield_block": {
+    "hash": "38fc52bc18843890",
+    "facts": {
+      "step": 0.033,
+      "length": 1.2,
+      "impact": 0.35,
+      "empty": false,
+      "onset": 0.167,
+      "impactFrame": 0.267,
+      "beats": [
+        {
+          "t": 0.2,
+          "rise": 0.18
+        },
+        {
+          "t": 0.233,
+          "rise": 0.49
+        },
+        {
+          "t": 0.267,
+          "rise": 0.18
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": false,
+        "from": 0.167,
+        "seconds": 0.067,
+        "level": 0.33
+      },
+      "peak": {
+        "t": 0.267,
+        "coverage": 0.489,
+        "light": 0.171,
+        "white": 0.081
+      },
+      "holdS": 0.233,
+      "fadeS": 0.533,
+      "fadeShape": "ease_out",
+      "endsAt": 1.133,
+      "atEnd": 0,
+      "flashFrames": 1,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "stylized__spin_strike": {
+    "hash": "12b9a9b6f345e6c9",
+    "facts": {
+      "step": 0.033,
+      "length": 1.5,
+      "impact": 0.45,
+      "empty": false,
+      "onset": 0.4,
+      "impactFrame": 0.467,
+      "beats": [
+        {
+          "t": 0.467,
+          "rise": 0.55
+        },
+        {
+          "t": 0.5,
+          "rise": 0.27
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": false,
+        "from": 0.4,
+        "seconds": 0.033,
+        "level": 0.07
+      },
+      "peak": {
+        "t": 0.533,
+        "coverage": 0.576,
+        "light": 0.167,
+        "white": 0.122
+      },
+      "holdS": 0.3,
+      "fadeS": 0.433,
+      "fadeShape": "ease_out",
+      "endsAt": 1.333,
+      "atEnd": 0,
+      "flashFrames": 1,
+      "floodFrames": 0,
+      "burnFrames": 2
+    }
+  },
+  "stylized__summon": {
+    "hash": "e43ea9bbaf089f47",
+    "facts": {
+      "step": 0.033,
+      "length": 2.4,
+      "impact": 0.95,
+      "empty": false,
+      "onset": 0.3,
+      "impactFrame": 0.933,
+      "beats": [
+        {
+          "t": 0.933,
+          "rise": 0.25
+        }
+      ],
+      "riseFrames": 2,
+      "anticipation": {
+        "present": true,
+        "from": 0.3,
+        "seconds": 0.6,
+        "level": 0.27
+      },
+      "peak": {
+        "t": 1.1,
+        "coverage": 0.256,
+        "light": 0.062,
+        "white": 0.012
+      },
+      "holdS": 0.6,
+      "fadeS": 0.6,
+      "fadeShape": "ease_out",
+      "endsAt": 2.233,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "stylized__torch": {
+    "hash": "af40f349046f40c2",
+    "facts": {
+      "step": 0.033,
+      "length": 2.4,
+      "impact": 0,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": null,
+      "beats": [],
+      "riseFrames": null,
+      "anticipation": {
+        "present": true,
+        "from": 0,
+        "seconds": 0.833,
+        "level": 0.96
+      },
+      "peak": {
+        "t": 0.867,
+        "coverage": 0.147,
+        "light": 0.029,
+        "white": 0
+      },
+      "holdS": 2.233,
+      "fadeS": 0.467,
+      "fadeShape": "late_drop",
+      "endsAt": 2.4,
+      "atEnd": 0.18,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "stylized__waterfall_mist": {
+    "hash": "23882a86bcbc8346",
+    "facts": {
+      "step": 0.033,
+      "length": 2.4,
+      "impact": 0,
+      "empty": false,
+      "onset": 0,
+      "impactFrame": 0.033,
+      "beats": [
+        {
+          "t": 0.033,
+          "rise": 0.44
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": false,
+        "from": null,
+        "seconds": 0,
+        "level": 0
+      },
+      "peak": {
+        "t": 2.3,
+        "coverage": 0.264,
+        "light": 0.079,
+        "white": 0.008
+      },
+      "holdS": 2.667,
+      "fadeS": 0,
+      "fadeShape": "none",
+      "endsAt": 2.4,
+      "atEnd": 0.94,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  },
+  "stylized__weapon_enchant": {
+    "hash": "56786f7b7b577bfd",
+    "facts": {
+      "step": 0.033,
+      "length": 1.9,
+      "impact": 1,
+      "empty": false,
+      "onset": 0.3,
+      "impactFrame": 0.967,
+      "beats": [
+        {
+          "t": 0.967,
+          "rise": 0.53
+        }
+      ],
+      "riseFrames": 1,
+      "anticipation": {
+        "present": true,
+        "from": 0.3,
+        "seconds": 0.633,
+        "level": 0.32
+      },
+      "peak": {
+        "t": 0.967,
+        "coverage": 0.137,
+        "light": 0.061,
+        "white": 0.027
+      },
+      "holdS": 0.533,
+      "fadeS": 0.167,
+      "fadeShape": "late_drop",
+      "endsAt": 1.733,
+      "atEnd": 0,
+      "flashFrames": 0,
+      "floodFrames": 0,
+      "burnFrames": 0
+    }
+  }
+}

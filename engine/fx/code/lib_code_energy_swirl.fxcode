@@ -1,0 +1,18 @@
+// A swirling energy disc: noise wound into a spiral around the centre, a white-hot core grading out to the palette's
+// saturated middle, an eroding rim. Reads as a vortex, a portal or the body of a charged orb.
+// p.x swirl speed (0 = 0.6), p.y twist (0 = 2.5), p.z core size (0 = 0.25).
+vec4 fx_code(vec2 uv, float time, float life, vec4 color, vec4 p) {
+	vec2 q = fx_polar(uv);
+	float speed = p.x == 0.0 ? 0.6 : p.x;
+	float twist = p.y == 0.0 ? 2.5 : p.y;
+	float core = p.z == 0.0 ? 0.25 : p.z;
+	vec2 s = vec2(q.x + q.y * twist * 0.25 - time * speed * 0.3, q.y * 0.8 - time * speed * 0.15);
+	float n = fx_noise(s) * 0.65 + fx_noise(s * 2.0 + vec2(0.37, 0.11)) * 0.35;
+	float edge = 1.0 - smoothstep(0.55 + 0.3 * n, 1.0, q.y);
+	float hot = exp(-q.y * q.y / max(core * core, 0.001));
+	float v = clamp(n * 0.7 * edge + hot, 0.0, 1.0);
+	float e = clamp((life - 0.6) / 0.4, 0.0, 1.0) * 1.15;
+	float erode = smoothstep(e - 0.15, e, n * 0.8 + (1.0 - q.y) * 0.2);
+	float a = clamp(edge * (0.35 + 0.65 * n) + hot, 0.0, 1.0) * erode * color.a;
+	return vec4(fx_ramp(mix(0.35, 1.0, v)), a);
+}

@@ -1,0 +1,310 @@
+{
+ "hash": "55fe58887509a187",
+ "timing": {
+  "step": 0.033,
+  "length": 2.8,
+  "impact": 0.35,
+  "empty": false,
+  "onset": 0.033,
+  "impactFrame": 0.033,
+  "beats": [
+   {
+    "t": 0.033,
+    "rise": 0.57
+   }
+  ],
+  "riseFrames": 4,
+  "anticipation": {
+   "present": false,
+   "from": null,
+   "seconds": 0,
+   "level": 0
+  },
+  "peak": {
+   "t": 0.367,
+   "coverage": 0.087,
+   "light": 0.01,
+   "white": 0
+  },
+  "holdS": 1.2,
+  "fadeS": 1.367,
+  "fadeShape": "ease_out",
+  "endsAt": 2.7,
+  "atEnd": 0,
+  "flashFrames": 0,
+  "floodFrames": 0,
+  "burnFrames": 0
+ },
+ "screen": {
+  "view": "game",
+  "peakCoverage": 0.095,
+  "meanCoverage": 0.066,
+  "contrast": 0.266,
+  "visibleS": 2.6,
+  "saturation": 0.902,
+  "value": 0.764,
+  "white": 0,
+  "dark": 0,
+  "accent": 0.979,
+  "hueSpread": 8,
+  "warm": 0.982,
+  "washed": 0,
+  "pale": 0,
+  "border": 0,
+  "colourFlood": 0.095
+ },
+ "side": {
+  "view": "three_quarter",
+  "peakCoverage": 0.069,
+  "meanCoverage": 0.043,
+  "contrast": 0.293,
+  "visibleS": 2.6,
+  "saturation": 0.805,
+  "value": 0.878,
+  "white": 0.001,
+  "dark": 0.013,
+  "accent": 1,
+  "hueSpread": 11,
+  "warm": 0.977,
+  "washed": 0,
+  "pale": 0.009,
+  "border": 0.011,
+  "colourFlood": 0.068
+ },
+ "perf": {
+  "style": "stylized",
+  "class": "medium",
+  "budget": {
+   "particles": 2500,
+   "cpuParticles": 120,
+   "drawCalls": 14,
+   "overdraw": 2.5,
+   "fill": 3.5,
+   "cpuMs": 1.5,
+   "lights": 1,
+   "post": 2
+  },
+  "verdict": "warn",
+  "summary": "At the edge of the budget of a medium stylized effect: script ms per frame (mean) 2.34, budget 1.5 (56 % over).",
+  "checks": [
+   {
+    "metric": "particles",
+    "value": 7,
+    "budget": 2500,
+    "verdict": "ok",
+    "say": "particles alive 7 of 2500"
+   },
+   {
+    "metric": "cpuParticles",
+    "value": 7,
+    "budget": 120,
+    "verdict": "ok",
+    "say": "CPU-posed pieces 7 of 120"
+   },
+   {
+    "metric": "drawCalls",
+    "value": 8,
+    "budget": 14,
+    "verdict": "ok",
+    "say": "draw calls 8 of 14"
+   },
+   {
+    "metric": "overdraw",
+    "value": 0.52,
+    "budget": 2.5,
+    "verdict": "ok",
+    "say": "overdraw (screens) 0.52 of 2.5"
+   },
+   {
+    "metric": "fill",
+    "value": 0.66,
+    "budget": 3.5,
+    "verdict": "ok",
+    "say": "shader fill (screens x cost) 0.66 of 3.5"
+   },
+   {
+    "metric": "cpuMs",
+    "value": 2.34,
+    "budget": 1.5,
+    "verdict": "warn",
+    "say": "script ms per frame (mean) 2.34, budget 1.5 (56 % over)"
+   },
+   {
+    "metric": "lights",
+    "value": 1,
+    "budget": 1,
+    "verdict": "ok",
+    "say": "lights at once 1 of 1"
+   },
+   {
+    "metric": "post",
+    "value": 0,
+    "budget": 2,
+    "verdict": "ok",
+    "say": "full-screen passes 0 of 2"
+   }
+  ],
+  "advice": [
+   "layer 4 (sweep): 2.71 ms of script per frame"
+  ],
+  "measured": {
+   "peak": {
+    "particles": 7,
+    "cpuParticles": 7,
+    "gpuParticles": 0,
+    "drawCalls": 8,
+    "overdraw": 0.52,
+    "fill": 0.66,
+    "cpuMs": 9.43,
+    "lights": 1
+   },
+   "mean": {
+    "particles": 1.94,
+    "drawCalls": 3.81,
+    "overdraw": 0.31,
+    "fill": 0.37,
+    "cpuMs": 2.34
+   },
+   "buildMs": 41.75,
+   "frames": 84,
+   "size": [
+    1280,
+    720
+   ],
+   "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)"
+  },
+  "layers": [
+   {
+    "frames": 12,
+    "index": 0,
+    "mean_cpu_ms": 0.0992,
+    "path": "cpu",
+    "peak_cpu_ms": 0.172,
+    "peak_draws": 1,
+    "peak_fill": 0.191,
+    "peak_overdraw": 0.127,
+    "peak_particles": 0,
+    "shader_cost": 1.5,
+    "type": "blobs"
+   },
+   {
+    "frames": 72,
+    "index": 1,
+    "mean_cpu_ms": 0.043,
+    "path": "cpu",
+    "peak_cpu_ms": 0.067,
+    "peak_draws": 1,
+    "peak_fill": 0.167,
+    "peak_overdraw": 0.167,
+    "peak_particles": 0,
+    "shader_cost": 1,
+    "type": "sprite"
+   },
+   {
+    "frames": 72,
+    "index": 2,
+    "mean_cpu_ms": 0.0151,
+    "path": "cpu",
+    "peak_cpu_ms": 0.064,
+    "peak_draws": 1,
+    "peak_fill": 0.18,
+    "peak_overdraw": 0.18,
+    "peak_particles": 0,
+    "shader_cost": 1,
+    "type": "sprite"
+   },
+   {
+    "frames": 27,
+    "index": 3,
+    "mean_cpu_ms": 0.0901,
+    "path": "cpu",
+    "peak_cpu_ms": 0.158,
+    "peak_draws": 1,
+    "peak_fill": 0.3,
+    "peak_overdraw": 0.2,
+    "peak_particles": 0,
+    "shader_cost": 1.5,
+    "type": "blobs"
+   },
+   {
+    "frames": 66,
+    "index": 4,
+    "mean_cpu_ms": 2.713,
+    "path": "cpu",
+    "peak_cpu_ms": 9.279,
+    "peak_draws": 1,
+    "peak_fill": 0.068,
+    "peak_overdraw": 0.027,
+    "peak_particles": 0,
+    "shader_cost": 2.5,
+    "type": "sweep"
+   },
+   {
+    "frames": 18,
+    "index": 5,
+    "mean_cpu_ms": 0.1213,
+    "path": "cpu",
+    "peak_cpu_ms": 0.641,
+    "peak_draws": 1,
+    "peak_fill": 0.002,
+    "peak_overdraw": 0.002,
+    "peak_particles": 4,
+    "shader_cost": 1,
+    "type": "sparks"
+   },
+   {
+    "frames": 12,
+    "index": 6,
+    "mean_cpu_ms": 0.1642,
+    "path": "cpu",
+    "peak_cpu_ms": 0.333,
+    "peak_draws": 1,
+    "peak_fill": 0.048,
+    "peak_overdraw": 0.024,
+    "peak_particles": 6,
+    "shader_cost": 2,
+    "type": "puff"
+   },
+   {
+    "frames": 6,
+    "index": 7,
+    "mean_cpu_ms": 0.022,
+    "path": "cpu",
+    "peak_cpu_ms": 0.044,
+    "peak_draws": 1,
+    "peak_fill": 0.018,
+    "peak_overdraw": 0.018,
+    "peak_particles": 0,
+    "shader_cost": 1,
+    "type": "sprite"
+   },
+   {
+    "frames": 23,
+    "index": 8,
+    "mean_cpu_ms": 0.0775,
+    "path": "cpu",
+    "peak_cpu_ms": 0.131,
+    "peak_draws": 1,
+    "peak_fill": 0.002,
+    "peak_overdraw": 0.002,
+    "peak_particles": 4,
+    "shader_cost": 1,
+    "type": "sparks"
+   },
+   {
+    "frames": 12,
+    "index": 9,
+    "mean_cpu_ms": 0.0147,
+    "path": "cpu",
+    "peak_cpu_ms": 0.022,
+    "peak_draws": 0,
+    "peak_fill": 0,
+    "peak_overdraw": 0,
+    "peak_particles": 0,
+    "shader_cost": 0,
+    "type": "light"
+   }
+  ]
+ },
+ "starCoverage": 0.15
+}

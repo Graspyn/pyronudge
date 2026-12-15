@@ -1,0 +1,530 @@
+{
+ "format": "fx-contrib",
+ "version": 1,
+ "id": "33333333-0000-4000-8000-000000000002",
+ "installId": "33333333-3333-4333-8333-333333333333",
+ "app": {
+  "version": "fixture"
+ },
+ "licence": "CC0-1.0",
+ "createdAt": "2026-12-01T12:00:00.000Z",
+ "items": [
+  {
+   "kind": "effect",
+   "via": "kept",
+   "hash": "4355d733b035eb68befab79f7f9d8b66",
+   "graph": {
+    "format": "fxgraph",
+    "version": "0.2",
+    "style_pack": "pixel",
+    "target": "mobile",
+    "class": "medium",
+    "role": "shot",
+    "palette": "arcane",
+    "seed": 7,
+    "scale": 1,
+    "tier": 2,
+    "length": 1.8,
+    "impact": 0.62,
+    "focus": [
+     0,
+     0.9,
+     0
+    ],
+    "tags": [
+     "beam"
+    ],
+    "stage": {
+     "ground": "meadow",
+     "target": {
+      "animation": "hit_heavy",
+      "character": "default:target"
+     },
+     "backdrop": "meadow",
+     "performer": {
+      "animation": "cast",
+      "character": "default:fighter"
+     }
+    },
+    "layers": [
+     {
+      "type": "sprite",
+      "textures": [
+       "pt_circle_arcane_a"
+      ],
+      "mode": 1,
+      "offset": [
+       0,
+       0.03,
+       0
+      ],
+      "size_from": 2,
+      "size_to": 2.8,
+      "fade_in": 0.25,
+      "fade_out": 0.3,
+      "random_spin": false,
+      "spin_speed": 1.2,
+      "start": 0,
+      "life": 1.2,
+      "ramp_lo": 0.2,
+      "ramp_hi": 0.95,
+      "anchor": "root"
+     },
+     {
+      "type": "sparks",
+      "textures": [
+       "sparkle"
+      ],
+      "count": 22,
+      "origin": [
+       0,
+       0,
+       0
+      ],
+      "origin_radius": 1.3,
+      "direction": [
+       0,
+       0,
+       0
+      ],
+      "cone_deg": 180,
+      "speed_min": -4,
+      "speed_max": -2.6,
+      "gravity": 0,
+      "drag": 0,
+      "life_min": 0.3,
+      "size": 0.28,
+      "stretch": 1,
+      "delay_jitter": 0.5,
+      "heat_min": 0.7,
+      "heat_max": 1,
+      "start": 0,
+      "life": 0.6,
+      "additive": true,
+      "on_top": true,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous"
+     },
+     {
+      "type": "sprite",
+      "textures": [
+       "glow_hard"
+      ],
+      "size_from": 0.3,
+      "size_to": 1.4,
+      "size_ease": 0.6,
+      "fade_out": 0.05,
+      "start": 0,
+      "life": 0.62,
+      "ramp_lo": 0.4,
+      "ramp_hi": 0.85,
+      "opacity": 0.95,
+      "on_top": true,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous",
+      "squash": 0.22,
+      "squash_speed": 0.7,
+      "squash_impact": 0.35
+     },
+     {
+      "type": "sprite",
+      "textures": [
+       "ring_ck_thin"
+      ],
+      "size_from": 2.4,
+      "size_to": 0.3,
+      "size_ease": 0.4,
+      "fade_in": 0.3,
+      "start": 0.3,
+      "life": 0.3,
+      "ramp_lo": 0.45,
+      "ramp_hi": 0.85,
+      "on_top": true,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous"
+     },
+     {
+      "type": "mesh",
+      "shape": "beam",
+      "segments": 32,
+      "rings": 16,
+      "size": [
+       0.12,
+       0.12,
+       1
+      ],
+      "stretch_from": [
+       0.2,
+       0.2,
+       1
+      ],
+      "stretch_to": [
+       1,
+       1,
+       1
+      ],
+      "stretch_ease": 8,
+      "aim": "target:chest",
+      "fade_out": 0.3,
+      "material": {
+       "base": {
+        "tex": "lib_noise_streaks",
+        "scale": [
+         1,
+         3
+        ],
+        "rotate": 1.5708,
+        "scroll": [
+         0,
+         -8
+        ],
+        "r_alpha": 0.3
+       },
+       "edges": {
+        "v1": 0.05
+       },
+       "fresnel": {
+        "power": 1.2,
+        "amount": 1,
+        "invert": true
+       }
+      },
+      "start": 0,
+      "life": 0.85,
+      "additive": true,
+      "ramp_lo": 0.9,
+      "intensity": 1.3,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous",
+      "start_at": "release"
+     },
+     {
+      "type": "mesh",
+      "shape": "beam",
+      "segments": 32,
+      "rings": 16,
+      "size": [
+       0.34,
+       0.34,
+       1
+      ],
+      "stretch_from": [
+       0.1,
+       0.1,
+       1
+      ],
+      "stretch_to": [
+       1,
+       1,
+       1
+      ],
+      "stretch_ease": 6,
+      "aim": "target:chest",
+      "fade_out": 0.3,
+      "material": {
+       "base": {
+        "tex": "lib_noise_streaks",
+        "scale": [
+         2,
+         2
+        ],
+        "rotate": 1.5708,
+        "scroll": [
+         0,
+         -5
+        ],
+        "r_alpha": 0.6
+       },
+       "keys": {
+        "erode.amount": [
+         [
+          0,
+          0
+         ],
+         [
+          0.7,
+          0.05
+         ],
+         [
+          1,
+          0.9
+         ]
+        ]
+       },
+       "edges": {
+        "v1": 0.06
+       },
+       "erode": {
+        "tex": "noise_fbm",
+        "edge": 0.06,
+        "glow": 1.2,
+        "soft": 0.08,
+        "scale": [
+         2,
+         3
+        ],
+        "scroll": [
+         0,
+         -4
+        ]
+       },
+       "vertex": {
+        "scale": [
+         1,
+         3
+        ],
+        "amount": 0.08,
+        "scroll": [
+         0,
+         -6
+        ]
+       },
+       "distort": {
+        "scale": [
+         2,
+         3
+        ],
+        "amount": 0.05,
+        "scroll": [
+         0,
+         -4
+        ]
+       },
+       "fresnel": {
+        "power": 1.5,
+        "amount": 0.8,
+        "invert": true
+       }
+      },
+      "start": 0,
+      "life": 0.9,
+      "ramp_lo": 0.45,
+      "ramp_hi": 0.92,
+      "toon": true,
+      "outline": 0.22,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous",
+      "start_at": "release"
+     },
+     {
+      "type": "sprite",
+      "textures": [
+       "darken"
+      ],
+      "mode": 1,
+      "offset": [
+       0,
+       0.01,
+       0
+      ],
+      "size_from": 2.72,
+      "size_to": 3.2,
+      "size_ease": 6,
+      "fade_in": 0.08,
+      "fade_out": 0.5,
+      "start": 0,
+      "life": 1.3,
+      "opacity": 0.5,
+      "priority": -2,
+      "anchor": "target:ground",
+      "start_at": "release"
+     },
+     {
+      "type": "sprite",
+      "textures": [
+       "impact0",
+       "impact1",
+       "impact2",
+       "impact3"
+      ],
+      "offset": [
+       0,
+       0,
+       0
+      ],
+      "size_from": 1.2,
+      "size_to": 3.6,
+      "pop": 0.35,
+      "fade_out": 0.3,
+      "erosion_to": 0.5,
+      "noise_amount": 0.4,
+      "noise_scale": 1.5,
+      "start": 0.06,
+      "life": 0.24,
+      "ramp_lo": 0.35,
+      "ramp_hi": 0.9,
+      "cool": 0.18,
+      "toon": true,
+      "outline": 0.22,
+      "on_top": true,
+      "anchor": "target:chest",
+      "start_at": "release",
+      "pop_in": 0.06,
+      "pop_ease": "back",
+      "pop_amount": 0.45,
+      "squash": 0.25,
+      "pop_pivot": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "type": "sprite",
+      "textures": [
+       "glow_hard"
+      ],
+      "size_from": 1.2,
+      "size_to": 1.6,
+      "size_ease": 5,
+      "fade_out": 0.6,
+      "random_spin": false,
+      "start": 0.06,
+      "life": 0.8,
+      "ramp_lo": 0.55,
+      "ramp_hi": 0.95,
+      "opacity": 0.9,
+      "on_top": true,
+      "anchor": "target:chest",
+      "start_at": "release"
+     },
+     {
+      "type": "sprite",
+      "textures": [
+       "ring_ck"
+      ],
+      "mode": 1,
+      "offset": [
+       0,
+       0.04,
+       0
+      ],
+      "size_from": 0.4,
+      "size_to": 4.4,
+      "size_ease": 3,
+      "fade_out": 0.5,
+      "random_spin": true,
+      "start": 0.06,
+      "life": 0.34,
+      "ramp_lo": 0.35,
+      "anchor": "target:ground",
+      "start_at": "release"
+     },
+     {
+      "type": "sparks",
+      "textures": [
+       "sparkle"
+      ],
+      "count": 26,
+      "origin": [
+       0,
+       0,
+       0
+      ],
+      "direction": [
+       1,
+       0.35,
+       0
+      ],
+      "cone_deg": 70,
+      "speed_min": 4,
+      "speed_max": 10,
+      "gravity": 11,
+      "drag": 2,
+      "bounce": 0.3,
+      "life_min": 0.3,
+      "size": 0.34,
+      "stretch": 2.6,
+      "delay_jitter": 0.6,
+      "heat_min": 0.55,
+      "start": 0.06,
+      "life": 0.8,
+      "additive": true,
+      "ramp_lo": 0.3,
+      "on_top": true,
+      "anchor": "target:chest",
+      "start_at": "release"
+     },
+     {
+      "type": "puff",
+      "start": 0.5,
+      "start_at": "release",
+      "anchor": "target:chest",
+      "count": 6,
+      "offset": [
+       0.2,
+       -0.1,
+       0
+      ],
+      "spread": 0.4,
+      "size": 0.6,
+      "outward": 0.6,
+      "rise": 0.3,
+      "life": 0.6,
+      "stagger": 0.06,
+      "flash": 0.6,
+      "heat": 0.5,
+      "heat_time": 0.1,
+      "shrink": 0.45,
+      "dissolve": 0.25,
+      "ramp_lo": 0.45,
+      "ramp_hi": 0.92
+     },
+     {
+      "type": "impact_frame",
+      "style": "none",
+      "hitstop": 0.1,
+      "start": 0.06,
+      "life": 0.12,
+      "start_at": "release"
+     },
+     {
+      "type": "shake",
+      "amplitude": 0.12,
+      "frequency": 28,
+      "start": 0.06,
+      "life": 0.7,
+      "start_at": "release"
+     }
+    ]
+   },
+   "prompt": "a pixel art laser beam",
+   "look": "stylized",
+   "stylePack": "pixel",
+   "ai": true,
+   "bar": null,
+   "day": "2026-12-01"
+  },
+  {
+   "kind": "texture",
+   "assetKind": "texture",
+   "sha256": "214d78c0247077799d0f07c5b8634067e6e1c311d5c6b072e3d37edea78ee1fd",
+   "mime": "image/png",
+   "width": 64,
+   "height": 64,
+   "bytes": 265,
+   "data": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAu0lEQVR4nOXOMREAMAgAsZeD/6s/kJGhQ/a0b/Zn6YCWDmjpgJYOaOmAlg5o6YCWDmjpgJYOaOmAlg5o6YCWDmjpgJYOaOmAlg5o6YCWDmjpgJYOaOmAlg5o6YCWDmjpgJYOaOmAlg5o6YCWDmjpgJYOaOmAlg5o6YCWDmjpgJYOaOmAlg5o6YCWDmjpgJYOaOmAlg5o6YCWDmjpgJYOaOmAlg5o6YCWDmjpgJYOaOmAlg5o6YCWDmjpgHaHEqKk38aZiAAAAABJRU5ErkJggg==",
+   "prompt": "a soft round orange glow",
+   "description": "a soft round orange glow",
+   "tags": [
+    "glow"
+   ],
+   "meta": {
+    "textureKind": "shape"
+   },
+   "model": "fal-ai/flux/schnell",
+   "embedModel": null,
+   "embedding": null,
+   "quality": {
+    "via": "kept",
+    "score": 0.8200000000000001
+   },
+   "safety": {
+    "text": false,
+    "logo": false,
+    "face": false
+   },
+   "day": "2026-12-01"
+  }
+ ]
+}

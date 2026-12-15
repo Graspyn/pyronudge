@@ -1,0 +1,12 @@
+{
+ "brief": "A molten meteor crashes onto the target and leaves a cracked, glowing crater",
+ "look": "semi_real",
+ "changes": [
+  "Brief: there was no meteor (the nearest exemplar was a weapon ground slam, and its blade trail was still in); now a burning meteor falls from high up with a smoke trail and lands on the contact.",
+  "The crater: a molten ground mark whose cracks keep a glow while it cools, embers, rolling smoke and heat shimmer over it.",
+  "Perf: over the medium budget on draw calls (40 of 36) with 17 ms of script for the blade trail; the trail, a duplicate fire sprite and fire smoke, two card-debris layers that doubled the rock chunks, and a stray smoke layer are gone, and the embers run on the GPU.",
+  "Web: with five large lit smoke puffs in the tail the browser player slowed to about 3 s a frame on the software renderer (shader fill); three smaller ones keep it at the cost of the first build."
+ ],
+ "verdict": "better",
+ "note": "It now has a meteor and a glowing crater, and is back under the draw-call budget but for a warning."
+}

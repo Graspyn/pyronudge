@@ -1,0 +1,1470 @@
+[
+ {
+  "name": "knight__melee_hit__team_blue",
+  "group": "roster",
+  "character": "knight",
+  "archetype": "melee_hit",
+  "element": "team_blue",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "blade",
+   "size": 1.0
+  },
+  "seed": 100
+ },
+ {
+  "name": "knight__level_up__gold",
+  "group": "roster",
+  "character": "knight",
+  "archetype": "level_up",
+  "element": "gold",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "blade",
+   "size": 1.0
+  },
+  "seed": 101
+ },
+ {
+  "name": "knight__death_poof__team_blue",
+  "group": "roster",
+  "character": "knight",
+  "archetype": "death_poof",
+  "element": "team_blue",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "blade",
+   "size": 1.0
+  },
+  "seed": 102
+ },
+ {
+  "name": "warrior_king__melee_hit__fire",
+  "group": "roster",
+  "character": "warrior_king",
+  "archetype": "melee_hit",
+  "element": "fire",
+  "profile": {
+   "weight": 2,
+   "power": 4,
+   "weapon": "blunt",
+   "size": 1.15
+  },
+  "seed": 110
+ },
+ {
+  "name": "warrior_king__heavy_slam__fire",
+  "group": "roster",
+  "character": "warrior_king",
+  "archetype": "heavy_slam",
+  "element": "fire",
+  "profile": {
+   "weight": 2,
+   "power": 4,
+   "weapon": "blunt",
+   "size": 1.15
+  },
+  "seed": 111
+ },
+ {
+  "name": "warrior_king__buff_aura__fire",
+  "group": "roster",
+  "character": "warrior_king",
+  "archetype": "buff_aura",
+  "element": "fire",
+  "profile": {
+   "weight": 2,
+   "power": 4,
+   "weapon": "blunt",
+   "size": 1.15
+  },
+  "seed": 112
+ },
+ {
+  "name": "archer__projectile__nature",
+  "group": "roster",
+  "character": "archer",
+  "archetype": "projectile",
+  "element": "nature",
+  "profile": {
+   "weight": 0,
+   "power": 1,
+   "weapon": "ranged",
+   "size": 1.0
+  },
+  "seed": 120
+ },
+ {
+  "name": "archer__stun_stars__gold",
+  "group": "roster",
+  "character": "archer",
+  "archetype": "stun_stars",
+  "element": "gold",
+  "profile": {
+   "weight": 0,
+   "power": 1,
+   "weapon": "ranged",
+   "size": 1.0
+  },
+  "seed": 121
+ },
+ {
+  "name": "fire_wizard__projectile__fire",
+  "group": "roster",
+  "character": "fire_wizard",
+  "archetype": "projectile",
+  "element": "fire",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 130
+ },
+ {
+  "name": "fire_wizard__aoe_blast__fire",
+  "group": "roster",
+  "character": "fire_wizard",
+  "archetype": "aoe_blast",
+  "element": "fire",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 131
+ },
+ {
+  "name": "fire_wizard__shield_dome__fire",
+  "group": "roster",
+  "character": "fire_wizard",
+  "archetype": "shield_dome",
+  "element": "fire",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 132
+ },
+ {
+  "name": "ice_mage__projectile__frost",
+  "group": "roster",
+  "character": "ice_mage",
+  "archetype": "projectile",
+  "element": "frost",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 140
+ },
+ {
+  "name": "ice_mage__aoe_blast__frost",
+  "group": "roster",
+  "character": "ice_mage",
+  "archetype": "aoe_blast",
+  "element": "frost",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 141
+ },
+ {
+  "name": "ice_mage__shield_dome__frost",
+  "group": "roster",
+  "character": "ice_mage",
+  "archetype": "shield_dome",
+  "element": "frost",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 142
+ },
+ {
+  "name": "storm_wizard__lightning_strike__lightning",
+  "group": "roster",
+  "character": "storm_wizard",
+  "archetype": "lightning_strike",
+  "element": "lightning",
+  "profile": {
+   "weight": 0,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 150
+ },
+ {
+  "name": "storm_wizard__projectile__lightning",
+  "group": "roster",
+  "character": "storm_wizard",
+  "archetype": "projectile",
+  "element": "lightning",
+  "profile": {
+   "weight": 0,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 151
+ },
+ {
+  "name": "storm_wizard__stun_stars__lightning",
+  "group": "roster",
+  "character": "storm_wizard",
+  "archetype": "stun_stars",
+  "element": "lightning",
+  "profile": {
+   "weight": 0,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 152
+ },
+ {
+  "name": "necromancer__summon__shadow",
+  "group": "roster",
+  "character": "necromancer",
+  "archetype": "summon",
+  "element": "shadow",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 160
+ },
+ {
+  "name": "necromancer__projectile__shadow",
+  "group": "roster",
+  "character": "necromancer",
+  "archetype": "projectile",
+  "element": "shadow",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 161
+ },
+ {
+  "name": "necromancer__death_poof__shadow",
+  "group": "roster",
+  "character": "necromancer",
+  "archetype": "death_poof",
+  "element": "shadow",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 162
+ },
+ {
+  "name": "healer__heal_pulse__nature",
+  "group": "roster",
+  "character": "healer",
+  "archetype": "heal_pulse",
+  "element": "nature",
+  "profile": {
+   "weight": 0,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 170
+ },
+ {
+  "name": "healer__buff_aura__holy",
+  "group": "roster",
+  "character": "healer",
+  "archetype": "buff_aura",
+  "element": "holy",
+  "profile": {
+   "weight": 0,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 171
+ },
+ {
+  "name": "healer__shield_dome__holy",
+  "group": "roster",
+  "character": "healer",
+  "archetype": "shield_dome",
+  "element": "holy",
+  "profile": {
+   "weight": 0,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 172
+ },
+ {
+  "name": "goblin__melee_hit__gold",
+  "group": "roster",
+  "character": "goblin",
+  "archetype": "melee_hit",
+  "element": "gold",
+  "profile": {
+   "weight": 0,
+   "power": 0,
+   "weapon": "blade",
+   "size": 0.85
+  },
+  "seed": 180
+ },
+ {
+  "name": "goblin__coin_burst__gold",
+  "group": "roster",
+  "character": "goblin",
+  "archetype": "coin_burst",
+  "element": "gold",
+  "profile": {
+   "weight": 0,
+   "power": 0,
+   "weapon": "blade",
+   "size": 0.85
+  },
+  "seed": 181
+ },
+ {
+  "name": "goblin__death_poof__team_red",
+  "group": "roster",
+  "character": "goblin",
+  "archetype": "death_poof",
+  "element": "team_red",
+  "profile": {
+   "weight": 0,
+   "power": 0,
+   "weapon": "blade",
+   "size": 0.85
+  },
+  "seed": 182
+ },
+ {
+  "name": "crystal_golem__heavy_slam__arcane",
+  "group": "roster",
+  "character": "crystal_golem",
+  "archetype": "heavy_slam",
+  "element": "arcane",
+  "profile": {
+   "weight": 2,
+   "power": 3,
+   "weapon": "blunt",
+   "size": 1.2
+  },
+  "seed": 190
+ },
+ {
+  "name": "crystal_golem__melee_hit__arcane",
+  "group": "roster",
+  "character": "crystal_golem",
+  "archetype": "melee_hit",
+  "element": "arcane",
+  "profile": {
+   "weight": 2,
+   "power": 3,
+   "weapon": "blunt",
+   "size": 1.2
+  },
+  "seed": 191
+ },
+ {
+  "name": "crystal_golem__death_poof__arcane",
+  "group": "roster",
+  "character": "crystal_golem",
+  "archetype": "death_poof",
+  "element": "arcane",
+  "profile": {
+   "weight": 2,
+   "power": 3,
+   "weapon": "blunt",
+   "size": 1.2
+  },
+  "seed": 192
+ },
+ {
+  "name": "poison_assassin__melee_hit__toxic",
+  "group": "roster",
+  "character": "poison_assassin",
+  "archetype": "melee_hit",
+  "element": "toxic",
+  "profile": {
+   "weight": 0,
+   "power": 2,
+   "weapon": "claw",
+   "size": 1.0
+  },
+  "seed": 200
+ },
+ {
+  "name": "poison_assassin__projectile__toxic",
+  "group": "roster",
+  "character": "poison_assassin",
+  "archetype": "projectile",
+  "element": "toxic",
+  "profile": {
+   "weight": 0,
+   "power": 2,
+   "weapon": "claw",
+   "size": 1.0
+  },
+  "seed": 201
+ },
+ {
+  "name": "poison_assassin__aoe_blast__toxic",
+  "group": "roster",
+  "character": "poison_assassin",
+  "archetype": "aoe_blast",
+  "element": "toxic",
+  "profile": {
+   "weight": 0,
+   "power": 2,
+   "weapon": "claw",
+   "size": 1.0
+  },
+  "seed": 202
+ },
+ {
+  "name": "dragon__projectile__fire",
+  "group": "roster",
+  "character": "dragon",
+  "archetype": "projectile",
+  "element": "fire",
+  "profile": {
+   "weight": 2,
+   "power": 4,
+   "weapon": "magic",
+   "size": 1.1
+  },
+  "seed": 210
+ },
+ {
+  "name": "dragon__aoe_blast__fire",
+  "group": "roster",
+  "character": "dragon",
+  "archetype": "aoe_blast",
+  "element": "fire",
+  "profile": {
+   "weight": 2,
+   "power": 4,
+   "weapon": "magic",
+   "size": 1.1
+  },
+  "seed": 211
+ },
+ {
+  "name": "dragon__heavy_slam__fire",
+  "group": "roster",
+  "character": "dragon",
+  "archetype": "heavy_slam",
+  "element": "fire",
+  "profile": {
+   "weight": 2,
+   "power": 4,
+   "weapon": "magic",
+   "size": 1.1
+  },
+  "seed": 212
+ },
+ {
+  "name": "paladin__melee_hit__holy",
+  "group": "roster",
+  "character": "paladin",
+  "archetype": "melee_hit",
+  "element": "holy",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "blade",
+   "size": 1.0
+  },
+  "seed": 220
+ },
+ {
+  "name": "paladin__buff_aura__holy",
+  "group": "roster",
+  "character": "paladin",
+  "archetype": "buff_aura",
+  "element": "holy",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "blade",
+   "size": 1.0
+  },
+  "seed": 221
+ },
+ {
+  "name": "paladin__heal_pulse__holy",
+  "group": "roster",
+  "character": "paladin",
+  "archetype": "heal_pulse",
+  "element": "holy",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "blade",
+   "size": 1.0
+  },
+  "seed": 222
+ },
+ {
+  "name": "vampire__melee_hit__blood",
+  "group": "roster",
+  "character": "vampire",
+  "archetype": "melee_hit",
+  "element": "blood",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "claw",
+   "size": 1.0
+  },
+  "seed": 230
+ },
+ {
+  "name": "vampire__heal_pulse__blood",
+  "group": "roster",
+  "character": "vampire",
+  "archetype": "heal_pulse",
+  "element": "blood",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "claw",
+   "size": 1.0
+  },
+  "seed": 231
+ },
+ {
+  "name": "vampire__death_poof__blood",
+  "group": "roster",
+  "character": "vampire",
+  "archetype": "death_poof",
+  "element": "blood",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "claw",
+   "size": 1.0
+  },
+  "seed": 232
+ },
+ {
+  "name": "treasury__coin_burst__gold",
+  "group": "roster",
+  "character": "treasury",
+  "archetype": "coin_burst",
+  "element": "gold",
+  "profile": {
+   "weight": 1,
+   "power": 4,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 240
+ },
+ {
+  "name": "treasury__level_up__gold",
+  "group": "roster",
+  "character": "treasury",
+  "archetype": "level_up",
+  "element": "gold",
+  "profile": {
+   "weight": 1,
+   "power": 4,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 241
+ },
+ {
+  "name": "treasury__summon__gold",
+  "group": "roster",
+  "character": "treasury",
+  "archetype": "summon",
+  "element": "gold",
+  "profile": {
+   "weight": 1,
+   "power": 4,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 242
+ },
+ {
+  "name": "variety__melee_hit__fire__0",
+  "group": "variety",
+  "archetype": "melee_hit",
+  "element": "fire",
+  "profile": {
+   "weight": 0,
+   "power": 2,
+   "weapon": "blade",
+   "size": 1.0
+  },
+  "seed": 500
+ },
+ {
+  "name": "variety__melee_hit__fire__1",
+  "group": "variety",
+  "archetype": "melee_hit",
+  "element": "fire",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "blade",
+   "size": 1.0
+  },
+  "seed": 501
+ },
+ {
+  "name": "variety__melee_hit__fire__2",
+  "group": "variety",
+  "archetype": "melee_hit",
+  "element": "fire",
+  "profile": {
+   "weight": 2,
+   "power": 2,
+   "weapon": "blade",
+   "size": 1.0
+  },
+  "seed": 502
+ },
+ {
+  "name": "variety__melee_hit__fire__3",
+  "group": "variety",
+  "archetype": "melee_hit",
+  "element": "fire",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "claw",
+   "size": 1.0
+  },
+  "seed": 503
+ },
+ {
+  "name": "variety__melee_hit__fire__4",
+  "group": "variety",
+  "archetype": "melee_hit",
+  "element": "fire",
+  "profile": {
+   "weight": 2,
+   "power": 2,
+   "weapon": "blunt",
+   "size": 1.0
+  },
+  "seed": 504
+ },
+ {
+  "name": "variety__melee_hit__fire__5",
+  "group": "variety",
+  "archetype": "melee_hit",
+  "element": "fire",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 505
+ },
+ {
+  "name": "variety__heavy_slam__frost__0",
+  "group": "variety",
+  "archetype": "heavy_slam",
+  "element": "frost",
+  "profile": {
+   "weight": 2,
+   "power": 1,
+   "weapon": "blunt",
+   "size": 1.0
+  },
+  "seed": 600
+ },
+ {
+  "name": "variety__heavy_slam__frost__1",
+  "group": "variety",
+  "archetype": "heavy_slam",
+  "element": "frost",
+  "profile": {
+   "weight": 2,
+   "power": 2,
+   "weapon": "blunt",
+   "size": 1.0
+  },
+  "seed": 601
+ },
+ {
+  "name": "variety__heavy_slam__frost__2",
+  "group": "variety",
+  "archetype": "heavy_slam",
+  "element": "frost",
+  "profile": {
+   "weight": 2,
+   "power": 3,
+   "weapon": "blunt",
+   "size": 1.0
+  },
+  "seed": 602
+ },
+ {
+  "name": "matrix__aoe_blast__fire",
+  "group": "matrix",
+  "archetype": "aoe_blast",
+  "element": "fire",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 700
+ },
+ {
+  "name": "matrix__aoe_blast__frost",
+  "group": "matrix",
+  "archetype": "aoe_blast",
+  "element": "frost",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 700
+ },
+ {
+  "name": "matrix__aoe_blast__toxic",
+  "group": "matrix",
+  "archetype": "aoe_blast",
+  "element": "toxic",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 700
+ },
+ {
+  "name": "matrix__aoe_blast__gold",
+  "group": "matrix",
+  "archetype": "aoe_blast",
+  "element": "gold",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 700
+ },
+ {
+  "name": "matrix__aoe_blast__arcane",
+  "group": "matrix",
+  "archetype": "aoe_blast",
+  "element": "arcane",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 700
+ },
+ {
+  "name": "matrix__aoe_blast__lightning",
+  "group": "matrix",
+  "archetype": "aoe_blast",
+  "element": "lightning",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 700
+ },
+ {
+  "name": "matrix__aoe_blast__holy",
+  "group": "matrix",
+  "archetype": "aoe_blast",
+  "element": "holy",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 700
+ },
+ {
+  "name": "matrix__aoe_blast__shadow",
+  "group": "matrix",
+  "archetype": "aoe_blast",
+  "element": "shadow",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 700
+ },
+ {
+  "name": "matrix__aoe_blast__nature",
+  "group": "matrix",
+  "archetype": "aoe_blast",
+  "element": "nature",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 700
+ },
+ {
+  "name": "matrix__aoe_blast__blood",
+  "group": "matrix",
+  "archetype": "aoe_blast",
+  "element": "blood",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 700
+ },
+ {
+  "name": "matrix__aoe_blast__team_blue",
+  "group": "matrix",
+  "archetype": "aoe_blast",
+  "element": "team_blue",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 700
+ },
+ {
+  "name": "matrix__aoe_blast__team_red",
+  "group": "matrix",
+  "archetype": "aoe_blast",
+  "element": "team_red",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 700
+ },
+ {
+  "name": "hero__meteor_shower__fire",
+  "group": "hero",
+  "archetype": "hero_meteor_shower",
+  "element": "fire",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1
+ },
+ {
+  "name": "hero__frost_prison__frost",
+  "group": "hero",
+  "archetype": "hero_frost_prison",
+  "element": "frost",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1
+ },
+ {
+  "name": "hero__chain_lightning__lightning",
+  "group": "hero",
+  "archetype": "hero_chain_lightning",
+  "element": "lightning",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "extras": [
+   [
+    1.5,
+    -1.0
+   ],
+   [
+    -1.6,
+    -0.8
+   ]
+  ]
+ },
+ {
+  "name": "hero__treasure_fountain__gold",
+  "group": "hero",
+  "archetype": "hero_treasure_fountain",
+  "element": "gold",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1
+ },
+ {
+  "name": "hero__blast3d__fire",
+  "group": "hero",
+  "archetype": "hero_blast3d",
+  "element": "fire",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1
+ },
+ {
+  "name": "hero__slam3d__fire",
+  "group": "hero",
+  "archetype": "hero_slam3d",
+  "element": "fire",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1
+ },
+ {
+  "name": "hero__poof3d__team_blue",
+  "group": "hero",
+  "archetype": "hero_poof3d",
+  "element": "team_blue",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1
+ },
+ {
+  "name": "hero__blast3d__toxic",
+  "group": "hero",
+  "archetype": "hero_blast3d",
+  "element": "toxic",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1
+ },
+ {
+  "name": "hero__inferno_nova__fire",
+  "group": "hero",
+  "archetype": "hero_inferno_nova",
+  "element": "fire",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1
+ },
+ {
+  "name": "hero__tornado__nature",
+  "group": "hero",
+  "archetype": "hero_tornado",
+  "element": "nature",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1
+ },
+ {
+  "name": "hero__lava_fissure__fire",
+  "group": "hero",
+  "archetype": "hero_lava_fissure",
+  "element": "fire",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1
+ },
+ {
+  "name": "hero__divine_judgment__holy",
+  "group": "hero",
+  "archetype": "hero_divine_judgment",
+  "element": "holy",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1
+ },
+ {
+  "name": "hero__void_rift__shadow",
+  "group": "hero",
+  "archetype": "hero_void_rift",
+  "element": "shadow",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1
+ },
+ {
+  "name": "hero__plague_cloud__toxic",
+  "group": "hero",
+  "archetype": "hero_plague_cloud",
+  "element": "toxic",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1
+ },
+ {
+  "name": "hero__arcane_barrage__arcane",
+  "group": "hero",
+  "archetype": "hero_arcane_barrage",
+  "element": "arcane",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1
+ },
+ {
+  "name": "hero__blizzard__frost",
+  "group": "hero",
+  "archetype": "hero_blizzard",
+  "element": "frost",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1
+ },
+ {
+  "name": "hero__thunderstorm__lightning",
+  "group": "hero",
+  "archetype": "hero_thunderstorm",
+  "element": "lightning",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1
+ },
+ {
+  "name": "hero__thorn_eruption__nature",
+  "group": "hero",
+  "archetype": "hero_thorn_eruption",
+  "element": "nature",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1
+ },
+ {
+  "name": "hero__real_blizzard__frost",
+  "group": "hero",
+  "archetype": "hero_real_blizzard",
+  "element": "frost",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1
+ },
+ {
+  "name": "hero__game_gold_rain__gold",
+  "group": "game",
+  "archetype": "hero_game_gold_rain",
+  "element": "gold",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Hero: Gold mage"
+ },
+ {
+  "name": "hero__game_dodo_blessing__holy",
+  "group": "game",
+  "archetype": "hero_game_dodo_blessing",
+  "element": "holy",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Hero: Twin casters"
+ },
+ {
+  "name": "hero__game_dodo_blessing__fire",
+  "group": "game",
+  "archetype": "hero_game_dodo_blessing",
+  "element": "fire",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Hero: Twin casters"
+ },
+ {
+  "name": "hero__game_dodo_blessing__lightning",
+  "group": "game",
+  "archetype": "hero_game_dodo_blessing",
+  "element": "lightning",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Hero: Twin casters"
+ },
+ {
+  "name": "hero__game_heal_paladin__holy",
+  "group": "game",
+  "archetype": "hero_game_heal_paladin",
+  "element": "holy",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Hero: Spark-Paladin"
+ },
+ {
+  "name": "hero__game_heal_warden__arcane",
+  "group": "game",
+  "archetype": "hero_game_heal_warden",
+  "element": "arcane",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Hero: Erzmagier-W\u00e4chter"
+ },
+ {
+  "name": "hero__game_heal_storm__lightning",
+  "group": "game",
+  "archetype": "hero_game_heal_storm",
+  "element": "lightning",
+  "profile": {
+   "weight": 1,
+   "power": 3,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Hero: Donner-Champion"
+ },
+ {
+  "name": "hero__game_vault_leap__gold",
+  "group": "game",
+  "archetype": "hero_game_vault_leap",
+  "element": "gold",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Troop: Tresor-Ritter"
+ },
+ {
+  "name": "hero__game_piggy_shell__gold",
+  "group": "game",
+  "archetype": "hero_game_piggy_shell",
+  "element": "gold",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Troop: Sparschwein-M\u00f6rser"
+ },
+ {
+  "name": "hero__game_interest_beam__gold",
+  "group": "game",
+  "archetype": "hero_game_interest_beam",
+  "element": "gold",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Troop: Zinseszins-Drache"
+ },
+ {
+  "name": "hero__game_frost_clerk__frost",
+  "group": "game",
+  "archetype": "hero_game_frost_clerk",
+  "element": "frost",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Troop: Eis-Prokurist"
+ },
+ {
+  "name": "hero__game_piggy_jump__gold",
+  "group": "game",
+  "archetype": "hero_game_piggy_jump",
+  "element": "gold",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Troop: Sparschwein-Reiter"
+ },
+ {
+  "name": "hero__game_dash_courier__lightning",
+  "group": "game",
+  "archetype": "hero_game_dash_courier",
+  "element": "lightning",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Troop: Blitz-Kurier"
+ },
+ {
+  "name": "hero__game_shield_break__gold",
+  "group": "game",
+  "archetype": "hero_game_shield_break",
+  "element": "gold",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Troop: Tresor-Wachen"
+ },
+ {
+  "name": "hero__game_balloon_pop__gold",
+  "group": "game",
+  "archetype": "hero_game_balloon_pop",
+  "element": "gold",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Troop: Spardosen-Ballon"
+ },
+ {
+  "name": "hero__game_minicube_jabs__team_red",
+  "group": "game",
+  "archetype": "hero_game_minicube_jabs",
+  "element": "team_red",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Troop: Mini-Cube"
+ },
+ {
+  "name": "hero__game_sky_plasma__team_blue",
+  "group": "game",
+  "archetype": "hero_game_sky_plasma",
+  "element": "team_blue",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Troop: Sky-Cube"
+ },
+ {
+  "name": "hero__game_skeleton_smash__team_red",
+  "group": "game",
+  "archetype": "hero_game_skeleton_smash",
+  "element": "team_red",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Troop: Riesen-Skelett"
+ },
+ {
+  "name": "hero__game_megacube_ram__team_red",
+  "group": "game",
+  "archetype": "hero_game_megacube_ram",
+  "element": "team_red",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Troop: Mega-Cube"
+ },
+ {
+  "name": "hero__game_archer_duo__lightning",
+  "group": "game",
+  "archetype": "hero_game_archer_duo",
+  "element": "lightning",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Troop: Spark-Sch\u00fctzen"
+ },
+ {
+  "name": "hero__game_pyro_fireball__fire",
+  "group": "game",
+  "archetype": "hero_game_pyro_fireball",
+  "element": "fire",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Troop: Pyro-Magier"
+ },
+ {
+  "name": "hero__game_whirl__team_red",
+  "group": "game",
+  "archetype": "hero_game_whirl",
+  "element": "team_red",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Troop: Wirbel-K\u00e4mpfer"
+ },
+ {
+  "name": "hero__game_golem_slam__team_red",
+  "group": "game",
+  "archetype": "hero_game_golem_slam",
+  "element": "team_red",
+  "profile": {
+   "weight": 1,
+   "power": 2,
+   "weapon": "magic",
+   "size": 1.0
+  },
+  "seed": 1,
+  "character": "Troop: Golem-Koloss"
+ }
+]

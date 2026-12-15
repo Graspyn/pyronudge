@@ -1,0 +1,16 @@
+{
+ "rounds": 5,
+ "score": 9,
+ "verdict": "at the bar",
+ "criteria": {
+  "shape": 10,
+  "palette": 9.9,
+  "timing": 7.1,
+  "density": 10,
+  "readability": 9.2,
+  "perf": 7.5
+ },
+ "eye": "near",
+ "note": "streaks fall and stick, dust per hit; stuck arrows are pale spikes, no arrow mesh",
+ "sheet": "before/semi_real_05-arrow-rain.jpg"
+}

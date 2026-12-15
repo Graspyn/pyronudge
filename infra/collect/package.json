@@ -1,0 +1,14 @@
+{
+  "name": "@fx/collect",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The upload API of contributions (spec 94c): a Cloudflare Worker with an R2 bucket. Reference implementation; see README.md to deploy your own.",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fx/shared": "*"
+  }
+}

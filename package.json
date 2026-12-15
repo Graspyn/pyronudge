@@ -1,0 +1,66 @@
+{
+  "name": "pyronudge",
+  "version": "0.1.0",
+  "description": "PyroNudge: an open-source studio for game effects, driven by your own AI over MCP or your own API key.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Graspyn/pyronudge"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "app/shared",
+    "app/api",
+    "app/mcp",
+    "app/web",
+    "infra/collect"
+  ],
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "doctor": "node scripts/setup.mjs --check",
+    "dev": "node scripts/dev.mjs",
+    "test": "npm run test --workspaces --if-present && node --test \"scripts/test/*.test.mjs\"",
+    "pree2e": "node scripts/e2e-browser.mjs",
+    "e2e": "playwright test --config app/e2e/playwright.config.ts",
+    "typecheck": "npm run typecheck --workspaces --if-present && tsc -p app/e2e --noEmit",
+    "lint": "eslint . --max-warnings 0",
+    "db:generate": "npm run db:generate -w @fx/api",
+    "models:check": "npm run models:check -w @fx/api",
+    "mcp": "npm run start --silent -w @fx/mcp",
+    "bench": "node --import tsx scripts/bench.mjs",
+    "stress": "node --import tsx scripts/stress.mjs",
+    "bar-bench": "node --import tsx scripts/bar-bench.mjs",
+    "prove-bench": "node --import tsx scripts/prove-bench.mjs",
+    "prove-95c": "node --import tsx scripts/prove-95c.mjs",
+    "prove-96c": "node --import tsx scripts/prove-96c.mjs",
+    "prove-token-cost": "node --import tsx scripts/prove-token-cost.mjs",
+    "prove-97b": "node --import tsx scripts/prove-97b.mjs",
+    "judge": "node --import tsx scripts/judge.mjs",
+    "exemplar-clips": "node --import tsx scripts/exemplar-clips.mjs",
+    "exemplar-timing": "node --import tsx scripts/exemplar-timing.mjs",
+    "exemplar-bar": "node --import tsx scripts/exemplar-bar.mjs",
+    "bar-fixtures": "node --import tsx scripts/bar-fixtures.mjs",
+    "skill": "node --import tsx scripts/fx-skill.mjs",
+    "mcp-parity": "node --import tsx app/mcp/scripts/parity.ts",
+    "knowledge:aggregate": "node --import tsx scripts/knowledge-aggregate.mjs",
+    "knowledge:keygen": "node --import tsx scripts/knowledge-keygen.mjs",
+    "export-web": "node scripts/export-web.mjs",
+    "check:names": "node scripts/check-names.mjs",
+    "check:licenses": "node scripts/check-licenses.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "@playwright/test": "1.63.0",
+    "@types/node": "^22.19.0",
+    "eslint": "^9.39.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.0.0",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.72.2",
+    "vitest": "^5.1.0"
+  }
+}

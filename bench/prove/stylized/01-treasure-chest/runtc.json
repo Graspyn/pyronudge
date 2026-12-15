@@ -1,0 +1,28 @@
+{
+ "effectId": "01a2748d-2370-768c-a29a-e5ec922b94e9",
+ "rounds": 8,
+ "forced": true,
+ "eye": "near",
+ "note": "The chest with wood and gold bands pops in, the lid swings open and coins and gems in three colours fountain out: this part is as good as in 96c. Two faults remain from the last of the eight rounds: at the end the body is gone while the lid still fades in the air, and it is 4 draw calls (36 %) over the light budget.",
+ "exemplar": "stylized__pickup",
+ "recipesReturned": [],
+ "recipesUsed": [],
+ "calls": {
+  "total": 40,
+  "plan_parts": 1,
+  "get_effect_catalogue": 1,
+  "compose_effect": 1,
+  "use_exemplar": 1,
+  "edits": 8,
+  "get_effect": 9,
+  "make_mesh": 2,
+  "update_effect_layers": 5,
+  "refused": 1,
+  "set_stage": 3,
+  "render_clip": 4,
+  "check_bar": 4,
+  "auto_sound": 4,
+  "finish_effect": 4,
+  "look_check": 1
+ }
+}

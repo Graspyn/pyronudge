@@ -1,0 +1,125 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "realistic__sword_trail__lightning",
+  "name": "Sword trail",
+  "style_pack": "realistic",
+  "target": "desktop",
+  "class": "hero",
+  "role": "strike",
+  "palette": "lightning",
+  "seed": 7,
+  "scale": 1.0,
+  "tier": 2,
+  "length": 1.8,
+  "impact": 0.6,
+  "focus": [
+    0.0,
+    0.899999976158142,
+    0.0
+  ],
+  "tags": [
+    "sword_trail",
+    "realistic"
+  ],
+  "stage": {
+    "performer": {
+      "character": "default:fighter",
+      "animation": "strike_spin"
+    },
+    "target": {
+      "character": "default:target",
+      "animation": "hit_heavy"
+    },
+    "backdrop": "dark",
+    "ground": "dark"
+  },
+  "layers": [
+    {
+      "type": "trail",
+      "window": 0.28,
+      "erosion": 0.6,
+      "soft_width": 1.6,
+      "soft_opacity": 0.4,
+      "span_to": "weapon_grip",
+      "span": 0.85,
+      "copies": 3,
+      "copy_lag": 0.025,
+      "life": 0.75,
+      "intensity": 2.4,
+      "anchor_follow": "continuous",
+      "start_at": "windup"
+    },
+    {
+      "type": "trail",
+      "window": 0.35,
+      "width": 0.4,
+      "width_tail": 0.05,
+      "erosion": 0.7,
+      "soft_width": 2.5,
+      "soft_opacity": 0.3,
+      "facing": "plane",
+      "center": [
+        -1.10000002384186,
+        0.949999988079071,
+        0.0
+      ],
+      "radius": 1.5,
+      "turns": 1.6,
+      "tilt": [
+        10.0,
+        0.0,
+        -8.0
+      ],
+      "copies": 4,
+      "copy_spread": 0.16,
+      "copy_lag": 0.03,
+      "life": 0.7,
+      "intensity": 2.2,
+      "anchor": "none",
+      "start_at": "windup"
+    },
+    {
+      "type": "flare",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "life": 0.45,
+      "intensity": 3.0,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "glow"
+      ],
+      "count": 90,
+      "origin_radius": 0.15,
+      "direction": [
+        -0.200000002980232,
+        0.5,
+        0.0
+      ],
+      "cone_deg": 85.0,
+      "speed_min": 2.5,
+      "speed_max": 8.5,
+      "gravity": 5.0,
+      "drag": 1.6,
+      "bounce": 0.2,
+      "friction": 0.9,
+      "life_min": 0.9,
+      "size_jitter": 0.5,
+      "stretch": 2.5,
+      "heat_min": 0.75,
+      "shrink": 0.3,
+      "life": 1.8,
+      "additive": true,
+      "intensity": 2.2,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    }
+  ]
+}

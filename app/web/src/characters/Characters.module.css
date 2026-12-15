@@ -1,0 +1,332 @@
+/* The Characters tab and the character page (docs/archive/specs/50-character-first.md, section 4). */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: calc(var(--u) * 4);
+  padding: calc(var(--u) * 4);
+  overflow: auto;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+  color: var(--text);
+  text-decoration: none;
+}
+.card:hover {
+  border-color: var(--line-strong);
+  background: var(--raised);
+}
+.card:focus-visible {
+  outline-offset: 2px;
+}
+.cardBody {
+  display: flex;
+  flex-direction: column;
+  gap: var(--u);
+  padding: calc(var(--u) * 2) calc(var(--u) * 3) calc(var(--u) * 3);
+  border-top: var(--hairline) solid var(--line);
+}
+.cardName {
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.cardMeta {
+  font-family: var(--font-mono);
+  font-size: var(--size-label);
+  color: var(--text-2);
+}
+.uploading {
+  composes: card;
+  justify-content: center;
+  align-items: center;
+  min-height: 160px;
+  color: var(--text-2);
+}
+
+.turntable {
+  position: relative;
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+}
+.turntableSmall {
+  height: 48px;
+  width: 40px;
+  background: transparent;
+}
+.frames {
+  position: absolute;
+  inset: 0;
+  background-size: 800% 100%;
+  background-repeat: no-repeat;
+  background-position: 0 0;
+}
+.card:hover .frames {
+  animation: spin 1.6s steps(7, jump-none) infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .card:hover .frames {
+    animation: none;
+  }
+}
+@keyframes spin {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 100% 0;
+  }
+}
+.plainFigure,
+.noneFigure {
+  height: 70%;
+  fill: none;
+  stroke: var(--text-2);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.noneFigure {
+  stroke-dasharray: 3 3;
+  opacity: 0.6;
+}
+
+/* the character page */
+.page {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr) 300px;
+}
+.side {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: auto;
+  background: var(--panel);
+}
+.side:first-child {
+  border-right: var(--hairline) solid var(--line);
+}
+.side:last-child {
+  border-left: var(--hairline) solid var(--line);
+}
+.sideHead {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 2);
+  min-height: 40px;
+  padding: 0 calc(var(--u) * 3);
+  border-bottom: var(--hairline) solid var(--line);
+}
+.moves {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.move {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 2);
+  width: 100%;
+  min-height: 36px;
+  padding: 0 calc(var(--u) * 3);
+  border: 0;
+  border-bottom: var(--hairline) solid var(--line);
+  background: transparent;
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+.move:hover {
+  background: var(--raised);
+}
+.move[aria-selected='true'] {
+  background: var(--raised);
+  box-shadow: inset 2px 0 0 var(--accent);
+}
+.moveName {
+  flex: 1 1 auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.moveMeta {
+  font-family: var(--font-mono);
+  font-size: var(--size-label);
+  color: var(--text-2);
+}
+
+.centre {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+}
+.viewport {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 240px;
+  background: var(--stage, #1c2026);
+}
+.viewportNote {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-2);
+  padding: calc(var(--u) * 4);
+  text-align: center;
+}
+.controls {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 2);
+  padding: calc(var(--u) * 2) calc(var(--u) * 3);
+  border-top: var(--hairline) solid var(--line);
+  background: var(--panel);
+}
+.time {
+  font-family: var(--font-mono);
+  font-size: var(--size-label);
+  color: var(--text-2);
+  min-width: 96px;
+}
+
+/* the move's time line with the event markers */
+.track {
+  position: relative;
+  height: 70px;
+  margin: 0 calc(var(--u) * 4);
+  touch-action: none;
+  cursor: pointer;
+}
+.trackLine {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 40px;
+  height: 2px;
+  background: var(--line-strong);
+}
+.phase {
+  position: absolute;
+  top: 36px;
+  height: 26px;
+  border-left: var(--hairline) solid var(--line-strong);
+  font-size: 10px;
+  color: var(--text-2);
+  padding-left: 2px;
+  padding-top: 12px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.playhead {
+  position: absolute;
+  top: 30px;
+  bottom: 8px;
+  width: 1px;
+  background: var(--text);
+  pointer-events: none;
+}
+.marker {
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font-size: 11px;
+  cursor: ew-resize;
+  touch-action: none;
+}
+.marker:disabled {
+  cursor: default;
+}
+.markerDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2px solid var(--panel);
+  margin-top: 36px;
+}
+.markerLabel {
+  position: absolute;
+  top: 0;
+  white-space: nowrap;
+}
+.markerUser .markerLabel {
+  font-weight: 600;
+}
+
+.effects {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.effect {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 2);
+  min-height: 36px;
+  padding: 0 calc(var(--u) * 3);
+  border-bottom: var(--hairline) solid var(--line);
+}
+.effect a {
+  flex: 1 1 auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.sideNote {
+  padding: calc(var(--u) * 3);
+  color: var(--text-2);
+}
+.sideAction {
+  padding: calc(var(--u) * 3);
+  border-bottom: var(--hairline) solid var(--line);
+}
+.sideAction button {
+  width: 100%;
+  justify-content: center;
+}
+
+/* "Which files work": the folded upload guide above the characters */
+.help {
+  color: var(--text-2);
+  font-size: 13px;
+  max-width: 820px;
+}
+.help summary {
+  cursor: pointer;
+  color: var(--text);
+}
+.help dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: calc(var(--u) * 2) calc(var(--u) * 3);
+  margin: calc(var(--u) * 2) 0 0;
+}
+.help dl > div {
+  display: contents;
+}
+.help dt {
+  color: var(--text);
+  font-weight: 600;
+}
+.help dd {
+  margin: 0;
+}

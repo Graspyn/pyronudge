@@ -1,0 +1,11 @@
+{
+ "brief": "An ice lance flies from the caster and shatters on the target",
+ "look": "anime",
+ "changes": [
+  "Brief: it was a frost-tinted lightning bolt with a pale mist (the nearest exemplar was the lightning shot). Side by side with the north stars it read as lightning, not ice; it now flies as an ice shard with shard puffs on the anime ice palette.",
+  "Shape: the hit grows a cel-shaded crystal cluster that shatters into slowly turning shards, with a crisp ice arc and a white glint core.",
+  "Readability: the pale full-screen mist (contrast 10 %, 76 % still on screen at the end) is gone; a small cel frost puff takes its place."
+ ],
+ "verdict": "better",
+ "note": "The clearest catch of the bench: the first build scored fine on most criteria but was a lightning bolt. Only the side-by-side sheet showed it; now it is an ice lance."
+}

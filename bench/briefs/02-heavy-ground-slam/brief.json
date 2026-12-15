@@ -1,0 +1,12 @@
+{
+  "description": "A heavy ground slam: a shock ring spreading over the floor, a dust and rubble burst, and a short camera-sized thump, about 0.8 seconds.",
+  "role": "style",
+  "target": "mobile",
+  "references": [
+    {
+      "file": "key.png",
+      "role": "style",
+      "note": "the colours and shapes"
+    }
+  ]
+}

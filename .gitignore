@@ -1,0 +1,36 @@
+.godot/
+*.import
+engine/cap_*/
+engine/jobs_graph*.json
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+__pycache__/
+.DS_Store
+engine/build/
+# written by the editor import that tools/export_web.sh runs
+*.uid
+.claude/worktrees/
+# app
+app/.data/
+app/.data-*/
+test-results/
+playwright-report/
+app/e2e/.output/
+.pytest_cache/
+
+# agent bench output
+bench/out/
+*.tsbuildinfo
+
+# the nightly aggregator writes here (npm run knowledge:aggregate)
+knowledge-out/
+
+# reference clips for the bench (not in the repository, see bench/briefs/10-spin-lightning-strike)
+bench/reference/
+
+# made by npm run setup: the Python environment and the downloaded Godot
+.venv/
+.tools/

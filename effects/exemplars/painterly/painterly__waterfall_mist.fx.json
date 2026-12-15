@@ -1,0 +1,269 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "painterly__waterfall_mist",
+  "name": "painterly__waterfall_mist",
+  "style_pack": "painterly",
+  "target": "mobile",
+  "class": "medium",
+  "role": "area",
+  "palette": "frost",
+  "seed": 7,
+  "scale": 1,
+  "tier": 2,
+  "length": 2.4,
+  "impact": 0,
+  "focus": [
+    0,
+    1,
+    0
+  ],
+  "tags": [
+    "waterfall_mist",
+    "painterly"
+  ],
+  "stage": {
+    "ground": "calm",
+    "target": {
+      "character": "none"
+    },
+    "backdrop": "calm",
+    "performer": {
+      "character": "none"
+    }
+  },
+  "layers": [
+    {
+      "type": "mesh",
+      "shape": "quad",
+      "offset": [
+        0,
+        1.7,
+        -0.6
+      ],
+      "size": [
+        1.4,
+        3.4,
+        1
+      ],
+      "face": "none",
+      "material": {
+        "base": {
+          "tex": "lib_noise_streaks",
+          "scale": [
+            2,
+            1
+          ],
+          "rotate": 1.5708,
+          "scroll": [
+            0,
+            1.8
+          ],
+          "r_alpha": 0.35
+        },
+        "mask": {
+          "tex": "lib_glow_soft",
+          "power": 0.25
+        },
+        "edges": {
+          "u0": 0.15,
+          "u1": 0.15
+        }
+      },
+      "start": 0,
+      "life": 2.4,
+      "ramp_lo": 0.55,
+      "ramp_hi": 1,
+      "opacity": 0.95
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "pool"
+      ],
+      "mode": 1,
+      "offset": [
+        0,
+        0.02,
+        -0.19999999999999996
+      ],
+      "size_from": 2.6,
+      "size_to": 2.6,
+      "random_spin": false,
+      "life": 2.4,
+      "ramp_lo": 0.35,
+      "ramp_hi": 0.8,
+      "opacity": 0.9
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_sim_splash_toon"
+      ],
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "count": 3,
+      "offset": [
+        0,
+        0.35,
+        -0.39999999999999997
+      ],
+      "spread": 0.35,
+      "size_from": 1,
+      "size_to": 1,
+      "random_spin": false,
+      "copy_delay": 0.3,
+      "fb_rate": 18,
+      "life": 2.4,
+      "ramp_lo": 0.55,
+      "ramp_hi": 1,
+      "toon": true,
+      "outline": 0.08
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "puff0",
+        "puff1",
+        "puff2",
+        "puff3"
+      ],
+      "orient": 1,
+      "count": 26,
+      "origin": [
+        0,
+        0.25,
+        -0.3
+      ],
+      "origin_radius": 0.4,
+      "direction": [
+        0,
+        0.2,
+        1
+      ],
+      "cone_deg": 70,
+      "flat": 0.7,
+      "speed_min": 0.4,
+      "speed_max": 0.9,
+      "gravity": -0.1,
+      "drag": 0.4,
+      "life_min": 1,
+      "size": 0.7,
+      "size_jitter": 0.4,
+      "stretch": 1,
+      "spin_speed": 0.5,
+      "delay_jitter": 1,
+      "heat_min": 0.85,
+      "heat_max": 1,
+      "shrink": 0.2,
+      "start": 0,
+      "life": 2.4,
+      "opacity": 0.85,
+      "toon": true,
+      "outline": 0.08
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "lib_shape_droplet_toon"
+      ],
+      "orient": 1,
+      "count": 40,
+      "origin": [
+        0,
+        0.2,
+        -0.39999999999999997
+      ],
+      "origin_radius": 0.5,
+      "direction": [
+        0,
+        1,
+        0.5
+      ],
+      "cone_deg": 50,
+      "speed_min": 1.5,
+      "speed_max": 3.2,
+      "gravity": 9,
+      "drag": 0.3,
+      "life_min": 0.4,
+      "size": 0.12,
+      "size_jitter": 0.4,
+      "stretch": 1,
+      "delay_jitter": 1,
+      "heat_min": 0.6,
+      "heat_max": 1,
+      "cells": [
+        4,
+        4
+      ],
+      "cell_rate": 10,
+      "start": 0,
+      "life": 2.4,
+      "toon": true,
+      "outline": 0.08
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_brush_dab"
+      ],
+      "count": 5,
+      "spread": 0.9,
+      "outward": 1.6,
+      "rise": 1.2,
+      "size_from": 0.35,
+      "size_to": 0.7,
+      "size_jitter": 0.4,
+      "heat_jitter": 0.3,
+      "fade_out": 0.5,
+      "random_spin": true,
+      "delay_jitter": 0.15,
+      "start": 0.0,
+      "life": 2.4,
+      "ramp_lo": 0.5,
+      "ramp_hi": 0.95,
+      "opacity": 0.85,
+      "anchor": "root"
+    },
+    {
+      "type": "grade",
+      "lift": [
+        0.03,
+        0.02,
+        0
+      ],
+      "gamma": [
+        1,
+        1,
+        1
+      ],
+      "gain": [
+        1.02,
+        1,
+        0.96
+      ],
+      "saturation": 0.9,
+      "contrast": 0.95,
+      "amount": 1,
+      "fade_in": 0,
+      "fade_out": 0.15,
+      "start": 0,
+      "life": 2.4
+    },
+    {
+      "type": "stylize",
+      "amount": 1,
+      "fade_in": 0,
+      "fade_out": 0.15,
+      "paint": 4,
+      "edges": 0,
+      "grain": 0.12,
+      "boil": 3,
+      "start": 0,
+      "life": 2.4
+    }
+  ]
+}

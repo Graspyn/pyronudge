@@ -1,0 +1,43 @@
+.stage {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--u) * 2);
+}
+.why {
+  margin: 0;
+}
+.dim {
+  color: var(--text-2);
+}
+.slot {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  gap: calc(var(--u) * 1) calc(var(--u) * 2);
+  align-items: center;
+}
+.slot select {
+  min-width: 0;
+  width: 100%;
+}
+.slot select + select {
+  grid-column: 2;
+}
+.label {
+  color: var(--text-2);
+}
+.warnings {
+  margin: 0;
+  padding-left: calc(var(--u) * 4);
+  color: var(--text-2);
+}
+.slot:has(.change) {
+  grid-template-columns: 72px minmax(0, 1fr) auto;
+}
+.fixed {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.change {
+  color: var(--accent);
+}

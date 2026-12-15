@@ -1,0 +1,142 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "realistic__impact_frames__fire",
+  "name": "Impact frames",
+  "style_pack": "realistic",
+  "target": "desktop",
+  "class": "hero",
+  "role": "strike",
+  "palette": "fire",
+  "seed": 7,
+  "scale": 1.0,
+  "tier": 2,
+  "length": 2.0,
+  "impact": 0.6,
+  "focus": [
+    0.0,
+    0.9,
+    0.0
+  ],
+  "tags": [
+    "impact_frames",
+    "realistic"
+  ],
+  "stage": {
+    "performer": {
+      "character": "default:fighter",
+      "animation": "strike_heavy"
+    },
+    "target": {
+      "character": "default:target",
+      "animation": "hit_heavy"
+    },
+    "backdrop": "dark",
+    "ground": "dark"
+  },
+  "layers": [
+    {
+      "type": "impact_frame",
+      "style": "burst",
+      "frames": 2,
+      "strength": 1.0,
+      "tint_from_palette": true,
+      "color_at": 0.95,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "falloff": 0.25,
+      "vignette": 0.5,
+      "vignette_time": 0.3,
+      "hitstop": 0.12,
+      "life": 0.4,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "impact_frame",
+      "style": "chroma",
+      "strength": 1.0,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "start": 0.1,
+      "life": 0.35,
+      "anchor": "target:chest",
+      "start_at": "contact",
+      "max_px": 1.0
+    },
+    {
+      "type": "grade",
+      "lift": [
+        0.0,
+        0.02,
+        0.06
+      ],
+      "gamma": [
+        0.9,
+        0.95,
+        1.1
+      ],
+      "gain": [
+        0.85,
+        0.92,
+        1.1
+      ],
+      "saturation": 0.7,
+      "contrast": 1.15,
+      "fade_in": 0.05,
+      "life": 1.0,
+      "start_at": "contact"
+    },
+    {
+      "type": "flare",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "size": 1.2,
+      "life": 0.2,
+      "intensity": 3.0,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "spark_field",
+      "count": 600,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "direction": [
+        -0.3,
+        0.7,
+        -0.15
+      ],
+      "spread": 75.0,
+      "speed_min": 5.0,
+      "speed_max": 13.0,
+      "gravity": 9.8,
+      "drag": 1.2,
+      "life": 1.4,
+      "size": 0.03,
+      "stretch": 9.0,
+      "stretch_speed": 10.0,
+      "soft": 2.0,
+      "core": 1.0,
+      "core_width": 0.3,
+      "tail_fade": 1.0,
+      "heat_from": 0.85,
+      "heat_to": 0.45,
+      "intensity": 1.1,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    }
+  ]
+}

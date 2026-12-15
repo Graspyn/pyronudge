@@ -1,0 +1,81 @@
+{
+  "note": "ElevenLabs has no price API this key can read. Prices are copied from the pages named in each entry, on the date given. Image and video prices are not published for the API, so they are null.",
+  "models": [
+    {
+      "modelId": "eleven_text_to_sound_v3",
+      "kind": "sound",
+      "name": "Eleven Sound Effects v3",
+      "description": "Sound effects from a description, 0.5 to 30 seconds, optionally looping. MP3 44.1 kHz.",
+      "price": { "amount": 0.12, "unit": "minutes", "currency": "USD" },
+      "source": "https://elevenlabs.io/pricing/api",
+      "checked": "2026-11-12"
+    },
+    {
+      "modelId": "eleven_text_to_sound_v2",
+      "kind": "sound",
+      "name": "Eleven Sound Effects v2",
+      "description": "The previous sound effects model. ElevenLabs removes it on 1 March 2027.",
+      "price": { "amount": 0.12, "unit": "minutes", "currency": "USD" },
+      "source": "https://elevenlabs.io/pricing/api",
+      "checked": "2026-11-12"
+    },
+    {
+      "modelId": "gemini-3.1-flash-image",
+      "kind": "image",
+      "name": "Gemini 3.1 Flash Image (ElevenLabs)",
+      "description": "Google's image model through ElevenLabs Image & Video. Needs an ElevenLabs Pro plan.",
+      "price": null,
+      "source": "https://elevenlabs.io/docs/api-reference/flows/image/create",
+      "checked": "2026-11-12"
+    },
+    {
+      "modelId": "gemini-2.5-flash-image",
+      "kind": "image",
+      "name": "Gemini 2.5 Flash Image (ElevenLabs)",
+      "description": "Google's earlier fast image model through ElevenLabs Image & Video. Needs an ElevenLabs Pro plan.",
+      "price": null,
+      "source": "https://elevenlabs.io/docs/api-reference/flows/image/create",
+      "checked": "2026-11-12"
+    },
+    {
+      "modelId": "gemini-3-pro-image",
+      "kind": "image",
+      "name": "Gemini 3 Pro Image (ElevenLabs)",
+      "description": "Google's high-quality image model through ElevenLabs Image & Video. Needs an ElevenLabs Pro plan.",
+      "price": null,
+      "source": "https://elevenlabs.io/docs/api-reference/flows/image/create",
+      "checked": "2026-11-12"
+    },
+    {
+      "modelId": "gpt-image-2",
+      "kind": "image",
+      "name": "GPT Image 2 (ElevenLabs)",
+      "description": "OpenAI's image model through ElevenLabs Image & Video. Needs an ElevenLabs Pro plan.",
+      "price": null,
+      "source": "https://elevenlabs.io/docs/api-reference/flows/image/create",
+      "checked": "2026-11-12"
+    },
+    {
+      "modelId": "veo-3.1-fast-generate-001",
+      "kind": "video",
+      "name": "Veo 3.1 Fast (ElevenLabs)",
+      "description": "Google Veo 3.1 Fast through ElevenLabs Image & Video, 4, 6 or 8 seconds. Needs an ElevenLabs Pro plan.",
+      "durations": [4, 6, 8],
+      "aspectRatio": "16:9",
+      "price": null,
+      "source": "https://elevenlabs.io/docs/api-reference/flows/video/create",
+      "checked": "2026-11-12"
+    },
+    {
+      "modelId": "veo-3.1-generate-001",
+      "kind": "video",
+      "name": "Veo 3.1 (ElevenLabs)",
+      "description": "Google Veo 3.1 through ElevenLabs Image & Video, 4, 6 or 8 seconds. Needs an ElevenLabs Pro plan.",
+      "durations": [4, 6, 8],
+      "aspectRatio": "16:9",
+      "price": null,
+      "source": "https://elevenlabs.io/docs/api-reference/flows/video/create",
+      "checked": "2026-11-12"
+    }
+  ]
+}

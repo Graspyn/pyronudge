@@ -1,0 +1,13 @@
+{
+  "name": "impact_flash",
+  "description": "The hit moment: a white core pop, a saturated colour pop, a chunky impact star and six fat sparks, drawn on top of units, plus the hit flash on the target. Full size on the first frame, gone by 0.45 s.",
+  "use": "Every hit, slam, projectile arrival and block. Put it on the point of contact (anchor target:chest for a strike or a shot).",
+  "origin": [0, 0.95, 0.35],
+  "layers": [
+    {"type": "sprite", "textures": ["glow_hard"], "start": 0, "start_at": "impact", "life": 0.08, "size_from": 0.45, "size_to": 0.6, "additive": true, "ramp_lo": 0.8, "offset": [0, 0.95, 0.35], "on_top": true},
+    {"type": "sprite", "textures": ["glow_hard"], "start": 0, "start_at": "impact", "life": 0.13, "size_from": 0.7, "size_to": 1.1, "ramp_lo": 0.6, "ramp_hi": 0.9, "offset": [0, 0.95, 0.35], "on_top": true},
+    {"type": "sprite", "textures": ["impact0", "impact3"], "start": 0, "start_at": "impact", "life": 0.18, "size_from": 0.9, "size_to": 1.9, "ramp_lo": 0.44, "ramp_hi": 0.9, "offset": [0, 0.95, 0.35], "on_top": true},
+    {"type": "sparks", "textures": ["spark_ck"], "start": 0, "start_at": "impact", "life": 0.45, "count": 6, "additive": true, "ramp_lo": 0.3, "origin": [0, 0.95, 0.35], "on_top": true},
+    {"type": "hitflash", "start": 0, "start_at": "impact", "life": 0.12}
+  ]
+}

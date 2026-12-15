@@ -1,0 +1,397 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "stylized__area_ice",
+  "name": "Ice area burst",
+  "style_pack": "stylized-mobile",
+  "target": "mobile",
+  "class": "medium",
+  "role": "area",
+  "palette": "frost",
+  "seed": 7,
+  "scale": 1,
+  "tier": 2,
+  "length": 1.8,
+  "impact": 0.5,
+  "focus": [
+    0,
+    0.9,
+    0
+  ],
+  "tags": [
+    "area_ice",
+    "stylized"
+  ],
+  "stage": {
+    "ground": "calm",
+    "target": {
+      "animation": "hit_heavy",
+      "character": "default:target"
+    },
+    "backdrop": "calm",
+    "performer": {
+      "animation": "cast",
+      "character": "default:fighter"
+    }
+  },
+  "layers": [
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "size_from": 0.1,
+      "size_to": 0.6,
+      "size_ease": 0.6,
+      "fade_out": 0.05,
+      "start": -0.35,
+      "life": 0.35,
+      "additive": true,
+      "ramp_lo": 0.6,
+      "on_top": true,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous",
+      "start_at": "release"
+    },
+    {
+      "type": "spark_field",
+      "count": 120,
+      "emit": "ring",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "radius": 0.9,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "spread": 50,
+      "speed_min": 0.3,
+      "speed_max": 0.6,
+      "gravity": 0,
+      "drag": 1.6,
+      "size": 0.025,
+      "stretch": 6,
+      "core": 0.5,
+      "core_width": 0.3,
+      "tail_fade": 1,
+      "heat_from": 0.86,
+      "heat_to": 0.7,
+      "collide": false,
+      "start": -0.35,
+      "life": 0.4,
+      "intensity": 1.5,
+      "anchor": "hand_r",
+      "start_at": "release",
+      "attract": 8,
+      "attract_point": [
+        0,
+        0,
+        0
+      ],
+      "attract_radius": 2,
+      "anchor_follow": "continuous"
+    },
+    {
+      "type": "ground_mark",
+      "mark": "frost_pool",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "size": 3.6,
+      "grow": 0.2,
+      "fade_out": 0.5,
+      "cool_time": 1.2,
+      "glow": 1.2,
+      "start": 0,
+      "life": 1.6,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "crystals",
+      "count": 11,
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "radius": 0.9,
+      "height": 2.2,
+      "height_jitter": 0.35,
+      "thickness": 0.45,
+      "lean_deg": 28,
+      "grow": 0.08,
+      "stagger": 0.02,
+      "shatter_at": 0.7,
+      "life": 1.3,
+      "anchor": "target:ground",
+      "start_at": "release",
+      "pop_in": 0.2,
+      "pop_ease": "elastic",
+      "pop_amount": 0.35,
+      "pop_from": 0.55
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "pt_shard"
+      ],
+      "count": 14,
+      "origin": [
+        0,
+        0.5,
+        0
+      ],
+      "origin_radius": 0.4,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "cone_deg": 70,
+      "speed_min": 4,
+      "speed_max": 8,
+      "gravity": 11,
+      "drag": 0.8,
+      "bounce": 0.25,
+      "life_min": 0.5,
+      "size": 0.3,
+      "size_jitter": 0.3,
+      "stretch": 1,
+      "spin_speed": 7,
+      "heat_min": 0.6,
+      "heat_max": 0.95,
+      "life": 0.9,
+      "toon": true,
+      "outline": 0.22,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "smoke",
+      "texture": "lib_sim_smoke_puff_toon",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "count": 8,
+      "emit": "ring",
+      "offset": [
+        0,
+        0.25,
+        0
+      ],
+      "radius": 0.7,
+      "speed_min": 1.0,
+      "speed_max": 2.0,
+      "outward": 1.2,
+      "drag": 2.5,
+      "rise": 0.25,
+      "puff_life": 1.0,
+      "life_jitter": 0.3,
+      "size_from": 0.6,
+      "size_to": 1.4,
+      "spin": 0.3,
+      "fade_in": 0.03,
+      "fade_out": 0.5,
+      "color_at": 0.95,
+      "smoke_sat": 0.5,
+      "motion": 1,
+      "toon_steps": 3,
+      "dissolve": 0.5,
+      "start": 0.02,
+      "life": 1.2,
+      "pop_in": 0.1,
+      "pop_ease": "back",
+      "pop_amount": 0.3,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "impact_frame",
+      "style": "none",
+      "hitstop": 0.1,
+      "start": 0,
+      "life": 0.12,
+      "start_at": "release"
+    },
+    {
+      "type": "debris",
+      "toon": true,
+      "start_at": "release",
+      "anchor": "target:ground",
+      "shape": 1,
+      "count": 7,
+      "origin": [
+        0,
+        0.4,
+        0
+      ],
+      "size": 0.42,
+      "size_jitter": 0.4,
+      "speed_min": 3.5,
+      "speed_max": 6.5,
+      "cone_deg": 50,
+      "gravity": 15,
+      "bounce": 0.45,
+      "tumble": 9,
+      "tint": [
+        0.62,
+        0.88,
+        1.0,
+        1
+      ],
+      "shine": 0.9,
+      "spawn_pop": 0.06,
+      "land_squash": 0.5,
+      "life": 1.05
+    },
+    {
+      "type": "debris",
+      "toon": true,
+      "start_at": "release",
+      "anchor": "target:ground",
+      "shape": 0,
+      "count": 6,
+      "origin": [
+        0,
+        0.3,
+        0
+      ],
+      "size": 0.22,
+      "size_jitter": 0.4,
+      "speed_min": 3,
+      "speed_max": 6,
+      "cone_deg": 55,
+      "gravity": 15,
+      "bounce": 0.45,
+      "tumble": 10,
+      "tint": [
+        0.82,
+        0.93,
+        1.0,
+        1
+      ],
+      "shine": 0.6,
+      "spawn_pop": 0.05,
+      "land_squash": 0.5,
+      "life": 1.0
+    },
+    {
+      "type": "shake",
+      "amplitude": 0.1,
+      "frequency": 24,
+      "life": 0.22,
+      "start_at": "release"
+    },
+    {
+      "type": "spark_field",
+      "count": 200,
+      "emit": "ring",
+      "offset": [
+        0,
+        0.2,
+        0
+      ],
+      "radius": 0.4,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "spread": 45,
+      "speed_min": 3,
+      "speed_max": 7,
+      "gravity": 6,
+      "drag": 1.6,
+      "size": 0.025,
+      "stretch": 9,
+      "core": 0.5,
+      "core_width": 0.3,
+      "tail_fade": 1,
+      "heat_from": 0.86,
+      "heat_to": 0.65,
+      "collide": true,
+      "start": 0,
+      "life": 0.8,
+      "intensity": 1.8,
+      "anchor": "target:ground",
+      "start_at": "release",
+      "outward": 2.2
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "shock_ck"
+      ],
+      "mode": 1,
+      "offset": [
+        0,
+        0.04,
+        0
+      ],
+      "size_from": 0.6,
+      "size_to": 3.0,
+      "size_ease": 5,
+      "fade_out": 0.6,
+      "random_spin": false,
+      "start": 0,
+      "life": 0.38,
+      "ramp_lo": 0.45,
+      "ramp_hi": 0.9,
+      "additive": true,
+      "intensity": 1.2,
+      "pop_in": 0.06,
+      "pop_ease": "back",
+      "pop_amount": 0.35,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "light",
+      "offset": [
+        0,
+        1.0,
+        0
+      ],
+      "energy": 2.5,
+      "light_range": 2.4,
+      "color_at": 0.6,
+      "pop": 0.03,
+      "hold": 0.3,
+      "decay": 0.5,
+      "start": 0,
+      "life": 1.0,
+      "follow": true,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "distort",
+      "shape": "ring",
+      "facing": "ground",
+      "offset": [
+        0,
+        0.05,
+        0
+      ],
+      "size": 2.4,
+      "size_from": 0.3,
+      "strength": 0.8,
+      "rim": 0.3,
+      "color_at": 0.7,
+      "start": 0,
+      "life": 0.45,
+      "anchor": "target:ground",
+      "start_at": "release",
+      "chroma": 0.3
+    }
+  ]
+}

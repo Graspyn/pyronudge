@@ -1,0 +1,348 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "realistic__beam__arcane",
+  "name": "Beam with a hit splash",
+  "style_pack": "realistic",
+  "target": "desktop",
+  "class": "medium",
+  "role": "shot",
+  "palette": "arcane",
+  "seed": 7,
+  "scale": 1,
+  "tier": 2,
+  "length": 2.2,
+  "impact": 1,
+  "focus": [
+    0,
+    0.9,
+    0
+  ],
+  "tags": [
+    "beam",
+    "realistic",
+    "events"
+  ],
+  "stage": {
+    "target": {
+      "animation": "hit_heavy",
+      "character": "default:target"
+    },
+    "performer": {
+      "animation": "cast",
+      "character": "default:fighter"
+    }
+  },
+  "layers": [
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_pt_magic_circle"
+      ],
+      "mode": 1,
+      "offset": [
+        0,
+        0.03,
+        0
+      ],
+      "size_from": 1.2,
+      "size_to": 1.8,
+      "fade_in": 0.5,
+      "fade_out": 0.3,
+      "random_spin": false,
+      "spin_speed": 0.6,
+      "start": 0.1,
+      "life": 1.3,
+      "additive": true,
+      "ramp_lo": 0.4,
+      "opacity": 0.7,
+      "anchor": "root"
+    },
+    {
+      "type": "spark_field",
+      "count": 1600,
+      "emit": "volume",
+      "radius": 0.6,
+      "emit_time": 0.75,
+      "spread": 180,
+      "speed_min": 0,
+      "speed_max": 0.2,
+      "outward": -2.2,
+      "gravity": 0,
+      "drag": 0,
+      "collide": false,
+      "life_jitter": 0.3,
+      "size": 0.01,
+      "stretch": 5,
+      "stretch_speed": 3,
+      "heat_from": 0.7,
+      "heat_to": 1,
+      "fade_in": 0.4,
+      "start": 0.15,
+      "life": 0.25,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_glow_soft"
+      ],
+      "size_from": 0.1,
+      "size_to": 0.75,
+      "size_ease": 0.6,
+      "fade_out": 0.05,
+      "start": 0.15,
+      "life": 0.85,
+      "additive": true,
+      "ramp_lo": 0.55,
+      "ramp_hi": 1,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_spark_star4"
+      ],
+      "size_from": 0.2,
+      "size_to": 0.9,
+      "size_ease": 0.5,
+      "fade_out": 0.05,
+      "spin_speed": 1.5,
+      "start": 0.35,
+      "life": 0.65,
+      "additive": true,
+      "ramp_lo": 0.75,
+      "ramp_hi": 1,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous"
+    },
+    {
+      "type": "lightning2",
+      "mode": "ring",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "count": 3,
+      "branches": 1,
+      "thickness": 0.02,
+      "radius": 0.35,
+      "arc_deg": 60,
+      "crawl": 80,
+      "fade_in": 0.5,
+      "hot": 0.3,
+      "glow": 1.6,
+      "glow_opacity": 0.45,
+      "start": 0.4,
+      "life": 0.6,
+      "intensity": 1.6,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous"
+    },
+    {
+      "type": "light",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "energy": 2.62,
+      "light_range": 3,
+      "color_at": 0.8,
+      "pop": 0.85,
+      "hold": 0,
+      "decay": 0.05,
+      "start": 0.1,
+      "life": 0.95,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous"
+    },
+    {
+      "type": "flare",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "size": 0.9,
+      "streak": 8,
+      "pop": 0.01,
+      "decay": 0.06,
+      "life": 0.12,
+      "intensity": 2.8,
+      "anchor": "hand_r",
+      "start_at": "release"
+    },
+    {
+      "type": "beam",
+      "id": "ray",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "anchor": "hand_r",
+      "anchor_to": "target:chest",
+      "grow": 0.07,
+      "life": 0.9,
+      "width": 0.14,
+      "glow_width": 0.75,
+      "rings": 5,
+      "ring_size": 0.45,
+      "start": 0.0,
+      "start_at": "release",
+      "anchor_follow": "continuous"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_pt_impact_flash"
+      ],
+      "size_from": 0.6,
+      "size_to": 1.8,
+      "size_ease": 5,
+      "fade_out": 0.9,
+      "start": 0.0,
+      "life": 0.13,
+      "additive": true,
+      "ramp_lo": 0.7,
+      "spawn_from": "ray"
+    },
+    {
+      "type": "shape",
+      "kind": 1,
+      "radius_from": 0.2,
+      "radius_to": 1,
+      "width": 0.35,
+      "arc_deg": 360,
+      "fade_out": 0.8,
+      "start": 0.0,
+      "life": 0.25,
+      "additive": true,
+      "ramp_lo": 0.5,
+      "opacity": 0.35,
+      "spawn_from": "ray"
+    },
+    {
+      "type": "spark_field",
+      "count": 1400,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "direction": [
+        1,
+        0.3,
+        0
+      ],
+      "spread": 60,
+      "speed_min": 3,
+      "speed_max": 9,
+      "gravity": 4,
+      "drag": 1.6,
+      "size": 0.012,
+      "stretch": 6,
+      "heat_from": 1,
+      "heat_to": 0.45,
+      "start": 0.0,
+      "life": 0.8,
+      "spawn_from": "ray"
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "lib_shape_spark"
+      ],
+      "cells": [
+        4,
+        4
+      ],
+      "count": 26,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "origin_radius": 0.05,
+      "direction": [
+        -1,
+        0.5,
+        0
+      ],
+      "cone_deg": 75,
+      "speed_min": 2.5,
+      "speed_max": 6,
+      "gravity": 9,
+      "drag": 0.8,
+      "bounce": 0.35,
+      "life_min": 0.7,
+      "life": 1.1,
+      "size": 0.045,
+      "stretch": 2,
+      "ribbon": 0.1,
+      "ribbon_width": 0.8,
+      "intensity": 2.6,
+      "additive": true,
+      "id": "hits",
+      "spawn_from": "ray"
+    },
+    {
+      "type": "flare",
+      "offset": [
+        0,
+        0.03,
+        0
+      ],
+      "size": 0.3,
+      "streak": 1.2,
+      "pop": 0.01,
+      "decay": 0.2,
+      "life": 0.25,
+      "intensity": 2.0,
+      "spawn_from": "hits",
+      "spawn_on": "floor",
+      "spawn_max": 6
+    },
+    {
+      "type": "light",
+      "offset": [
+        0,
+        0.1,
+        0.3
+      ],
+      "energy": 4.5,
+      "light_range": 4.5,
+      "color_at": 0.85,
+      "pop": 0.01,
+      "hold": 0.6,
+      "decay": 0.15,
+      "start": 0.0,
+      "life": 0.9,
+      "spawn_from": "ray"
+    },
+    {
+      "type": "hitflash",
+      "strength": 0.75,
+      "start": 0.12,
+      "life": 0.13,
+      "start_at": "release"
+    },
+    {
+      "type": "shake",
+      "amplitude": 0.1,
+      "frequency": 28,
+      "start": 0.12,
+      "life": 0.22,
+      "start_at": "release"
+    }
+  ]
+}

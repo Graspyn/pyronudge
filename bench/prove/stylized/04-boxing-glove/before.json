@@ -1,0 +1,16 @@
+{
+ "rounds": 2,
+ "score": 8.6,
+ "verdict": "near the bar",
+ "criteria": {
+  "shape": 10,
+  "palette": 10,
+  "timing": 4.7,
+  "density": 10,
+  "readability": 10,
+  "perf": 10
+ },
+ "eye": "below",
+ "note": "knockback reads; the \"spring\" is a straight pale stick that pokes out behind the hero, the glove an orange ball, no coil, no recoil",
+ "sheet": "before/stylized_04-boxing-glove.jpg"
+}

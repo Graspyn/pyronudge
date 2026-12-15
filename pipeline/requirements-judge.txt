@@ -1,0 +1,7 @@
+# Optional: the judge model's embedding model (spec 60), OpenAI CLIP ViT-B/32 (MIT licence) as ONNX on the CPU.
+# Install on top of requirements.txt: pip install -r pipeline/requirements-judge.txt, then fetch the model files once:
+#   python -m fxjudge fetch --model-dir <DATA_DIR>/judge/clip      (about 150 MB from huggingface.co)
+# Without it the judge uses measured colour and edge features (no model, no text).
+-r requirements.txt
+onnxruntime==1.29.0
+tokenizers==0.22.1

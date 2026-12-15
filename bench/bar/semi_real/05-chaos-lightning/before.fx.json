@@ -1,0 +1,377 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "realistic__lightning_strike",
+ "name": "semi_real 05-chaos-lightning",
+ "style_pack": "realistic",
+ "target": "desktop",
+ "class": "medium",
+ "role": "area",
+ "palette": "lightning",
+ "seed": 7,
+ "scale": 1,
+ "tier": 2,
+ "length": 2,
+ "impact": 0.5,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [
+  "lightning_strike",
+  "realistic"
+ ],
+ "stage": {
+  "target": {
+   "animation": "hit_heavy",
+   "character": "default:target"
+  },
+  "performer": {
+   "animation": "cast",
+   "character": "default:fighter"
+  }
+ },
+ "layers": [
+  {
+   "type": "sprite",
+   "textures": [
+    "darken"
+   ],
+   "mode": 1,
+   "offset": [
+    0,
+    0.01,
+    0
+   ],
+   "size_from": 2.2,
+   "size_to": 2.8,
+   "size_ease": 6,
+   "fade_in": 0.03,
+   "fade_out": 0.5,
+   "start": 0,
+   "life": 2,
+   "opacity": 0.55,
+   "priority": -2,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "lightning2",
+   "mode": "path",
+   "from": [
+    0.4,
+    7.5,
+    -0.3
+   ],
+   "to": [
+    0,
+    0.02,
+    0
+   ],
+   "count": 1,
+   "branches": 4,
+   "jag": 0.2,
+   "detail": 6,
+   "flicker": 0.05,
+   "thickness": 0.112,
+   "halo": 5,
+   "halo_opacity": 0.35,
+   "fade_out": 0.3,
+   "hot": 0.3,
+   "glow": 2,
+   "glow_opacity": 0.55,
+   "branch_width": 0.45,
+   "life": 0.32,
+   "intensity": 3,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "lightning2",
+   "mode": "path",
+   "from": [
+    -0.5,
+    7,
+    0.4
+   ],
+   "to": [
+    0.05,
+    0.02,
+    0.05
+   ],
+   "count": 1,
+   "branches": 2,
+   "jag": 0.25,
+   "thickness": 0.056,
+   "fade_out": 0.4,
+   "hot": 0.3,
+   "glow": 1.6,
+   "glow_opacity": 0.45,
+   "start": 0.09,
+   "life": 0.22,
+   "intensity": 2.2,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "lightning2",
+   "mode": "floor",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "count": 6,
+   "branches": 2,
+   "jag": 0.3,
+   "thickness": 0.04,
+   "radius": 2.4,
+   "grow": 0.3,
+   "fade_out": 0.5,
+   "hot": 0.2,
+   "glow": 1.2,
+   "glow_opacity": 0.35,
+   "start": 0.03,
+   "life": 0.7,
+   "intensity": 2.2,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "flare",
+   "offset": [
+    0,
+    0.4,
+    0
+   ],
+   "size": 1.6,
+   "streak": 9,
+   "streak_thickness": 0.04,
+   "pop": 0.01,
+   "decay": 0.06,
+   "life": 0.18,
+   "intensity": 3.5,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "ground_mark",
+   "mark": "burn",
+   "size": 2.2,
+   "glow_end": 0,
+   "cool_time": 0.8,
+   "erode": 0.45,
+   "life": 2,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "lib_ring_shock"
+   ],
+   "mode": 1,
+   "offset": [
+    0,
+    0.03,
+    0
+   ],
+   "size_from": 0.3,
+   "size_to": 3.4,
+   "size_ease": 4,
+   "fade_out": 0.85,
+   "life": 0.28,
+   "additive": true,
+   "ramp_lo": 0.6,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "spark_field",
+   "count": 2200,
+   "offset": [
+    0,
+    0.1,
+    0
+   ],
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "spread": 55,
+   "speed_min": 2,
+   "speed_max": 6,
+   "gravity": 3.5,
+   "drag": 1.5,
+   "size": 0.013,
+   "stretch": 4,
+   "heat_from": 1,
+   "heat_to": 0.45,
+   "start": 0.02,
+   "life": 1.3,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "embers",
+   "count": 400,
+   "offset": [
+    0,
+    0.5,
+    0
+   ],
+   "extents": [
+    1.4,
+    0.7,
+    1.4
+   ],
+   "gravity": -0.6,
+   "start": 0.1,
+   "life": 1.6,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_shape_arc"
+   ],
+   "orient": 1,
+   "count": 14,
+   "origin": [
+    0,
+    0.25,
+    0
+   ],
+   "origin_radius": 1.1,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 90,
+   "speed_min": 0,
+   "speed_max": 0.4,
+   "gravity": 0,
+   "drag": 0,
+   "life_min": 0.06,
+   "size": 0.6,
+   "size_jitter": 0.4,
+   "stretch": 1,
+   "spin_speed": 0,
+   "delay_jitter": 0.6,
+   "heat_min": 0.85,
+   "heat_max": 1,
+   "shrink": 0,
+   "cells": [
+    4,
+    4
+   ],
+   "cell_rate": 30,
+   "start": 0.02,
+   "life": 0.16,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "light",
+   "offset": [
+    0,
+    1.2,
+    0.2
+   ],
+   "energy": 5.25,
+   "light_range": 8,
+   "color_at": 0.85,
+   "pop": 0,
+   "hold": 0.03,
+   "decay": 0.2,
+   "flicker": 0.45,
+   "flicker_rate": 30,
+   "shadows": true,
+   "life": 0.45,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "hitflash",
+   "strength": 0.7,
+   "life": 0.12,
+   "start_at": "release"
+  },
+  {
+   "type": "shake",
+   "amplitude": 0.14,
+   "frequency": 30,
+   "life": 0.25,
+   "start_at": "release"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_plasma",
+   "count": 1,
+   "emit": "point",
+   "offset": [
+    0,
+    0.5,
+    0
+   ],
+   "radius": 0.1,
+   "speed_min": 0,
+   "speed_max": 0,
+   "rise": 0.2,
+   "puff_life": 0.7,
+   "size_from": 1.8,
+   "size_to": 2.4,
+   "spin": 0.8,
+   "fade_in": 0.05,
+   "fade_out": 0.5,
+   "color_at": 0.6,
+   "depth_fade": 0.5,
+   "motion": 0,
+   "six_way": 0.4,
+   "sheet_glow": 3,
+   "glow_lo": 0.55,
+   "glow_hi": 1,
+   "loop_cycles": 1.5,
+   "start": 0.5,
+   "life": 0.8,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_dust_burst",
+   "count": 3,
+   "emit": "ring",
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "radius": 0.45,
+   "spread": 40,
+   "speed_min": 0.2,
+   "speed_max": 0.6,
+   "outward": 1.6,
+   "drag": 2.2,
+   "rise": 0.1,
+   "puff_life": 1.6,
+   "life_jitter": 0.25,
+   "size_from": 0.9,
+   "size_to": 2,
+   "color_at": 0.1,
+   "smoke_sat": 0.25,
+   "depth_fade": 0.5,
+   "motion": 1,
+   "six_way": 1,
+   "upright": true,
+   "start": 0.5,
+   "life": 1.7,
+   "opacity": 0.6,
+   "anchor": "target:ground",
+   "start_at": ""
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "realistic__camera_track__lightning",
+  "name": "Camera track",
+  "style_pack": "realistic",
+  "target": "desktop",
+  "class": "hero",
+  "role": "strike",
+  "palette": "lightning",
+  "seed": 7,
+  "scale": 1.0,
+  "tier": 2,
+  "length": 2.4,
+  "impact": 0.6,
+  "focus": [
+    0.0,
+    0.9,
+    0.0
+  ],
+  "tags": [
+    "camera_track",
+    "realistic"
+  ],
+  "stage": {
+    "performer": {
+      "character": "default:fighter",
+      "animation": "strike_spin"
+    },
+    "target": {
+      "character": "default:target",
+      "animation": "hit_heavy"
+    },
+    "backdrop": "dark",
+    "ground": "dark"
+  },
+  "camera": {
+    "keys": [
+      {
+        "t": 0.0,
+        "orbit": {
+          "around": "root",
+          "yaw": -30.0,
+          "pitch": 24.0,
+          "distance": 5.5
+        },
+        "target": "chest",
+        "fov": 38.0
+      },
+      {
+        "t": 0.0,
+        "start_at": "contact",
+        "orbit": {
+          "around": "root",
+          "yaw": 0.0,
+          "pitch": 22.0,
+          "distance": 5.8
+        },
+        "target": [
+          -0.5,
+          0.8,
+          0.0
+        ],
+        "fov": 40.0,
+        "ease": "inout"
+      },
+      {
+        "t": 1.2,
+        "start_at": "contact",
+        "orbit": {
+          "around": "root",
+          "yaw": 18.0,
+          "pitch": 26.0,
+          "distance": 6.4
+        },
+        "target": [
+          -0.5,
+          0.7,
+          0.0
+        ],
+        "fov": 40.0,
+        "ease": "out"
+      }
+    ],
+    "shake": [
+      {
+        "t": 0.0,
+        "start_at": "contact",
+        "strength": 0.12,
+        "decay": 7.0,
+        "frequency": 17.0
+      }
+    ]
+  },
+  "layers": [
+    {
+      "type": "trail",
+      "fill": "sheet",
+      "window": 0.32,
+      "span_to": "weapon_grip",
+      "span": 1.0,
+      "copies": 5,
+      "copy_spread": 0.12,
+      "copy_lag": 0.015,
+      "width": 0.05,
+      "width_tail": 0.01,
+      "erosion": 0.55,
+      "soft_opacity": 0.5,
+      "life": 0.75,
+      "intensity": 2.2,
+      "anchor_follow": "continuous",
+      "start_at": "windup"
+    },
+    {
+      "type": "flare",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": 2.6,
+      "streak": 10.0,
+      "life": 0.45,
+      "intensity": 4.5,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "spark_field",
+      "count": 6000,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "direction": [
+        -0.3,
+        0.7,
+        0.2
+      ],
+      "spread": 80.0,
+      "speed_min": 1.5,
+      "speed_max": 6.0,
+      "gravity": 9.0,
+      "drag": 2.5,
+      "life": 1.8,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    }
+  ]
+}

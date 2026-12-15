@@ -1,0 +1,501 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "realistic__beam",
+ "name": "Blood siphon",
+ "style_pack": "realistic",
+ "target": "desktop",
+ "class": "medium",
+ "role": "shot",
+ "palette": "blood",
+ "seed": 7,
+ "scale": 1,
+ "tier": 2,
+ "length": 2.5,
+ "impact": 0.5,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [
+  "beam",
+  "realistic"
+ ],
+ "stage": {
+  "ground": "grit",
+  "target": {
+   "motions": [
+    {
+     "end": 0.8,
+     "back": 0.5,
+     "tilt": -14,
+     "type": "lift",
+     "start": 0.5,
+     "height": 0.15
+    },
+    {
+     "end": 1.6,
+     "type": "shake",
+     "start": 0.5,
+     "amount": 0.025
+    }
+   ],
+   "animation": "hit_heavy",
+   "character": "default:target"
+  },
+  "backdrop": "grit",
+  "performer": {
+   "animation": "cast",
+   "character": "default:fighter"
+  }
+ },
+ "sounds": [
+  {
+   "bus": "ambience",
+   "gain": -2.8,
+   "asset": "lib:drips",
+   "start": 0.5
+  },
+  {
+   "bus": "ambience",
+   "gain": -4.2,
+   "asset": "lib:drips",
+   "pitch": 0.96,
+   "start": 0.8
+  }
+ ],
+ "finish": true,
+ "layers": [
+  {
+   "type": "sweep",
+   "curves": [
+    {
+     "to": "hand_r",
+     "arc": 0.35,
+     "from": "target:chest",
+     "mods": [
+      {
+       "in": 0.28,
+       "ease": 1.6,
+       "type": "grow"
+      },
+      {
+       "to": "tip",
+       "out": 0.3,
+       "ease": 0.7,
+       "type": "retract"
+      },
+      {
+       "freq": 2.2,
+       "root": 0.3,
+       "type": "wiggle",
+       "speed": 2.5,
+       "amount": 0.045
+      }
+     ],
+     "side": 0.3,
+     "source": "path",
+     "s_curve": 0.12
+    }
+   ],
+   "profile": "circle",
+   "sides": 12,
+   "width": 0.12,
+   "tip": 0.07,
+   "taper": 1,
+   "pulse": 0.45,
+   "pulse_freq": 4.5,
+   "pulse_speed": 3.2,
+   "segments": 64,
+   "shading": "lit",
+   "roughness": 0.08,
+   "specular": 0.9,
+   "rim": 0.7,
+   "rim_value": 0.66,
+   "fill": 0.22,
+   "fade_out": 0.12,
+   "material": {
+    "base": {
+     "tex": "noise_fbm",
+     "scale": [
+      1,
+      3
+     ],
+     "scroll": [
+      0,
+      -2.4
+     ],
+     "r_alpha": 0
+    },
+    "liquid": {
+     "rim": 0.8,
+     "core": 0.7,
+     "drops": 12,
+     "speed": 2.4,
+     "amount": 1,
+     "breakup": 0.22,
+     "refract": 0.06,
+     "streaks": 1,
+     "rim_value": 0.55,
+     "streak_scale": [
+      6,
+      1.5
+     ]
+    }
+   },
+   "start": 0.5,
+   "life": 1.5,
+   "ramp_lo": 0.36,
+   "ramp_hi": 0.52,
+   "id": "stream"
+  },
+  {
+   "type": "sweep",
+   "curves": [
+    {
+     "to": "hand_r",
+     "arc": 0.5,
+     "from": "target:chest",
+     "mods": [
+      {
+       "in": 0.3,
+       "ease": 1.6,
+       "type": "grow",
+       "stagger": 0.08
+      },
+      {
+       "to": "tip",
+       "out": 0.3,
+       "ease": 0.7,
+       "type": "retract"
+      },
+      {
+       "freq": 2.6,
+       "root": 0.3,
+       "type": "wiggle",
+       "speed": 3,
+       "amount": 0.07
+      }
+     ],
+     "side": -0.25,
+     "vary": 0.3,
+     "count": 3,
+     "source": "path",
+     "s_curve": 0.12
+    }
+   ],
+   "profile": "circle",
+   "sides": 8,
+   "width": 0.05,
+   "tip": 0.025,
+   "pulse": 0.5,
+   "pulse_freq": 5,
+   "pulse_speed": 3.6,
+   "shading": "lit",
+   "roughness": 0.15,
+   "specular": 0.8,
+   "rim": 0.6,
+   "rim_value": 0.66,
+   "fill": 0.22,
+   "fade_out": 0.15,
+   "material": {
+    "base": {
+     "tex": "noise_fbm",
+     "scale": [
+      1,
+      3
+     ],
+     "scroll": [
+      0,
+      -2.8
+     ],
+     "r_alpha": 0
+    },
+    "liquid": {
+     "rim": 0.7,
+     "core": 0.6,
+     "drops": 10,
+     "speed": 2.8,
+     "amount": 1,
+     "breakup": 0.35,
+     "streaks": 0.8,
+     "rim_value": 0.55,
+     "streak_scale": [
+      4,
+      1.5
+     ]
+    }
+   },
+   "start": 0.6,
+   "life": 1.3,
+   "ramp_lo": 0.36,
+   "ramp_hi": 0.5,
+   "id": "strands"
+  },
+  {
+   "type": "spark_field",
+   "count": 320,
+   "emit": "path",
+   "emit_curve": {
+    "to": "hand_r",
+    "arc": 0.35,
+    "from": "target:chest",
+    "side": 0.3,
+    "source": "path",
+    "s_curve": 0.12
+   },
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "spread": 60,
+   "speed_min": 0.2,
+   "speed_max": 1.4,
+   "gravity": 7,
+   "drag": 0.4,
+   "size": 0.022,
+   "stretch": 2,
+   "heat_from": 0.46,
+   "heat_to": 0.4,
+   "start": 0.65,
+   "life": 1.2
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_shape_droplet"
+   ],
+   "orient": 1,
+   "count": 50,
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "origin_radius": 0.12,
+   "direction": [
+    0.6,
+    0.3,
+    0
+   ],
+   "cone_deg": 70,
+   "speed_min": 0.8,
+   "speed_max": 2.6,
+   "gravity": 11,
+   "drag": 0.5,
+   "bounce": 0.15,
+   "friction": 0.6,
+   "life_min": 0.4,
+   "size": 0.06,
+   "size_jitter": 0.4,
+   "stretch": 1.6,
+   "delay_jitter": 0.9,
+   "heat_min": 0.12,
+   "heat_max": 0.3,
+   "shrink": 0.3,
+   "cells": [
+    4,
+    4
+   ],
+   "start": 0.8,
+   "life": 1.4,
+   "anchor": "hand_r"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_shape_droplet"
+   ],
+   "orient": 1,
+   "count": 22,
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "origin_radius": 0.08,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 85,
+   "speed_min": 1.5,
+   "speed_max": 3.6,
+   "gravity": 12,
+   "drag": 0.6,
+   "life_min": 0.35,
+   "size": 0.07,
+   "size_jitter": 0.4,
+   "stretch": 1.4,
+   "heat_min": 0.12,
+   "heat_max": 0.3,
+   "shrink": 0.3,
+   "cells": [
+    4,
+    4
+   ],
+   "start": 0.82,
+   "life": 0.8,
+   "anchor": "hand_r"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_shape_droplet"
+   ],
+   "orient": 1,
+   "count": 40,
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "origin_radius": 0.15,
+   "direction": [
+    -1,
+    0.5,
+    0.3
+   ],
+   "cone_deg": 55,
+   "speed_min": 1.5,
+   "speed_max": 4,
+   "gravity": 12,
+   "drag": 0.6,
+   "bounce": 0.2,
+   "friction": 0.5,
+   "life_min": 0.4,
+   "size": 0.07,
+   "size_jitter": 0.4,
+   "stretch": 1.5,
+   "heat_min": 0.12,
+   "heat_max": 0.3,
+   "shrink": 0.3,
+   "cells": [
+    4,
+    4
+   ],
+   "start": 0.5,
+   "life": 0.9,
+   "anchor": "target:chest"
+  },
+  {
+   "type": "ground_mark",
+   "mark": "blood_pool",
+   "size": 1.5,
+   "grow": 0.5,
+   "fade_out": 0.5,
+   "start": 0.55,
+   "life": 1.75,
+   "ramp_lo": 0.38,
+   "ramp_hi": 0.46,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_shape_splat"
+   ],
+   "orient": 1,
+   "count": 5,
+   "origin": [
+    0.25,
+    0.03,
+    0
+   ],
+   "origin_radius": 0.4,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 5,
+   "speed_min": 0,
+   "speed_max": 0.05,
+   "gravity": 0,
+   "drag": 4,
+   "life_min": 1.2,
+   "size": 0.22,
+   "size_jitter": 0.4,
+   "delay_jitter": 0.5,
+   "heat_min": 0.4,
+   "heat_max": 0.52,
+   "shrink": 0.1,
+   "cells": [
+    4,
+    4
+   ],
+   "start": 0.9,
+   "life": 1.2,
+   "anchor": "ground"
+  },
+  {
+   "type": "light",
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "energy": 2.2,
+   "light_range": 2.5,
+   "color_at": 0.5,
+   "pop": 0.05,
+   "hold": 0.6,
+   "decay": 0.4,
+   "start": 0.8,
+   "life": 1.1,
+   "anchor": "hand_r"
+  },
+  {
+   "type": "light",
+   "offset": [
+    0,
+    0.9,
+    0.3
+   ],
+   "energy": 1.2,
+   "light_range": 3,
+   "color_at": 0.5,
+   "pop": 0.02,
+   "hold": 0.5,
+   "decay": 0.5,
+   "start": 0.5,
+   "life": 1.4,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "shake",
+   "amplitude": 0.04,
+   "frequency": 22,
+   "start": 0.5,
+   "life": 0.25
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_smoke_puff",
+   "count": 5,
+   "emit": "point",
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "radius": 0.3,
+   "rise": 0.2,
+   "puff_life": 0.9,
+   "size_from": 0.5,
+   "size_to": 1.2,
+   "fade_out": 0.6,
+   "color_at": 0.12,
+   "smoke_sat": 0.6,
+   "motion": 1,
+   "six_way": 1,
+   "start": 0.55,
+   "life": 1.3,
+   "opacity": 0.35,
+   "anchor": "target:chest"
+  }
+ ]
+}

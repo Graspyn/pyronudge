@@ -1,0 +1,10 @@
+{
+ "brief": "A heavy blade hit with a spray of ichor, sparks and a blood mark",
+ "look": "semi_real",
+ "changes": [
+  "Brief: the nearest exemplar was a ground slam, so the blade hit threw rocks and a fire burst and its blood pool wore a scorch texture; the rocks and the fire are gone, an ichor burst sprays from the chest and the blood mark shows as blood.",
+  "Perf: over the medium budget on draw calls (40 of 36); one blade trail instead of three copies, fewer layers, the droplets on the GPU."
+ ],
+ "verdict": "better",
+ "note": "A blade hit now, not a ground slam with blood colours, and inside the draw-call budget but for a warning."
+}

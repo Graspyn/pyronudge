@@ -1,0 +1,20 @@
+[
+ {"id":"anime/01-water-whip","look":"anime","brief":"A water whip lashes out from the hand, cracks across the target and wraps around it"},
+ {"id":"anime/02-petal-blink","look":"anime","brief":"The hero vanishes in a swirl of cherry-blossom petals and reappears a few steps away"},
+ {"id":"anime/03-healing-rain","look":"anime","brief":"A healing rain of light and petals falls softly on the hero"},
+ {"id":"anime/04-frost-prison","look":"anime","brief":"Ice crystals grow up around the target and lock it in place, then shatter"},
+ {"id":"anime/05-wind-tornado","look":"anime","brief":"A wind tornado spins up under the target and lifts it into the air"},
+ {"id":"anime/06-earth-spikes","look":"anime","brief":"A line of rock spikes bursts out of the ground from the hero to the target"},
+ {"id":"semi_real/01-meteor-shower","look":"semi_real","brief":"A meteor shower of burning rocks rains down on an area around the target"},
+ {"id":"semi_real/02-blood-siphon","look":"semi_real","brief":"Streams of blood are drawn out of the target into the caster's hand"},
+ {"id":"semi_real/03-lava-fissure","look":"semi_real","brief":"The ground cracks open in a line towards the target and lava spews up along the crack"},
+ {"id":"semi_real/04-gravity-well","look":"semi_real","brief":"A gravity well pulls rocks and dust inward around the target, then implodes"},
+ {"id":"semi_real/05-arrow-rain","look":"semi_real","brief":"A volley of arrows rains down on the area around the target"},
+ {"id":"semi_real/06-holy-fire-pillar","look":"semi_real","brief":"A pillar of holy fire erupts from the ground under the target"},
+ {"id":"stylized/01-treasure-chest","look":"stylized","brief":"A treasure chest pops open and a fountain of coins and gems spills out"},
+ {"id":"stylized/02-cartoon-bomb","look":"stylized","brief":"A cartoon bomb with a fizzing fuse rolls to the target and explodes"},
+ {"id":"stylized/03-bubble-trap","look":"stylized","brief":"A big soap bubble wraps the target and floats it up into the air"},
+ {"id":"stylized/04-boxing-glove","look":"stylized","brief":"A spring-loaded boxing glove punches out and knocks the target back"},
+ {"id":"stylized/05-honey-trap","look":"stylized","brief":"A sticky honey puddle splats under the target and slows it down"},
+ {"id":"stylized/06-firework","look":"stylized","brief":"A firework rocket whooshes up and bursts into colourful stars"}
+]

@@ -1,0 +1,104 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "realistic__ground_marks__lightning",
+  "name": "Ground marks",
+  "style_pack": "realistic",
+  "target": "desktop",
+  "class": "hero",
+  "role": "strike",
+  "palette": "lightning",
+  "seed": 7,
+  "scale": 1.0,
+  "tier": 2,
+  "length": 3.4,
+  "impact": 0.6,
+  "focus": [
+    0.0,
+    0.9,
+    0.0
+  ],
+  "tags": [
+    "ground_marks",
+    "realistic"
+  ],
+  "stage": {
+    "performer": {
+      "character": "default:fighter",
+      "animation": "strike_heavy"
+    },
+    "target": {
+      "character": "default:target",
+      "animation": "hit_heavy"
+    },
+    "backdrop": "dark",
+    "ground": "dark"
+  },
+  "layers": [
+    {
+      "type": "ground_mark",
+      "mark": "rune",
+      "size": 2.6,
+      "spin": 0.08,
+      "fade_in": 0.25,
+      "life": 1.0,
+      "glow": 1.4,
+      "cool_time": 2.0,
+      "glow_end": 1.0,
+      "cool_drop": 0.0,
+      "anchor": "root",
+      "start_at": "windup"
+    },
+    {
+      "type": "flare",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": 2.2,
+      "streak": 8.0,
+      "life": 0.4,
+      "intensity": 4.0,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "ground_mark",
+      "mark": "scorch",
+      "size": 2.4,
+      "life": 2.8,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "ground_mark",
+      "mark": "crack",
+      "size": 2.0,
+      "offset": [
+        -0.5,
+        0.0,
+        0.2
+      ],
+      "life": 2.8,
+      "glow": 1.6,
+      "cool_time": 1.2,
+      "anchor": "target:chest",
+      "start": 0.04,
+      "start_at": "contact"
+    },
+    {
+      "type": "ground_mark",
+      "mark": "frost",
+      "size": 1.4,
+      "offset": [
+        1.6,
+        0.0,
+        1.0
+      ],
+      "life": 2.6,
+      "start": 0.2,
+      "start_at": "contact"
+    }
+  ]
+}

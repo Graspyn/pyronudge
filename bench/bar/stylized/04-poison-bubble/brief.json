@@ -1,0 +1,10 @@
+{
+ "brief": "A green poison bubble pops on the target and leaves a puddle",
+ "look": "stylized",
+ "changes": [
+  "Brief: nothing showed a bubble; it went straight to the splash. A toon bubble now swells on the target with a wobble and pops on the release.",
+  "Timing: the puddle, the puffs and the bubbles ran past the end of the effect (85 % still on screen at the last frame); they settle and clear within about a second and a half now."
+ ],
+ "verdict": "better",
+ "note": "There is a bubble to pop now, and it clears before the end."
+}

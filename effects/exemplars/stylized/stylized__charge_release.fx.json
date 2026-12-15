@@ -1,0 +1,414 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "stylized__charge_release",
+  "name": "Charge-up and release",
+  "style_pack": "stylized-mobile",
+  "target": "mobile",
+  "class": "medium",
+  "role": "shot",
+  "palette": "arcane",
+  "seed": 7,
+  "scale": 1,
+  "tier": 2,
+  "length": 1.6,
+  "impact": 1,
+  "focus": [
+    0,
+    0.9,
+    0
+  ],
+  "tags": [
+    "charge_release",
+    "stylized"
+  ],
+  "stage": {
+    "ground": "calm",
+    "target": {
+      "animation": "hit_heavy",
+      "character": "default:target"
+    },
+    "backdrop": "calm",
+    "performer": {
+      "animation": "cast",
+      "character": "default:fighter"
+    }
+  },
+  "layers": [
+    {
+      "type": "glyph",
+      "texture": "lib_glyph_circle_a",
+      "radius": 1.4,
+      "offset": [
+        0,
+        0.03,
+        0
+      ],
+      "spin": 25,
+      "draw_in": 0.3,
+      "fade_out": 0.3,
+      "erode_noise": 0.6,
+      "pulse": 0.1,
+      "grow_from": 0.8,
+      "glow": 1.0,
+      "backing": 0.25,
+      "start": 0.1,
+      "life": 1.1,
+      "ramp_lo": 0.3,
+      "ramp_hi": 0.65,
+      "intensity": 1.5,
+      "anchor": "root",
+      "inner_texture": "lib_glyph_circle_c",
+      "inner_scale": 0.55
+    },
+    {
+      "type": "spark_field",
+      "count": 200,
+      "emit": "ring",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "radius": 1.1,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "spread": 50,
+      "speed_min": 0.3,
+      "speed_max": 0.6,
+      "gravity": 0,
+      "drag": 1.6,
+      "size": 0.025,
+      "stretch": 6,
+      "core": 0.5,
+      "core_width": 0.3,
+      "tail_fade": 1,
+      "heat_from": 0.86,
+      "heat_to": 0.6,
+      "collide": false,
+      "start": 0.15,
+      "life": 0.75,
+      "intensity": 1.6,
+      "anchor": "hand_r",
+      "emit_time": 0.6,
+      "attract": 9,
+      "attract_point": [
+        0,
+        0,
+        0
+      ],
+      "attract_radius": 2.2,
+      "vortex": 5,
+      "anchor_follow": "continuous"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "size_from": 0.3,
+      "size_to": 1.6,
+      "size_ease": 0.6,
+      "fade_out": 0.05,
+      "start": 0.15,
+      "life": 0.73,
+      "ramp_lo": 0.4,
+      "ramp_hi": 0.85,
+      "opacity": 0.95,
+      "on_top": true,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous",
+      "squash": 0.22,
+      "squash_speed": 0.7,
+      "squash_impact": 0.35
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "size_from": 0.2,
+      "size_to": 0.9,
+      "size_ease": 0.6,
+      "fade_out": 0.05,
+      "start": 0.15,
+      "life": 0.73,
+      "additive": true,
+      "ramp_lo": 0.85,
+      "on_top": true,
+      "priority": 1,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous",
+      "squash": 0.18,
+      "squash_speed": 0.7,
+      "squash_impact": 0.4
+    },
+    {
+      "type": "projectile",
+      "head_texture": "glow_hard",
+      "head_size": 1.8,
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "anchor_to": "target:chest",
+      "arc_height": 0,
+      "trail_len": 18,
+      "trail_width": 1.1,
+      "trail_texture": "band",
+      "head_spin": 0,
+      "halo_size": 2.4,
+      "start": 0.88,
+      "life": 0.12,
+      "ramp_lo": 0.45,
+      "anchor": "hand_r"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "size_from": 1.4,
+      "size_to": 1.8,
+      "size_ease": 5,
+      "fade_out": 0.6,
+      "random_spin": false,
+      "start": 0.12,
+      "life": 0.16,
+      "ramp_lo": 0.55,
+      "ramp_hi": 0.9,
+      "opacity": 0.9,
+      "on_top": true,
+      "anchor": "target:chest",
+      "start_at": "release"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_ring_shock"
+      ],
+      "mode": 0,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "size_from": 0.5,
+      "size_to": 2.8,
+      "size_ease": 5,
+      "fade_out": 0.6,
+      "random_spin": false,
+      "start": 0.12,
+      "life": 0.3,
+      "ramp_lo": 0.4,
+      "ramp_hi": 0.9,
+      "additive": true,
+      "intensity": 1.2,
+      "pop_in": 0.06,
+      "pop_ease": "back",
+      "pop_amount": 0.35,
+      "anchor": "target:chest",
+      "start_at": "release"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "size_from": 0.9,
+      "size_to": 1.3,
+      "size_ease": 5,
+      "fade_out": 0.7,
+      "random_spin": false,
+      "start": 0.12,
+      "life": 0.1,
+      "additive": true,
+      "ramp_lo": 0.8,
+      "on_top": true,
+      "priority": 1,
+      "anchor": "target:chest",
+      "start_at": "release"
+    },
+    {
+      "type": "spark_field",
+      "count": 240,
+      "emit": "point",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "radius": 0.2,
+      "direction": [
+        1,
+        0.2,
+        0
+      ],
+      "spread": 75,
+      "speed_min": 3,
+      "speed_max": 8,
+      "gravity": 4,
+      "drag": 1.6,
+      "size": 0.025,
+      "stretch": 9,
+      "core": 0.5,
+      "core_width": 0.3,
+      "tail_fade": 1,
+      "heat_from": 0.86,
+      "heat_to": 0.5,
+      "collide": true,
+      "start": 0.12,
+      "life": 0.8,
+      "intensity": 1.8,
+      "anchor": "target:chest",
+      "start_at": "release"
+    },
+    {
+      "type": "smoke",
+      "texture": "lib_sim_smoke_puff_toon",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "count": 6,
+      "emit": "point",
+      "offset": [
+        0.2,
+        -0.1,
+        0
+      ],
+      "radius": 0.3,
+      "speed_min": 1.0,
+      "speed_max": 2.0,
+      "outward": 0.8,
+      "drag": 2.5,
+      "rise": 0.4,
+      "puff_life": 0.6,
+      "life_jitter": 0.3,
+      "size_from": 0.4,
+      "size_to": 0.9,
+      "spin": 0.3,
+      "fade_in": 0.03,
+      "fade_out": 0.5,
+      "color_at": 0.65,
+      "smoke_sat": 0.6,
+      "motion": 1,
+      "toon_steps": 3,
+      "dissolve": 0.5,
+      "start": 0.16,
+      "life": 0.7,
+      "pop_in": 0.1,
+      "pop_ease": "back",
+      "pop_amount": 0.3,
+      "anchor": "target:chest",
+      "start_at": "release"
+    },
+    {
+      "type": "impact_frame",
+      "style": "none",
+      "hitstop": 0.1,
+      "start": 0.12,
+      "life": 0.12,
+      "start_at": "release"
+    },
+    {
+      "type": "shake",
+      "amplitude": 0.12,
+      "frequency": 28,
+      "start": 0.12,
+      "life": 0.22,
+      "start_at": "release"
+    },
+    {
+      "type": "debris",
+      "toon": true,
+      "start": 0.12,
+      "start_at": "release",
+      "anchor": "target:chest",
+      "shape": 1,
+      "count": 6,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "size": 0.16,
+      "size_jitter": 0.4,
+      "speed_min": 3,
+      "speed_max": 5.5,
+      "cone_deg": 60,
+      "gravity": 14,
+      "bounce": 0.3,
+      "tumble": 9,
+      "tint": [
+        0.62,
+        0.46,
+        0.92,
+        1
+      ],
+      "shine": 0.6,
+      "spawn_pop": 0.05,
+      "land_squash": 0.4,
+      "life": 0.9
+    },
+    {
+      "type": "light",
+      "offset": [
+        0,
+        0.2,
+        0.3
+      ],
+      "energy": 3.5,
+      "light_range": 2.4,
+      "color_at": 0.6,
+      "pop": 0.03,
+      "hold": 0.15,
+      "decay": 0.5,
+      "start": 0.12,
+      "life": 0.6,
+      "follow": true,
+      "anchor": "target:chest",
+      "start_at": "release"
+    },
+    {
+      "type": "distort",
+      "shape": "ring",
+      "facing": "camera",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "size": 1.8,
+      "size_from": 0.3,
+      "strength": 0.9,
+      "rim": 0.3,
+      "color_at": 0.7,
+      "start": 0.12,
+      "life": 0.4,
+      "anchor": "target:chest",
+      "start_at": "release",
+      "chroma": 0.3
+    }
+  ]
+}

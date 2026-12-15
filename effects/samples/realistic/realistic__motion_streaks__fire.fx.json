@@ -1,0 +1,84 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "realistic__motion_streaks__fire",
+  "name": "Motion streaks",
+  "style_pack": "realistic",
+  "target": "desktop",
+  "class": "hero",
+  "role": "strike",
+  "palette": "fire",
+  "seed": 7,
+  "scale": 1.0,
+  "tier": 2,
+  "length": 2.4,
+  "impact": 0.6,
+  "focus": [
+    0.0,
+    0.899999976158142,
+    0.0
+  ],
+  "tags": [
+    "motion_streaks",
+    "realistic"
+  ],
+  "stage": {
+    "performer": {
+      "character": "default:fighter",
+      "animation": "strike_heavy"
+    },
+    "target": {
+      "character": "default:target",
+      "animation": "hit_heavy"
+    },
+    "backdrop": "dark",
+    "ground": "dark"
+  },
+  "layers": [
+    {
+      "type": "spark_field",
+      "count": 700,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "direction": [
+        -0.3,
+        0.7,
+        -0.15
+      ],
+      "spread": 75.0,
+      "speed_min": 5.0,
+      "speed_max": 14.0,
+      "gravity": 9.8,
+      "drag": 1.2,
+      "life": 1.4,
+      "size": 0.03,
+      "stretch": 9.0,
+      "stretch_speed": 10.0,
+      "soft": 2.0,
+      "core": 1.0,
+      "core_width": 0.3,
+      "tail": 1.0,
+      "heat_from": 0.85,
+      "heat_to": 0.45,
+      "intensity": 1.1,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "flare",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "size": 0.9,
+      "life": 0.12,
+      "intensity": 2.0,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    }
+  ]
+}

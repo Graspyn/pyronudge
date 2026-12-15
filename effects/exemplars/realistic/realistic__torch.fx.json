@@ -1,0 +1,231 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "realistic__torch",
+  "name": "Torch",
+  "style_pack": "realistic",
+  "target": "desktop",
+  "class": "light",
+  "role": "area",
+  "palette": "fire",
+  "seed": 7,
+  "scale": 1,
+  "tier": 2,
+  "length": 2.4,
+  "impact": 0,
+  "focus": [
+    0,
+    1.6,
+    0
+  ],
+  "tags": [
+    "torch",
+    "realistic"
+  ],
+  "stage": {
+    "target": {
+      "character": "none"
+    },
+    "performer": {
+      "character": "none"
+    },
+    "ground": "grit",
+    "backdrop": "grit"
+  },
+  "layers": [
+    {
+      "type": "mesh",
+      "shape": "cylinder",
+      "segments": 10,
+      "rings": 2,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "rotate_deg": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.08,
+        1.6,
+        0.08
+      ],
+      "material": {},
+      "start": 0,
+      "life": 2.4,
+      "ramp_lo": 0,
+      "ramp_hi": 0.06,
+      "toon": false,
+      "outline": 0.2
+    },
+    {
+      "type": "mesh",
+      "shape": "cylinder",
+      "segments": 12,
+      "rings": 2,
+      "offset": [
+        0,
+        1.5,
+        0
+      ],
+      "rotate_deg": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.14,
+        0.22,
+        0.14
+      ],
+      "material": {},
+      "start": 0,
+      "life": 2.4,
+      "ramp_lo": 0,
+      "ramp_hi": 0.05
+    },
+    {
+      "type": "smoke",
+      "texture": "lib_lit_fire_loop",
+      "motion": 0,
+      "six_way": 1,
+      "depth_fade": 0.5,
+      "upright": true,
+      "count": 5,
+      "emit": "point",
+      "offset": [
+        0,
+        1.62,
+        0
+      ],
+      "radius": 0.05,
+      "emit_time": 1.2,
+      "speed_min": 0,
+      "speed_max": 0,
+      "rise": 0,
+      "puff_life": 1.6,
+      "size_from": 1.45,
+      "size_to": 1.55,
+      "spin": 0,
+      "fade_in": 0.25,
+      "fade_out": 0.3,
+      "color_at": 0.06,
+      "sheet_glow": 1.5,
+      "glow_hi": 0.92,
+      "loop_cycles": 1.3,
+      "start": 0,
+      "life": 2.4
+    },
+    {
+      "type": "flare",
+      "offset": [
+        0,
+        1.72,
+        0
+      ],
+      "size": 0.9,
+      "streak": 0,
+      "pop": 0.2,
+      "decay": 0,
+      "start": 0,
+      "life": 2.4,
+      "intensity": 0.9
+    },
+    {
+      "type": "light",
+      "offset": [
+        0,
+        1.85,
+        0
+      ],
+      "energy": 3.0,
+      "light_range": 4,
+      "color_at": 0.8,
+      "pop": 0.01,
+      "hold": 2.4,
+      "decay": 0,
+      "flicker": 0.35,
+      "flicker_rate": 14,
+      "start": 0,
+      "life": 2.4,
+      "anchor": "none"
+    },
+    {
+      "type": "embers",
+      "count": 260,
+      "emit": "point",
+      "offset": [
+        0,
+        1.8,
+        0
+      ],
+      "radius": 0.1,
+      "emit_time": 2.4,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "spread": 20,
+      "speed_min": 0.6,
+      "speed_max": 1.6,
+      "gravity": -0.6,
+      "drag": 0.3,
+      "turbulence": 1.4,
+      "size": 0.02,
+      "heat_from": 1,
+      "heat_to": 0.5,
+      "core": 1,
+      "flicker": 0.4,
+      "start": 0,
+      "life": 2.4
+    },
+    {
+      "type": "smoke",
+      "texture": "lib_lit_smoke_puff",
+      "count": 6,
+      "emit": "point",
+      "offset": [
+        0,
+        2.5,
+        0
+      ],
+      "radius": 0.08,
+      "emit_time": 2.2,
+      "spread": 10,
+      "speed_min": 0.3,
+      "speed_max": 0.6,
+      "drag": 0.5,
+      "rise": 0.5,
+      "puff_life": 1.3,
+      "size_from": 0.45,
+      "size_to": 1.0,
+      "color_at": 0.1,
+      "smoke_sat": 0.2,
+      "motion": 1,
+      "start": 0,
+      "life": 2.4,
+      "opacity": 0.55,
+      "six_way": 1,
+      "upright": true
+    },
+    {
+      "type": "distort",
+      "shape": "heat",
+      "offset": [
+        0,
+        2.45,
+        0
+      ],
+      "size": 0.8,
+      "height": 1.2,
+      "strength": 0.35,
+      "decay": 0,
+      "start": 0,
+      "life": 2.4
+    }
+  ]
+}

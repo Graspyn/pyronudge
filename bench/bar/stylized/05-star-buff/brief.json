@@ -1,0 +1,9 @@
+{
+ "brief": "A star power-up pops around the hero",
+ "look": "stylized",
+ "changes": [
+  "Brief and shape: the power-up threw coins (from the pick-up exemplar); it now throws chunky toon stars that pop out, bounce and squash on landing, and small star cards in place of coin cards."
+ ],
+ "verdict": "better",
+ "note": "Stars, not coins."
+}

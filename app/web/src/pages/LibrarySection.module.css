@@ -1,0 +1,116 @@
+.unavailable {
+  color: var(--warn);
+}
+.terms {
+  align-self: stretch;
+  padding: calc(var(--u) * 3);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+  color: var(--text-2);
+}
+.terms ul {
+  margin: calc(var(--u) * 2) 0 0;
+  padding-left: calc(var(--u) * 5);
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--u) * 1.5);
+}
+.counts {
+  display: flex;
+  gap: calc(var(--u) * 6);
+  margin: 0;
+}
+.counts dt {
+  font-size: var(--size-label);
+  color: var(--text-2);
+}
+.counts dd {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 18px;
+}
+.sub {
+  margin: calc(var(--u) * 2) 0 0;
+  font-size: var(--size);
+  color: var(--text-2);
+}
+.list {
+  align-self: stretch;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--u) * 2);
+}
+.item {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 3);
+}
+.thumb {
+  flex: 0 0 auto;
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  background: var(--stage);
+  border: var(--hairline) solid var(--line-strong);
+  border-radius: var(--radius);
+}
+.body {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.meta {
+  font-size: var(--size-label);
+  color: var(--text-2);
+}
+.badge {
+  font-family: var(--font-mono);
+  font-size: var(--size-label);
+  line-height: 18px;
+  padding: 0 calc(var(--u) * 1.5);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius);
+  color: var(--text-2);
+  white-space: nowrap;
+}
+.badge[data-status='approved'] {
+  color: var(--good);
+  border-color: var(--good-line);
+}
+.badge[data-status='pending'] {
+  color: var(--warn);
+}
+.badge[data-status='removed'] {
+  color: var(--danger);
+}
+.confirm {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--u) * 3);
+  padding: calc(var(--u) * 3);
+  border: var(--hairline) solid var(--danger);
+  border-radius: var(--radius);
+}
+.row {
+  display: flex;
+  gap: calc(var(--u) * 2);
+}
+.shared {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: calc(var(--u) * 2);
+  align-self: stretch;
+}

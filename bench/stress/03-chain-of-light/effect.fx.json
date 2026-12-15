@@ -1,0 +1,185 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "03-chain-of-light",
+ "name": "chain of light",
+ "style_pack": "realistic",
+ "target": "desktop",
+ "class": "hero",
+ "role": "area",
+ "palette": "holy",
+ "seed": 7,
+ "scale": 1,
+ "tier": 2,
+ "length": 3.0,
+ "impact": 0.9,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [],
+ "layers": [
+  {
+   "type": "light",
+   "life": 3.0
+  },
+  {
+   "type": "instances",
+   "start": 0.2,
+   "life": 2.8,
+   "ramp_lo": 0.45,
+   "ramp_hi": 0.75,
+   "shape": "torus",
+   "count": 8,
+   "size": [
+    0.2,
+    0.26,
+    0.36
+   ],
+   "orient": "tangent",
+   "roll": 90,
+   "assemble": 0.3,
+   "assemble_stagger": 0.4,
+   "scatter_radius": 2.5,
+   "curves": [
+    {
+     "source": "helix",
+     "from": {
+      "anchor": "target:hips",
+      "offset": [
+       0,
+       -0.1,
+       0
+      ]
+     },
+     "to": "target:chest",
+     "radius": 0.45,
+     "turns": 1.0
+    }
+   ],
+   "rotate_deg": [
+    90,
+    0,
+    0
+   ],
+   "specular": 0.4,
+   "fill": 0.5,
+   "material": {
+    "fresnel": {
+     "amount": 0.0,
+     "power": 2.0,
+     "glow": 0.35
+    }
+   }
+  },
+  {
+   "type": "instances",
+   "start": 0.2,
+   "life": 2.8,
+   "ramp_lo": 0.45,
+   "ramp_hi": 0.75,
+   "shape": "torus",
+   "count": 7,
+   "size": [
+    0.2,
+    0.26,
+    0.36
+   ],
+   "orient": "tangent",
+   "roll": 90,
+   "assemble": 0.3,
+   "assemble_stagger": 0.4,
+   "curves": [
+    {
+     "source": "path",
+     "from": "target:chest",
+     "to": [
+      1.6,
+      0,
+      0.6
+     ],
+     "sag": 0.3
+    }
+   ],
+   "rotate_deg": [
+    90,
+    0,
+    0
+   ],
+   "specular": 0.4,
+   "fill": 0.5,
+   "material": {
+    "fresnel": {
+     "amount": 0.0,
+     "power": 2.0,
+     "glow": 0.35
+    }
+   }
+  },
+  {
+   "type": "ground_mark",
+   "start": 1.0,
+   "life": 2.0,
+   "mark": "rune",
+   "size": 2.4,
+   "offset": [
+    0.8,
+    0,
+    0.3
+   ]
+  },
+  {
+   "type": "light",
+   "start": 0.9,
+   "life": 1.2,
+   "offset": [
+    0,
+    1.0,
+    0
+   ],
+   "energy": 2.0,
+   "pop": 0.02,
+   "decay": 0.5,
+   "light_range": 4.5
+  },
+  {
+   "type": "shake",
+   "start": 1.4,
+   "life": 0.6,
+   "amplitude": 0.05
+  }
+ ],
+ "stage": {
+  "target": {
+   "animation": "hit_heavy",
+   "motions": [
+    {
+     "type": "freeze",
+     "start": 0.9,
+     "end": 3.0
+    },
+    {
+     "type": "drag",
+     "start": 1.4,
+     "end": 2.6,
+     "ease": 0.6,
+     "curve": {
+      "source": "line",
+      "from": [
+       0,
+       0,
+       0
+      ],
+      "to": [
+       0.8,
+       -0.9,
+       0.3
+      ]
+     },
+     "face": false
+    }
+   ]
+  }
+ }
+}

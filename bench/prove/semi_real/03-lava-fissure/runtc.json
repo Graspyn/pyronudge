@@ -1,0 +1,32 @@
+{
+ "effectId": "01a2748d-1470-7030-9321-78784a6b34ec",
+ "rounds": 6,
+ "forced": false,
+ "eye": "at",
+ "note": "Flames, molten chunks and sparks burst along a glowing crack up to the target, and the ground is left charred. Round lava blobs were tried first and looked like egg yolks, so they were replaced by hot rock chunks; it reads a little more as fire than as liquid lava.",
+ "exemplar": "realistic__heavy_slam",
+ "recipesReturned": [
+  "lava_fissure",
+  "fiery_landing",
+  "goo_eruption"
+ ],
+ "recipesUsed": [
+  "lava_fissure"
+ ],
+ "calls": {
+  "total": 26,
+  "plan_parts": 1,
+  "get_effect_catalogue": 1,
+  "compose_effect": 1,
+  "use_exemplar": 1,
+  "edits": 6,
+  "get_effect": 4,
+  "update_effect_layers": 4,
+  "set_stage": 1,
+  "render_clip": 4,
+  "check_bar": 4,
+  "auto_sound": 2,
+  "finish_effect": 2,
+  "look_check": 1
+ }
+}

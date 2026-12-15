@@ -1,0 +1,333 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "anime__area_ice",
+ "name": "Frost prison",
+ "style_pack": "anime",
+ "target": "mobile",
+ "class": "medium",
+ "role": "area",
+ "palette": "anime_ice",
+ "seed": 7,
+ "scale": 1.2,
+ "tier": 2,
+ "length": 3.2,
+ "impact": 0.5,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [
+  "area_ice",
+  "anime",
+  "ice",
+  "area"
+ ],
+ "stage": {
+  "ground": "calm",
+  "target": {
+   "motions": [
+    {
+     "end": 1.95,
+     "type": "freeze",
+     "start": 0.85
+    },
+    {
+     "end": 1.95,
+     "type": "shake",
+     "start": 1.6,
+     "amount": 0.03
+    }
+   ],
+   "animation": "hit_heavy",
+   "character": "default:target"
+  },
+  "backdrop": "calm",
+  "performer": {
+   "animation": "cast",
+   "character": "default:fighter"
+  }
+ },
+ "sounds": [
+  {
+   "bus": "sfx",
+   "asset": "lib:crystal",
+   "start": 0.5
+  },
+  {
+   "bus": "sfx",
+   "gain": -3,
+   "asset": "lib:crystal",
+   "pitch": -0.87,
+   "start": 0.6
+  },
+  {
+   "bus": "sfx",
+   "asset": "lib:shatter",
+   "start": 1.95
+  },
+  {
+   "bus": "sfx",
+   "gain": -1.3,
+   "asset": "lib:poof",
+   "start": 1.95
+  },
+  {
+   "bus": "impact",
+   "gain": -3.1,
+   "asset": "lib:boom",
+   "start": 1.95
+  }
+ ],
+ "finish": true,
+ "layers": [
+  {
+   "type": "sprite",
+   "textures": [
+    "lib_cel_smoke_puff"
+   ],
+   "grid": [
+    8,
+    8
+   ],
+   "frames": 64,
+   "offset": [
+    0,
+    0.05,
+    0
+   ],
+   "size_from": 0.25,
+   "size_to": 0.55,
+   "fade_in": 0.1,
+   "fade_out": 0.4,
+   "random_spin": false,
+   "fb_rate": 18,
+   "start": -0.38,
+   "life": 0.4,
+   "ramp_lo": 0.55,
+   "ramp_hi": 1,
+   "anchor": "hand_r",
+   "anchor_follow": "continuous",
+   "start_at": "release"
+  },
+  {
+   "type": "ground_mark",
+   "mark": "frost",
+   "size": 3.4,
+   "grow": 0.45,
+   "fade_out": 0.5,
+   "start": -0.3,
+   "life": 2.4,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "crystals",
+   "count": 10,
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "radius": 0.62,
+   "radius_jitter": 0.12,
+   "height": 1.9,
+   "thickness": 0.442,
+   "lean_deg": -14,
+   "grow": 0.35,
+   "stagger": 0.05,
+   "shatter_at": 0.806,
+   "start": 0,
+   "life": 1.8,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "crystals",
+   "count": 7,
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "radius": 0.95,
+   "height": 1,
+   "thickness": 0.35,
+   "lean_deg": 25,
+   "grow": 0.25,
+   "shatter_at": 0.794,
+   "start": 0.1,
+   "life": 1.7,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "glint",
+   "count": 14,
+   "emit": "ball",
+   "offset": [
+    0,
+    1,
+    0
+   ],
+   "radius": 1.4,
+   "size": 0.416,
+   "glint_life": 0.35,
+   "spread": 0.85,
+   "rise": 0.3,
+   "start": 0.05,
+   "life": 1.4,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "lib_cel_smoke_puff"
+   ],
+   "grid": [
+    8,
+    8
+   ],
+   "frames": 64,
+   "count": 6,
+   "offset": [
+    0,
+    0.45,
+    0
+   ],
+   "spread": 1.25,
+   "on_ring": true,
+   "outward": 0.5,
+   "rise": 0.25,
+   "size_from": 0.6,
+   "size_to": 1.05,
+   "size_jitter": 0.3,
+   "fade_out": 0.4,
+   "random_spin": false,
+   "delay_jitter": 0.15,
+   "shrink_at": 0.65,
+   "fb_rate": 18,
+   "start": 1.45,
+   "life": 0.8,
+   "ramp_lo": 0.55,
+   "ramp_hi": 1,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_anime_shard"
+   ],
+   "orient": 1,
+   "count": 34,
+   "origin": [
+    0,
+    0.7,
+    0
+   ],
+   "origin_radius": 0.9,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 80,
+   "speed_min": 2,
+   "speed_max": 5,
+   "gravity": 11,
+   "drag": 0.6,
+   "bounce": 0.3,
+   "friction": 0.6,
+   "life_min": 0.5,
+   "size": 0.33,
+   "stretch": 1,
+   "spin_speed": 10,
+   "heat_min": 0.55,
+   "heat_max": 0.95,
+   "cells": [
+    4,
+    4
+   ],
+   "cell_rate": 10,
+   "start": 1.45,
+   "life": 0.7,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "impact_frame",
+   "style": "none",
+   "hitstop": 0.07,
+   "start": 1.45,
+   "life": 0.1,
+   "start_at": "release"
+  },
+  {
+   "type": "shake",
+   "amplitude": 0.1,
+   "start": 1.45,
+   "life": 0.25,
+   "start_at": "release"
+  },
+  {
+   "type": "glint",
+   "count": 1,
+   "size": 1.6,
+   "points": 6,
+   "pop": 1,
+   "start": 1.4,
+   "life": 0.3,
+   "intensity": 1.6,
+   "anchor": "target:chest",
+   "start_at": "release"
+  },
+  {
+   "type": "glint",
+   "count": 1,
+   "size": 1.2,
+   "points": 4,
+   "pop": 1,
+   "start": 0.38,
+   "life": 0.3,
+   "intensity": 1.5,
+   "anchor": "target:chest",
+   "start_at": "release"
+  },
+  {
+   "type": "impact_frame",
+   "style": "none",
+   "hitstop": 0.05,
+   "start": 0.35,
+   "life": 0.08,
+   "start_at": "release"
+  },
+  {
+   "type": "grade",
+   "lift": [
+    0,
+    0,
+    0.01
+   ],
+   "gamma": [
+    1,
+    1,
+    1
+   ],
+   "gain": [
+    1.03,
+    1,
+    0.99
+   ],
+   "saturation": 1.12,
+   "contrast": 1.05,
+   "amount": 1,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "start": 0,
+   "life": 3.2
+  }
+ ]
+}

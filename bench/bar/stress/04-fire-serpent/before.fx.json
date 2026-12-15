@@ -1,0 +1,247 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "04-fire-serpent",
+ "name": "fire serpent",
+ "style_pack": "realistic",
+ "target": "desktop",
+ "class": "hero",
+ "role": "area",
+ "palette": "fire",
+ "seed": 7,
+ "scale": 1,
+ "tier": 2,
+ "length": 3.0,
+ "impact": 2.0,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [],
+ "layers": [
+  {
+   "type": "light",
+   "life": 3.0
+  },
+  {
+   "type": "sweep",
+   "start": 0.0,
+   "life": 2.0,
+   "ramp_lo": 0.15,
+   "ramp_hi": 0.75,
+   "shading": "unshaded",
+   "additive": true,
+   "width": 0.24,
+   "tip": 0.0,
+   "width_keys": [
+    [
+     0,
+     0.1
+    ],
+    [
+     0.8,
+     1.0
+    ],
+    [
+     0.92,
+     1.4
+    ],
+    [
+     1,
+     0.6
+    ]
+   ],
+   "pulse": 0.25,
+   "pulse_freq": 6,
+   "pulse_speed": 3,
+   "material": {
+    "base": {
+     "tex": "noise_fbm",
+     "scale": [
+      6,
+      1
+     ],
+     "scroll": [
+      2.0,
+      0.0
+     ]
+    }
+   },
+   "curves": [
+    {
+     "source": "orbit",
+     "center": "chest",
+     "radius": 1.1,
+     "rise": 0.4,
+     "spin": 240,
+     "tilt": [
+      12,
+      0,
+      0
+     ],
+     "mods": [
+      {
+       "type": "travel",
+       "body": 0.5,
+       "in": 0.6
+      },
+      {
+       "type": "wiggle",
+       "amount": 0.12,
+       "freq": 2.5,
+       "speed": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "sweep",
+   "start": 1.6,
+   "life": 1.2,
+   "ramp_lo": 0.15,
+   "ramp_hi": 0.75,
+   "shading": "unshaded",
+   "additive": true,
+   "width": 0.24,
+   "tip": 0.0,
+   "width_keys": [
+    [
+     0,
+     0.1
+    ],
+    [
+     0.8,
+     1.0
+    ],
+    [
+     0.92,
+     1.4
+    ],
+    [
+     1,
+     0.6
+    ]
+   ],
+   "material": {
+    "base": {
+     "tex": "noise_fbm",
+     "scale": [
+      6,
+      1
+     ],
+     "scroll": [
+      2.0,
+      0.0
+     ]
+    }
+   },
+   "curves": [
+    {
+     "source": "path",
+     "from": "chest",
+     "to": "target:chest",
+     "arc": 0.8,
+     "s_curve": 0.3,
+     "mods": [
+      {
+       "type": "travel",
+       "body": 0.5,
+       "in": 0.35,
+       "ease": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "embers",
+   "start": 0.0,
+   "life": 2.0,
+   "anchor": "chest",
+   "ramp_lo": 0.4,
+   "ramp_hi": 0.9
+  },
+  {
+   "type": "light",
+   "start": 0.0,
+   "life": 1.2,
+   "offset": [
+    -3.4,
+    1.0,
+    1.6
+   ],
+   "energy": 3.0,
+   "pop": 0.02,
+   "decay": 1.0,
+   "light_range": 4.5
+  },
+  {
+   "type": "flare",
+   "start": 2.0,
+   "life": 0.4,
+   "offset": [
+    0,
+    1.1,
+    0
+   ],
+   "size": 1.8
+  },
+  {
+   "type": "shake",
+   "start": 2.0,
+   "life": 0.35,
+   "amplitude": 0.1
+  },
+  {
+   "type": "hitflash",
+   "start": 2.0,
+   "life": 0.25
+  },
+  {
+   "type": "sprite",
+   "start": 2.0,
+   "life": 1.0,
+   "textures": [
+    "lib_sim_explosion"
+   ],
+   "grid": [
+    8,
+    8
+   ],
+   "frames": 64,
+   "count": 2,
+   "offset": [
+    0,
+    1.1,
+    0
+   ],
+   "spread": 0.3,
+   "on_ring": false,
+   "size_from": 1.2,
+   "size_to": 2.0,
+   "random_spin": false,
+   "delay_jitter": 0.05,
+   "fb_rate": 0,
+   "motion": 1,
+   "ramp_lo": 0.2,
+   "ramp_hi": 0.9
+  }
+ ],
+ "stage": {
+  "target": {
+   "animation": "hit_heavy",
+   "motions": [
+    {
+     "type": "knockback",
+     "start": 2.0,
+     "end": 2.6,
+     "distance": 1.2,
+     "height": 0.3,
+     "tumble": 25
+    }
+   ]
+  }
+ }
+}

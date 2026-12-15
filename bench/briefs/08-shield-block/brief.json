@@ -1,0 +1,12 @@
+{
+  "description": "A shield block: a blue shield flash with a bright rim where it is hit, a short ripple across its surface and a few sparks.",
+  "role": "style",
+  "target": "mobile",
+  "references": [
+    {
+      "file": "key.png",
+      "role": "style",
+      "note": "the colours and shapes"
+    }
+  ]
+}

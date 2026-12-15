@@ -1,0 +1,25 @@
+{
+  "note": "Per-picture prices of the picture models called directly with the user's own Google Gemini or OpenAI key, copied from the pages named below on the date given, for one 1024 x 1024 picture. Both providers list their models live; a model not in this table is priced at `unknown` so the daily spending guard still counts it (on the safe side). OpenAI prices are tokens: `perImage` is the studio's estimate for medium quality, and the real cost is worked out from the token counts OpenAI reports with each picture.",
+  "gemini": {
+    "source": "https://ai.google.dev/gemini-api/docs/pricing",
+    "checked": "2026-12-12",
+    "unknown": 0.134,
+    "models": {
+      "gemini-nano-banana-2.1": { "perImage": 0.0336, "note": "Fast and cheap; clean readable shapes." },
+      "gemini-3.1-flash-lite-image": { "perImage": 0.0336, "note": "The cheapest Gemini picture model." },
+      "gemini-3.1-flash-image": { "perImage": 0.067, "note": "Sharper detail than the lite and Nano Banana models." },
+      "gemini-3-pro-image": { "perImage": 0.134, "note": "The most exact Gemini picture model; for hero keyframes." },
+      "gemini-2.5-flash-image": { "perImage": 0.039, "note": "The first Nano Banana." }
+    }
+  },
+  "openai": {
+    "source": "https://developers.openai.com/api/docs/pricing",
+    "checked": "2026-12-12",
+    "unknown": 0.2,
+    "tokens": { "textInput": 5, "imageInput": 8, "imageOutput": 30, "per": 1000000, "currency": "USD" },
+    "models": {
+      "gpt-image-2.6-flare": { "perImage": 0.05, "note": "OpenAI's fast picture model." },
+      "gpt-image-2.6-sunburst": { "perImage": 0.06, "note": "OpenAI's detailed picture model; steadier edits." }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+ "brief": "A whip of lightning lashes the target three times",
+ "look": "semi_real",
+ "changes": [
+  "Grit: each lash throws a GPU spark burst; the target stands in a scorch mark with smoke and drifting sparks.",
+  "Palette: the white bolts now sit over dark smoke and a scorch, so the accent reads.",
+  "Timing: the whip fades out before the end (32 % was still on screen at the last frame)."
+ ],
+ "verdict": "better",
+ "note": "The stress set is all semi-real (realistic pack): the first builds had the hard shapes but little of the look (few layers, no grit, tails that stopped at the last frame). The after builds keep the shapes and add the grit the look asks for."
+}

@@ -1,0 +1,101 @@
+[
+ {
+  "target": "impact0",
+  "name": "pt_impact0",
+  "kind": "glow",
+  "seed": 201,
+  "prompt": "an abstract cartoon hit flash made only of light: a solid white-hot star-shaped core with six sharp tapered spikes of different lengths radiating outward, chunky brush strokes, flat glowing shapes, no rock, no planet"
+ },
+ {
+  "target": "impact1",
+  "name": "pt_impact1",
+  "kind": "glow",
+  "seed": 102,
+  "prompt": "a cartoon punch impact flash: a jagged star-shaped burst with eight uneven pointed rays, bright core, a few small flying fragments"
+ },
+ {
+  "target": "impact2",
+  "name": "pt_impact2",
+  "kind": "glow",
+  "seed": 103,
+  "prompt": "a cartoon strike impact: a bright splash-shaped core with long thin sharp spikes and short wedge spikes alternating around it"
+ },
+ {
+  "target": "impact3",
+  "name": "pt_impact3",
+  "kind": "glow",
+  "seed": 304,
+  "prompt": "a small cartoon hit spark made only of light: a solid filled white-hot blob core with five short sharp spikes, bold flat glowing shape, filled center",
+  "solid": true
+ },
+ {
+  "target": "puff1",
+  "name": "pt_puff1",
+  "kind": "smoke",
+  "seed": 311,
+  "prompt": "a cartoon smoke cloud made of four round billows in a horizontal row, wider than tall, flat bottom, cel shaded with a lighter top and a darker underside"
+ },
+ {
+  "target": "puff2",
+  "name": "pt_puff2",
+  "kind": "smoke",
+  "seed": 112,
+  "prompt": "a wide flat cartoon dust cloud made of five overlapping round billows, cel shaded with a lighter top and a darker underside"
+ },
+ {
+  "target": "puff3",
+  "name": "pt_puff3",
+  "kind": "smoke",
+  "seed": 113,
+  "prompt": "a chunky cartoon smoke cloud with three big round billows and two small ones, cel shaded, thick soft shapes, simple shading"
+ },
+ {
+  "target": "ring_broken",
+  "name": "pt_ring_broken",
+  "kind": "glow",
+  "seed": 121,
+  "prompt": "a thin circular energy ring painted with one quick brush stroke, uneven thickness, two small gaps and a few wisps, seen from the front"
+ },
+ {
+  "target": "star5",
+  "name": "pt_star5",
+  "kind": "opaque",
+  "seed": 131,
+  "prompt": "a chunky five-pointed cartoon star with rounded tips, cel shaded with a bright highlight on the upper left, thick bold shape"
+ },
+ {
+  "target": "shard",
+  "name": "pt_shard",
+  "kind": "opaque",
+  "seed": 132,
+  "prompt": "a single tall narrow vertical ice crystal shard, elongated faceted diamond shape pointing up and down, sharp facets with bright highlight edges"
+ },
+ {
+  "target": "scorch_soft",
+  "name": "pt_scorch",
+  "kind": "decal",
+  "seed": 133,
+  "prompt": "a burnt scorch mark on the ground seen from directly above, dark soot splatter with ragged splashy edges and a darker center"
+ },
+ {
+  "target": "coin",
+  "name": "pt_coin",
+  "kind": "opaque",
+  "seed": 134,
+  "prompt": "a single round coin seen face-on, thick raised rim, a simple embossed star in the middle, cel shaded with a bright diagonal highlight"
+ },
+ {
+  "target": "leaf",
+  "name": "pt_leaf",
+  "kind": "opaque",
+  "seed": 135,
+  "prompt": "a single stylized vertical leaf with a pointed tip and a center vein, cel shaded with a light side and a dark side"
+ },
+ {
+  "target": "drop",
+  "name": "pt_drop",
+  "kind": "opaque",
+  "seed": 136,
+  "prompt": "a single liquid droplet, teardrop shape with the point at the top, glossy cel shading with a small white highlight"
+ }
+]

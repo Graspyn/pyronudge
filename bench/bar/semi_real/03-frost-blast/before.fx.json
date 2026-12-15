@@ -1,0 +1,374 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "realistic__area_ice",
+ "name": "semi_real 03-frost-blast",
+ "style_pack": "realistic",
+ "target": "desktop",
+ "class": "medium",
+ "role": "area",
+ "palette": "frost",
+ "seed": 7,
+ "scale": 1,
+ "tier": 2,
+ "length": 2.4,
+ "impact": 0.5,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [
+  "area_ice",
+  "realistic"
+ ],
+ "stage": {
+  "target": {
+   "animation": "hit_heavy",
+   "character": "default:target"
+  },
+  "performer": {
+   "animation": "cast",
+   "character": "default:fighter"
+  }
+ },
+ "layers": [
+  {
+   "type": "sprite",
+   "textures": [
+    "darken"
+   ],
+   "mode": 1,
+   "offset": [
+    0,
+    0.01,
+    0
+   ],
+   "size_from": 2.8,
+   "size_to": 3.4,
+   "size_ease": 6,
+   "fade_in": 0.03,
+   "fade_out": 0.5,
+   "start": 0,
+   "life": 2.2,
+   "opacity": 0.55,
+   "priority": -2,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "ground_mark",
+   "mark": "frost_pool",
+   "size": 3.6,
+   "grow": 0.25,
+   "fade_out": 0.6,
+   "glow_end": 0.15,
+   "cool_time": 0.9,
+   "erode": 0.45,
+   "life": 2,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "crystals",
+   "count": 10,
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "radius": 0.75,
+   "height": 1.5,
+   "height_jitter": 0.4,
+   "thickness": 0.3,
+   "lean_deg": 30,
+   "grow": 0.1,
+   "stagger": 0.025,
+   "shatter_at": 0.75,
+   "life": 1.6,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "lib_ring_shock"
+   ],
+   "mode": 1,
+   "offset": [
+    0,
+    0.03,
+    0
+   ],
+   "size_from": 0.4,
+   "size_to": 3.8,
+   "size_ease": 3.5,
+   "fade_out": 0.85,
+   "life": 0.35,
+   "additive": true,
+   "ramp_lo": 0.6,
+   "opacity": 0.9,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_shape_ice"
+   ],
+   "orient": 1,
+   "count": 18,
+   "origin": [
+    0,
+    0.4,
+    0
+   ],
+   "origin_radius": 0.3,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 75,
+   "speed_min": 3,
+   "speed_max": 7,
+   "gravity": 10,
+   "drag": 1,
+   "bounce": 0.2,
+   "life_min": 0.5,
+   "size": 0.5,
+   "size_jitter": 0.4,
+   "stretch": 1,
+   "spin_speed": 8,
+   "heat_min": 0.55,
+   "heat_max": 0.9,
+   "cells": [
+    4,
+    4
+   ],
+   "life": 1,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_smoke_puff",
+   "count": 6,
+   "emit": "ring",
+   "offset": [
+    0,
+    0.25,
+    0
+   ],
+   "radius": 1.1,
+   "emit_time": 0.1,
+   "speed_min": 0,
+   "speed_max": 0.3,
+   "outward": 0.6,
+   "drag": 2,
+   "rise": 0.12,
+   "puff_life": 1.5,
+   "life_jitter": 0.2,
+   "size_from": 0.9,
+   "size_to": 1.6,
+   "size_jitter": 0.3,
+   "fade_in": 0.05,
+   "fade_out": 0.6,
+   "color_at": 0.1,
+   "smoke_sat": 0.3,
+   "motion": 1,
+   "six_way": 1,
+   "start": 0.05,
+   "life": 1.6,
+   "opacity": 0.3,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "embers",
+   "count": 500,
+   "offset": [
+    0,
+    0.6,
+    0
+   ],
+   "extents": [
+    2,
+    0.9,
+    2
+   ],
+   "gravity": 0.3,
+   "heat_from": 0.95,
+   "heat_to": 0.7,
+   "start": 0.05,
+   "life": 1.8,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "flare",
+   "offset": [
+    0,
+    0.5,
+    0
+   ],
+   "size": 1.8,
+   "streak": 4,
+   "pop": 0.02,
+   "decay": 0.08,
+   "life": 0.14,
+   "intensity": 3.2,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_shape_crystal"
+   ],
+   "orient": 1,
+   "count": 14,
+   "origin": [
+    0,
+    0.5,
+    0
+   ],
+   "origin_radius": 0.4,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 55,
+   "speed_min": 3.5,
+   "speed_max": 7,
+   "gravity": 11,
+   "drag": 0.8,
+   "bounce": 0.25,
+   "friction": 0.5,
+   "life_min": 0.7,
+   "size": 0.55,
+   "size_jitter": 0.3,
+   "stretch": 1,
+   "spin_speed": 0,
+   "heat_min": 0.6,
+   "heat_max": 0.95,
+   "shrink": 0.3,
+   "cells": [
+    4,
+    4
+   ],
+   "cell_rate": 20,
+   "life": 1.4,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "light",
+   "offset": [
+    0,
+    0.6,
+    0.3
+   ],
+   "energy": 3.75,
+   "light_range": 5,
+   "color_at": 0.75,
+   "pop": 0.01,
+   "hold": 0.08,
+   "decay": 0.3,
+   "life": 0.8,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "shake",
+   "amplitude": 0.1,
+   "frequency": 26,
+   "life": 0.25,
+   "start_at": "release"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_ice_mist",
+   "count": 7,
+   "emit": "ring",
+   "offset": [
+    0,
+    0.2,
+    0
+   ],
+   "radius": 0.6,
+   "speed_min": 0.1,
+   "speed_max": 0.4,
+   "outward": 2,
+   "drag": 1.5,
+   "rise": 0,
+   "puff_life": 1.8,
+   "size_from": 1.2,
+   "size_to": 2.8,
+   "color_at": 0.22,
+   "smoke_sat": 0.3,
+   "depth_fade": 0.5,
+   "motion": 1,
+   "six_way": 1,
+   "six_gain": 0.8,
+   "upright": true,
+   "start": 0.5,
+   "life": 1.9,
+   "opacity": 0.5,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "debris",
+   "count": 14,
+   "origin": [
+    0,
+    0.3,
+    0
+   ],
+   "speed_min": 3,
+   "speed_max": 6.5,
+   "cone_deg": 55,
+   "gravity": 14,
+   "bounce": 0.25,
+   "size": 0.26,
+   "size_jitter": 0.4,
+   "tumble": 8,
+   "color_at": 0.75,
+   "chunk": "ice",
+   "start": 0.5,
+   "life": 1.8,
+   "anchor": "target:ground",
+   "id": "chunks"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_dust_burst",
+   "count": 1,
+   "emit": "point",
+   "offset": [
+    0,
+    0.02,
+    0
+   ],
+   "radius": 0.02,
+   "speed_min": 0,
+   "speed_max": 0.1,
+   "rise": 0.05,
+   "puff_life": 1,
+   "size_from": 0.3,
+   "size_to": 0.6,
+   "color_at": 0.12,
+   "smoke_sat": 0.2,
+   "depth_fade": 0.5,
+   "motion": 1,
+   "six_way": 1,
+   "upright": true,
+   "life": 1,
+   "opacity": 0.8,
+   "spawn_from": "chunks",
+   "spawn_on": "hit",
+   "spawn_max": 4
+  }
+ ]
+}

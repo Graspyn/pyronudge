@@ -1,0 +1,11 @@
+{
+ "brief": "A water dragon rises from a pool and crashes into the target",
+ "look": "semi_real",
+ "changes": [
+  "Grit: GPU spray as the dragon rises and when it crashes, a lit mist wave, chunks of ground and a dark wet ground.",
+  "Density: from 7 layers and no small pieces to 12 layers and about 1,200 GPU pieces.",
+  "Timing: the pool drains with a fade instead of 32 % still on screen at the last frame."
+ ],
+ "verdict": "better",
+ "note": "The stress set is all semi-real (realistic pack): the first builds had the hard shapes but little of the look (few layers, no grit, tails that stopped at the last frame). The after builds keep the shapes and add the grit the look asks for."
+}

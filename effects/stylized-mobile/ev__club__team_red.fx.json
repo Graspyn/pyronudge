@@ -1,0 +1,122 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "ev_club__team_red__w1_p2_blade__305",
+  "name": "ev__club__team_red",
+  "style_pack": "stylized-mobile",
+  "target": "mobile",
+  "class": "tick",
+  "palette": "team_red",
+  "seed": 305,
+  "scale": 1.0,
+  "tier": 2,
+  "length": 0.56,
+  "impact": 0.06,
+  "focus": [
+    0.0,
+    0.899999976158142,
+    0.0
+  ],
+  "tags": [
+    "ev_club",
+    "team_red",
+    "w1",
+    "p2",
+    "blade",
+    "club",
+    "class_tick"
+  ],
+  "layers": [
+    {
+      "type": "shape",
+      "radius_to": 1.15,
+      "width": 0.3,
+      "arc_deg": 110.0,
+      "yaw_deg": 40.0,
+      "tilt_deg": 26.0,
+      "offset": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "sweep": true,
+      "sweep_tail": 0.6,
+      "sweep_in": 0.3,
+      "fade_out": 0.3,
+      "face_cam": true,
+      "taper": 1.0,
+      "life": 0.2,
+      "ramp_lo": 0.45,
+      "ramp_hi": 0.9,
+      "cool": 0.2,
+      "toon": true,
+      "outline": 0.28
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "offset": [
+        0.0,
+        0.899999976158142,
+        0.0
+      ],
+      "size_from": 0.4365,
+      "size_to": 0.60625,
+      "size_ease": 5.0,
+      "fade_out": 0.7,
+      "random_spin": false,
+      "start": 0.06,
+      "life": 0.09,
+      "additive": true,
+      "ramp_lo": 0.8,
+      "on_top": true,
+      "priority": 1
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "offset": [
+        0.0,
+        0.899999976158142,
+        0.0
+      ],
+      "size_from": 0.666875,
+      "size_to": 1.030625,
+      "size_ease": 5.0,
+      "fade_out": 0.6,
+      "random_spin": false,
+      "start": 0.06,
+      "life": 0.14,
+      "ramp_lo": 0.6,
+      "ramp_hi": 0.9,
+      "opacity": 0.85,
+      "on_top": true
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "impact0",
+        "impact1",
+        "impact2",
+        "impact3"
+      ],
+      "offset": [
+        0.0,
+        0.899999976158142,
+        0.0
+      ],
+      "size_from": 0.5,
+      "size_to": 1.9,
+      "pop": 0.35,
+      "start": 0.06,
+      "life": 0.16,
+      "ramp_lo": 0.59,
+      "ramp_hi": 0.95,
+      "on_top": true
+    }
+  ]
+}

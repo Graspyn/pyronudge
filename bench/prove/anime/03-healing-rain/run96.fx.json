@@ -1,0 +1,259 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "anime__heal_aura",
+ "name": "Healing rain",
+ "style_pack": "anime",
+ "target": "mobile",
+ "class": "light",
+ "role": "buff",
+ "palette": "anime_sakura",
+ "seed": 7,
+ "scale": 1.2,
+ "tier": 2,
+ "length": 2.6,
+ "impact": 0.6,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [
+  "heal_aura",
+  "anime",
+  "nature"
+ ],
+ "stage": {
+  "ground": "calm",
+  "target": {
+   "character": "default:target"
+  },
+  "backdrop": "calm",
+  "performer": {
+   "animation": "idle",
+   "character": "default:fighter"
+  }
+ },
+ "sounds": [
+  {
+   "bus": "ambience",
+   "gain": -1,
+   "asset": "lib:wind",
+   "start": 0.1
+  }
+ ],
+ "layers": [
+  {
+   "type": "glyph",
+   "texture": "lib_glyph_circle_c",
+   "radius": 1.2,
+   "spin": 25,
+   "draw_in": 0.3,
+   "fade_out": 0.3,
+   "inner_texture": "lib_glyph_circle_a",
+   "backing": 0.3,
+   "start": 0.3,
+   "life": 2.2,
+   "intensity": 1.2,
+   "anchor": "root"
+  },
+  {
+   "type": "glint",
+   "count": 12,
+   "emit": "ball",
+   "offset": [
+    0,
+    1,
+    0
+   ],
+   "radius": 0.8,
+   "size": 0.39,
+   "glint_life": 0.4,
+   "spread": 0.8,
+   "rise": 0.8,
+   "start": 0.6,
+   "life": 1.6,
+   "anchor": "root"
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "lib_glow_soft"
+   ],
+   "offset": [
+    0,
+    2.15,
+    0
+   ],
+   "size_from": 1.6,
+   "size_to": 2.2,
+   "size_ease": 3,
+   "fade_out": 0.3,
+   "random_spin": false,
+   "start": 0,
+   "life": 2.2,
+   "ramp_lo": 0.7,
+   "ramp_hi": 1,
+   "intensity": 1.3,
+   "opacity": 0.7,
+   "anchor": "root"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_streak_soft"
+   ],
+   "count": 110,
+   "origin": [
+    0,
+    2.1,
+    0
+   ],
+   "origin_radius": 0.8,
+   "direction": [
+    0,
+    -1,
+    0
+   ],
+   "cone_deg": 4,
+   "speed_min": 3.5,
+   "speed_max": 4.5,
+   "gravity": 2,
+   "drag": 0,
+   "life_min": 0.6,
+   "size": 0.2,
+   "size_jitter": 0.3,
+   "stretch": 4,
+   "delay_jitter": 1.5,
+   "start": 0.15,
+   "life": 1.9,
+   "ramp_lo": 0.4,
+   "ramp_hi": 0.85,
+   "intensity": 1.2,
+   "anchor": "root",
+   "id": "rain"
+  },
+  {
+   "type": "glint",
+   "count": 1,
+   "emit": "ball",
+   "radius": 0.02,
+   "size": 0.4,
+   "points": 4,
+   "glint_life": 0.3,
+   "start": 0,
+   "life": 0.35,
+   "intensity": 1.4,
+   "spawn_from": "rain",
+   "spawn_on": "hit",
+   "spawn_max": 24
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_anime_petal"
+   ],
+   "orient": 1,
+   "count": 80,
+   "origin": [
+    0,
+    2.1,
+    0
+   ],
+   "origin_radius": 0.9,
+   "direction": [
+    0,
+    -1,
+    0
+   ],
+   "cone_deg": 30,
+   "speed_min": 0.3,
+   "speed_max": 0.8,
+   "gravity": 0.5,
+   "drag": 1.2,
+   "life_min": 1.4,
+   "size": 0.42,
+   "size_jitter": 0.3,
+   "stretch": 1,
+   "spin_speed": 5,
+   "delay_jitter": 1,
+   "cells": [
+    4,
+    4
+   ],
+   "cell_rate": 10,
+   "turbulence": 0.6,
+   "start": 0.1,
+   "life": 2.2,
+   "ramp_lo": 0.45,
+   "ramp_hi": 0.95,
+   "anchor": "root"
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "lib_cel_petal_swirl"
+   ],
+   "grid": [
+    6,
+    6
+   ],
+   "frames": 36,
+   "offset": [
+    0,
+    1,
+    0
+   ],
+   "size_from": 1.6,
+   "size_to": 2.2,
+   "size_ease": 3,
+   "fade_out": 0.3,
+   "random_spin": false,
+   "fb_rate": 18,
+   "start": 0.6,
+   "life": 1.2,
+   "ramp_lo": 0.4,
+   "ramp_hi": 1,
+   "anchor": "root"
+  },
+  {
+   "type": "light",
+   "offset": [
+    0,
+    2,
+    0
+   ],
+   "energy": 1.4,
+   "light_range": 5,
+   "color_at": 0.9,
+   "start": 0.1,
+   "life": 2.1,
+   "anchor": "root"
+  },
+  {
+   "type": "grade",
+   "lift": [
+    0,
+    0,
+    0.01
+   ],
+   "gamma": [
+    1,
+    1,
+    1
+   ],
+   "gain": [
+    1.03,
+    1,
+    0.99
+   ],
+   "saturation": 1.12,
+   "contrast": 1.05,
+   "amount": 1,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "start": 0,
+   "life": 1.6
+  }
+ ]
+}

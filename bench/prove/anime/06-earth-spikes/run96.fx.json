@@ -1,0 +1,368 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "anime__heavy_slam",
+ "name": "Earth spikes",
+ "style_pack": "anime",
+ "target": "mobile",
+ "class": "medium",
+ "role": "area",
+ "palette": "anime_earth",
+ "seed": 7,
+ "scale": 1.2,
+ "tier": 2,
+ "length": 2,
+ "impact": 0.55,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [
+  "heavy_slam",
+  "anime",
+  "earth",
+  "ground"
+ ],
+ "stage": {
+  "ground": "calm",
+  "target": {
+   "motions": [
+    {
+     "end": 1,
+     "back": 0.3,
+     "ease": 3,
+     "type": "lift",
+     "start": 0.8,
+     "height": 0.45
+    }
+   ],
+   "animation": "hit_heavy",
+   "character": "default:target"
+  },
+  "backdrop": "calm",
+  "performer": {
+   "animation": "cast",
+   "character": "default:fighter"
+  }
+ },
+ "sounds": [
+  {
+   "bus": "impact",
+   "gain": -1.9,
+   "asset": "lib:boom",
+   "start": 0.83
+  }
+ ],
+ "layers": [
+  {
+   "type": "sprite",
+   "textures": [
+    "glow_hard"
+   ],
+   "offset": [
+    0,
+    0.15,
+    0
+   ],
+   "size_from": 0.5,
+   "size_to": 0.75,
+   "size_ease": 3,
+   "fade_out": 0.8,
+   "random_spin": false,
+   "start": 0.28,
+   "life": 0.12,
+   "additive": true,
+   "ramp_lo": 0.7,
+   "ramp_hi": 1,
+   "intensity": 1.5,
+   "on_top": true,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "instances",
+   "curves": [
+    {
+     "to": [
+      0,
+      0,
+      0
+     ],
+     "from": [
+      -1.8,
+      0,
+      0
+     ],
+     "mods": [
+      {
+       "in": 0.2,
+       "type": "grow"
+      }
+     ],
+     "source": "line"
+    }
+   ],
+   "count": 6,
+   "shape": "spike",
+   "size": [
+    0.36,
+    0.95,
+    0.36
+   ],
+   "size_keys": [
+    [
+     0,
+     0.6
+    ],
+    [
+     1,
+     2.3
+    ]
+   ],
+   "size_jitter": 0.25,
+   "orient": "up",
+   "appear": 0.12,
+   "disperse_at": -1,
+   "disperse_speed": 3,
+   "disperse_gravity": 9,
+   "disperse_spin": 300,
+   "shading": "lit",
+   "fade_out": 0.3,
+   "material": {
+    "cel": {
+     "rim": 0.35,
+     "steps": 3,
+     "outline": 1
+    }
+   },
+   "start": 0.05,
+   "life": 1.3,
+   "ramp_lo": 0,
+   "ramp_hi": 0.42,
+   "toon": true,
+   "outline": 0.5,
+   "anchor": "target:ground",
+   "start_at": "release",
+   "id": "spikes"
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "lib_cel_smoke_puff"
+   ],
+   "grid": [
+    8,
+    8
+   ],
+   "frames": 64,
+   "count": 6,
+   "offset": [
+    -1,
+    0.25,
+    0
+   ],
+   "spread": 1,
+   "rise": 0.3,
+   "size_from": 0.3,
+   "size_to": 0.6,
+   "size_jitter": 0.3,
+   "fade_out": 0.35,
+   "random_spin": false,
+   "delay_jitter": 0.25,
+   "fb_rate": 20,
+   "start": 0.08,
+   "life": 0.7,
+   "ramp_lo": 0.2,
+   "ramp_hi": 0.72,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "ground_mark",
+   "mark": "crack",
+   "offset": [
+    -1,
+    0,
+    0
+   ],
+   "size": 1.2,
+   "grow": 0.3,
+   "fade_out": 0.5,
+   "start": 0.05,
+   "life": 1.3,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "ground_mark",
+   "mark": "crack",
+   "size": 2.6,
+   "grow": 0.12,
+   "fade_out": 0.5,
+   "start": 0.28,
+   "life": 1.1,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "lib_cel_smoke_puff"
+   ],
+   "grid": [
+    8,
+    8
+   ],
+   "frames": 64,
+   "count": 7,
+   "offset": [
+    0,
+    0.35,
+    0
+   ],
+   "spread": 0.75,
+   "on_ring": true,
+   "outward": 1.3,
+   "rise": 0.2,
+   "size_from": 0.35,
+   "size_to": 0.7,
+   "size_jitter": 0.3,
+   "fade_out": 0.35,
+   "random_spin": false,
+   "delay_jitter": 0.06,
+   "shrink_at": 0.6,
+   "fb_rate": 20,
+   "start": 0.30000000000000004,
+   "life": 0.72,
+   "ramp_lo": 0.2,
+   "ramp_hi": 0.72,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_anime_shard"
+   ],
+   "orient": 1,
+   "count": 15,
+   "origin": [
+    0,
+    0.15,
+    0
+   ],
+   "origin_radius": 0.4,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 55,
+   "speed_min": 3.5,
+   "speed_max": 7,
+   "gravity": 14,
+   "drag": 0.4,
+   "bounce": 0.35,
+   "friction": 0.6,
+   "life_min": 0.7,
+   "size": 0.48,
+   "size_jitter": 0.45,
+   "stretch": 1,
+   "spin_speed": 9,
+   "heat_min": 0.45,
+   "heat_max": 0.8,
+   "cells": [
+    4,
+    4
+   ],
+   "cell_rate": 10,
+   "start": 0.28,
+   "life": 1,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_anime_shard"
+   ],
+   "orient": 1,
+   "count": 26,
+   "origin": [
+    0,
+    0.15,
+    0
+   ],
+   "origin_radius": 0.6,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 72,
+   "speed_min": 4.5,
+   "speed_max": 9,
+   "gravity": 18,
+   "drag": 0.4,
+   "bounce": 0.35,
+   "friction": 0.6,
+   "life_min": 0.35,
+   "size": 0.15,
+   "size_jitter": 0.5,
+   "stretch": 1,
+   "spin_speed": 9,
+   "heat_min": 0.55,
+   "heat_max": 0.9,
+   "cells": [
+    4,
+    4
+   ],
+   "cell_rate": 18,
+   "start": 0.28,
+   "life": 0.7,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "impact_frame",
+   "style": "none",
+   "hitstop": 0.09,
+   "start": 0.28,
+   "life": 0.1,
+   "start_at": "release"
+  },
+  {
+   "type": "shake",
+   "amplitude": 0.14,
+   "start": 0.28,
+   "life": 0.3,
+   "start_at": "release"
+  },
+  {
+   "type": "grade",
+   "lift": [
+    0,
+    0,
+    0.01
+   ],
+   "gamma": [
+    1,
+    1,
+    1
+   ],
+   "gain": [
+    1.03,
+    1,
+    0.99
+   ],
+   "saturation": 1.12,
+   "contrast": 1.05,
+   "amount": 1,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "start": 0,
+   "life": 1.6
+  }
+ ]
+}

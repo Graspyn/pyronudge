@@ -1,0 +1,12 @@
+{
+  "name": "charge_up",
+  "description": "Anticipation: sparks drawn in to one point and an orb that grows there for 0.6 s and pops at the impact. The telegraph before a release; leave about 0.6 s before the impact for it (graph shift).",
+  "use": "Charge-ups, casts with a wind-up, the gather before a spin or a strike from above. Anchor it on hand_r or weapon_tip for a performer.",
+  "origin": [0, 1.1, 0.3],
+  "layers": [
+    {"type": "spark_field", "count": 900, "emit": "volume", "offset": [0, 1.1, 0.3], "radius": 0.9, "outward": -3, "spread": 180, "speed_min": 0, "speed_max": 0.3, "gravity": 0, "drag": 0, "collide": false, "life": 0.25, "life_jitter": 0.3, "emit_time": 0.45, "size": 0.03, "stretch": 4, "fade_in": 0.3, "fade_out": 0.2, "start": -0.6, "start_at": "impact"},
+    {"type": "sprite", "textures": ["glow_hard"], "start": -0.6, "start_at": "impact", "life": 0.62, "size_from": 0.15, "size_to": 0.9, "size_ease": 0.6, "ramp_lo": 0.55, "ramp_hi": 0.95, "fade_in": 0.2, "fade_out": 0.05, "offset": [0, 1.1, 0.3]},
+    {"type": "sprite", "textures": ["glow_hard"], "start": -0.45, "start_at": "impact", "life": 0.47, "size_from": 0.1, "size_to": 0.45, "additive": true, "ramp_lo": 0.8, "fade_in": 0.3, "fade_out": 0.05, "offset": [0, 1.1, 0.3], "on_top": true},
+    {"type": "sprite", "textures": ["ring_ck"], "start": -0.6, "start_at": "impact", "life": 0.6, "size_from": 2.2, "size_to": 0.4, "size_ease": 1, "ramp_lo": 0.4, "fade_in": 0.3, "fade_out": 0.1, "offset": [0, 1.1, 0.3]}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+ "rounds": 4,
+ "forced": false,
+ "eye": "near",
+ "note": "A brown chest with bands pops in, the lid flips open behind a star and flash, and gold coins and three colours of gems fountain out and bounce; the chest is flat-shaded with no wood grain and the open lid snaps rather than hinges; the effect class had to move from light to medium, which update_effect_layers could not do before."
+}

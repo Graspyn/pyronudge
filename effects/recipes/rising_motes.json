@@ -1,0 +1,9 @@
+{
+  "name": "rising_motes",
+  "description": "Calm upward motion: six chunky motes that pop in, drift up about a metre and shrink away, over a soft ground glow ring. Change the textures for the element: plus for healing, bubble for poison, spark_ck for embers.",
+  "use": "Heal and buff auras, rising sparks after a strike, bubbles over a poison cloud.",
+  "layers": [
+    {"type": "sprite", "textures": ["plus"], "start": 0.05, "start_at": "impact", "life": 0.9, "count": 6, "spread": 0.7, "rise": 1.1, "size_from": 0, "size_to": 0.45, "pop": 0.15, "shrink_at": 0.6, "delay_jitter": 0.35, "ramp_lo": 0.6, "ramp_hi": 0.95, "offset": [0, 0.4, 0]},
+    {"type": "sprite", "textures": ["ring_ck"], "start": 0, "start_at": "impact", "life": 0.8, "size_from": 0.6, "size_to": 2.4, "size_ease": 3, "ramp_lo": 0.4, "fade_out": 0.5, "offset": [0, 0.01, 0]}
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "realistic__forces__arcane",
+  "name": "Force fields: charge-up",
+  "style_pack": "realistic",
+  "target": "desktop",
+  "class": "medium",
+  "role": "shot",
+  "palette": "arcane",
+  "seed": 7,
+  "scale": 1,
+  "tier": 2,
+  "length": 2,
+  "impact": 1,
+  "focus": [
+    0,
+    0.9,
+    0
+  ],
+  "tags": [
+    "charge_release",
+    "realistic",
+    "forces"
+  ],
+  "stage": {
+    "target": {
+      "animation": "hit_heavy",
+      "character": "default:target"
+    },
+    "performer": {
+      "animation": "cast",
+      "character": "default:fighter"
+    }
+  },
+  "layers": [
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_pt_magic_circle"
+      ],
+      "mode": 1,
+      "offset": [
+        0,
+        0.03,
+        0
+      ],
+      "size_from": 1.2,
+      "size_to": 1.8,
+      "fade_in": 0.5,
+      "fade_out": 0.3,
+      "random_spin": false,
+      "spin_speed": 0.6,
+      "start": 0.1,
+      "life": 1.3,
+      "additive": true,
+      "ramp_lo": 0.4,
+      "opacity": 0.7,
+      "anchor": "root"
+    },
+    {
+      "type": "spark_field",
+      "count": 1600,
+      "emit": "point",
+      "radius": 1.0,
+      "emit_time": 0.5,
+      "spread": 180,
+      "speed_min": 0,
+      "speed_max": 0.1,
+      "gravity": 0,
+      "drag": 1.5,
+      "collide": false,
+      "life_jitter": 0.3,
+      "size": 0.01,
+      "stretch": 5,
+      "stretch_speed": 3,
+      "heat_from": 0.7,
+      "heat_to": 1,
+      "fade_in": 0.4,
+      "start": 0.15,
+      "life": 0.8,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "attract": 14.0,
+      "attract_point": [
+        0,
+        0,
+        0
+      ],
+      "attract_radius": 2.0,
+      "vortex": 6.0,
+      "vortex_center": [
+        0,
+        0,
+        0
+      ],
+      "vortex_pull": 2.0,
+      "vortex_radius": 1.5
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_glow_soft"
+      ],
+      "size_from": 0.1,
+      "size_to": 0.75,
+      "size_ease": 0.6,
+      "fade_out": 0.05,
+      "start": 0.15,
+      "life": 0.85,
+      "additive": true,
+      "ramp_lo": 0.55,
+      "ramp_hi": 1,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_spark_star4"
+      ],
+      "size_from": 0.2,
+      "size_to": 0.9,
+      "size_ease": 0.5,
+      "fade_out": 0.05,
+      "spin_speed": 1.5,
+      "start": 0.35,
+      "life": 0.65,
+      "additive": true,
+      "ramp_lo": 0.75,
+      "ramp_hi": 1,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous"
+    },
+    {
+      "type": "lightning2",
+      "mode": "ring",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "count": 3,
+      "branches": 1,
+      "thickness": 0.02,
+      "radius": 0.35,
+      "arc_deg": 60,
+      "crawl": 80,
+      "fade_in": 0.5,
+      "hot": 0.3,
+      "glow": 1.6,
+      "glow_opacity": 0.45,
+      "start": 0.4,
+      "life": 0.6,
+      "intensity": 1.6,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous"
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "lib_shape_spark"
+      ],
+      "cells": [
+        4,
+        4
+      ],
+      "count": 28,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "origin_radius": 1.1,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "cone_deg": 180,
+      "speed_min": 0.0,
+      "speed_max": 0.3,
+      "gravity": 0,
+      "drag": 1.0,
+      "life_min": 0.6,
+      "life": 0.8,
+      "size": 0.035,
+      "stretch": 2,
+      "delay_jitter": 0.3,
+      "attract": 7.0,
+      "attract_point": [
+        0,
+        0,
+        0
+      ],
+      "attract_radius": 1.6,
+      "vortex": 7.0,
+      "vortex_pull": 1.0,
+      "turbulence": 2.0,
+      "turbulence_scale": 0.8,
+      "ribbon": 0.2,
+      "ribbon_width": 0.7,
+      "intensity": 2.4,
+      "additive": true,
+      "start": 0.15,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous"
+    },
+    {
+      "type": "light",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "energy": 2.62,
+      "light_range": 3,
+      "color_at": 0.8,
+      "pop": 0.85,
+      "hold": 0,
+      "decay": 0.05,
+      "start": 0.1,
+      "life": 0.95,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous"
+    },
+    {
+      "type": "projectile",
+      "head_texture": "lib_glow_soft",
+      "head_size": 0.9,
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "anchor_to": "target:chest",
+      "arc_height": 0,
+      "trail_len": 24,
+      "trail_width": 0.55,
+      "trail_texture": "lib_pt_energy_trail",
+      "head_spin": 0,
+      "halo_size": 1.4,
+      "start": 0.88,
+      "life": 0.12,
+      "ramp_lo": 0.5,
+      "anchor": "hand_r"
+    },
+    {
+      "type": "flare",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "size": 0.9,
+      "streak": 8,
+      "pop": 0.01,
+      "decay": 0.06,
+      "life": 0.12,
+      "intensity": 2.8,
+      "anchor": "hand_r",
+      "start_at": "release"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_pt_impact_flash"
+      ],
+      "size_from": 0.6,
+      "size_to": 1.8,
+      "size_ease": 5,
+      "fade_out": 0.9,
+      "start": 0.12,
+      "life": 0.13,
+      "additive": true,
+      "ramp_lo": 0.7,
+      "anchor": "target:chest",
+      "start_at": "release"
+    },
+    {
+      "type": "shape",
+      "kind": 1,
+      "radius_from": 0.2,
+      "radius_to": 1,
+      "width": 0.35,
+      "arc_deg": 360,
+      "fade_out": 0.8,
+      "start": 0.12,
+      "life": 0.25,
+      "additive": true,
+      "ramp_lo": 0.5,
+      "opacity": 0.35,
+      "anchor": "target:chest",
+      "start_at": "release"
+    },
+    {
+      "type": "spark_field",
+      "count": 1800,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "direction": [
+        1,
+        0.3,
+        0
+      ],
+      "spread": 60,
+      "speed_min": 3,
+      "speed_max": 9,
+      "gravity": 4,
+      "drag": 1.6,
+      "size": 0.012,
+      "stretch": 6,
+      "heat_from": 1,
+      "heat_to": 0.45,
+      "start": 0.12,
+      "life": 0.9,
+      "anchor": "target:chest",
+      "start_at": "release"
+    },
+    {
+      "type": "light",
+      "offset": [
+        0,
+        0.1,
+        0.3
+      ],
+      "energy": 4.5,
+      "light_range": 4.5,
+      "color_at": 0.85,
+      "pop": 0.01,
+      "hold": 0.04,
+      "decay": 0.15,
+      "start": 0.12,
+      "life": 0.4,
+      "anchor": "target:chest",
+      "start_at": "release"
+    },
+    {
+      "type": "hitflash",
+      "strength": 0.75,
+      "start": 0.12,
+      "life": 0.13,
+      "start_at": "release"
+    },
+    {
+      "type": "shake",
+      "amplitude": 0.1,
+      "frequency": 28,
+      "start": 0.12,
+      "life": 0.22,
+      "start_at": "release"
+    }
+  ]
+}

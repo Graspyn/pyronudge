@@ -1,0 +1,22 @@
+{
+  "note": "The shortlist shown first in the model dropdown, up to eight per kind, in this order. The first one is the default. A model missing from the live catalogue is skipped.",
+  "image": [
+    { "id": "fal-ai/nano-banana", "note": "Flipbook sheets and clean, readable shapes; follows layout instructions well." },
+    { "id": "fal-ai/nano-banana-pro", "note": "The best detail and text in the list; for hero keyframes and sheets that must be exact." },
+    { "id": "fal-ai/nano-banana-2", "note": "Newer Nano Banana between the two in price; sharper than the first." },
+    { "id": "fal-ai/flux/dev", "note": "Painterly textures and soft energy shapes on black; cheap per picture." },
+    { "id": "fal-ai/flux-2", "note": "Newer FLUX: crisper edges than FLUX dev at about half its price." },
+    { "id": "fal-ai/flux/schnell", "note": "The cheapest: quick drafts to try ideas before a better model." },
+    { "id": "gemini-api/gemini-nano-banana-2.1", "note": "With your own Gemini key: clean, readable shapes; cheap per picture." },
+    { "id": "openai-api/gpt-image-2.6-flare", "note": "With your own OpenAI key: fast, follows long prompts closely." }
+  ],
+  "video": [
+    { "id": "minimax/h3-max-turbo/text-to-video", "note": "The cheapest good one: quick motion drafts of an effect idea." },
+    { "id": "google/gemini-omni-flash/v1.2/text-to-video", "note": "Follows a described effect closely; good for stylized motion." },
+    { "id": "fal-ai/kling-video/v2.5-turbo/pro/text-to-video", "note": "The strongest motion of the four: explosions, swirls, impacts." },
+    { "id": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video", "note": "Animates a keyframe from the library: pick a picture as start frame." }
+  ],
+  "sound": [
+    { "id": "elevenlabs/eleven_text_to_sound_v3", "note": "Impacts, whooshes, magic hits; up to 30 seconds, can loop." }
+  ]
+}

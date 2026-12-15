@@ -1,0 +1,29 @@
+{
+ "effectId": "01a2748d-2aff-7050-b398-7c4ac246a96a",
+ "rounds": 4,
+ "forced": false,
+ "eye": "at",
+ "note": "A clear blue bubble with a bright rim and highlights closes round the target, lifts it about 0.85 m and pops in droplets. Clearer from the game camera than in 96c, where it was pale.",
+ "exemplar": "stylized__shield_block",
+ "recipesReturned": [
+  "chain_binding"
+ ],
+ "recipesUsed": [],
+ "calls": {
+  "total": 24,
+  "plan_parts": 1,
+  "get_effect_catalogue": 1,
+  "compose_effect": 1,
+  "use_exemplar": 1,
+  "edits": 4,
+  "get_effect": 5,
+  "update_effect_layers": 3,
+  "refused": 1,
+  "set_stage": 1,
+  "render_clip": 2,
+  "check_bar": 2,
+  "auto_sound": 3,
+  "finish_effect": 3,
+  "look_check": 1
+ }
+}

@@ -1,0 +1,105 @@
+.layer {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+}
+.dim {
+  position: absolute;
+  inset: 0;
+  background: rgba(6, 7, 8, 0.55);
+}
+.hole {
+  position: absolute;
+  border-radius: 6px;
+  outline: 2px solid var(--accent);
+  box-shadow: 0 0 0 9999px rgba(6, 7, 8, 0.55);
+  transition:
+    top 0.2s ease,
+    left 0.2s ease,
+    width 0.2s ease,
+    height 0.2s ease;
+}
+.card {
+  position: absolute;
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--u) * 2);
+  padding: calc(var(--u) * 4);
+  background: var(--panel);
+  border-radius: 6px;
+  box-shadow: var(--shadow-pop);
+  transition:
+    top 0.2s ease,
+    left 0.2s ease;
+}
+.count {
+  font-size: var(--size-label);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.bar {
+  display: block;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--text-off);
+  overflow: hidden;
+}
+.bar > span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.2s ease;
+}
+.title {
+  font-size: 15px;
+  font-weight: 600;
+}
+.body {
+  margin: 0;
+  color: var(--text-2);
+  line-height: 1.5;
+}
+.tip {
+  margin: 0;
+  padding: calc(var(--u) * 2) calc(var(--u) * 3);
+  border-left: 2px solid var(--accent);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text);
+  line-height: 1.5;
+  font-size: 13px;
+}
+.skips {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--u);
+}
+.actions {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 2);
+  margin-top: var(--u);
+}
+.skip {
+  border: 0;
+  background: transparent;
+  color: var(--text-2);
+  padding: 0;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--text-off);
+}
+.skip:hover {
+  color: var(--text);
+}
+@media (prefers-reduced-motion: reduce) {
+  .hole,
+  .card,
+  .bar > span {
+    transition: none;
+  }
+}

@@ -1,0 +1,10 @@
+{
+ "brief": "A cannonball impact with a puffy smoke ring and wooden splinters",
+ "look": "stylized",
+ "changes": [
+  "Brief: there was no cannonball (the nearest exemplar swings a weapon, and its blade trail cost 16 ms of script per frame); a dark ball now arcs in with a puffy smoke trail and lands on the contact.",
+  "Shape: the splinters were rocks and stars; they are wood now, as the brief asks, with a pop on spawn and a squash on landing."
+ ],
+ "verdict": "better",
+ "note": "A cannonball and wooden splinters, as the brief asks, and the script cost of the blade trail is gone."
+}

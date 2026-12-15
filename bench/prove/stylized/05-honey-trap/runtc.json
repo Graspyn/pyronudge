@@ -1,0 +1,26 @@
+{
+ "effectId": "01a2748d-328b-72e9-ae3b-1a1860e05f3b",
+ "rounds": 5,
+ "forced": false,
+ "eye": "at",
+ "note": "An amber puddle with an organic edge splats under the target and climbs its legs in a glossy mound; the target sinks and slows.",
+ "exemplar": "stylized__debuff",
+ "recipesReturned": [],
+ "recipesUsed": [],
+ "calls": {
+  "total": 27,
+  "plan_parts": 1,
+  "get_effect_catalogue": 1,
+  "compose_effect": 1,
+  "use_exemplar": 1,
+  "edits": 5,
+  "get_effect": 6,
+  "update_effect_layers": 3,
+  "set_stage": 1,
+  "render_clip": 3,
+  "check_bar": 3,
+  "auto_sound": 3,
+  "finish_effect": 3,
+  "look_check": 1
+ }
+}

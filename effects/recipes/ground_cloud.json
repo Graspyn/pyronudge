@@ -1,0 +1,9 @@
+{
+  "name": "ground_cloud",
+  "description": "A low billowing cloud: five shaded puffs that swell and drift slowly and die by shrinking (never by going grey), in the mid range of the palette so the colour stays saturated, over a dark anchor.",
+  "use": "Poison and gas clouds, cold mist after an ice burst, dust after a slam (shorter life).",
+  "layers": [
+    {"type": "sprite", "textures": ["darken"], "start": 0, "start_at": "impact", "life": 1.8, "size_from": 2, "size_to": 2.8, "offset": [0, 0.002, 0]},
+    {"type": "sprite", "textures": ["puffc0", "puffc1", "puffc2", "puffc3"], "start": 0, "start_at": "impact", "life": 1.6, "count": 5, "spread": 0.9, "rise": 0.25, "size_from": 0.6, "size_to": 1.4, "size_ease": 2, "shrink_at": 0.7, "delay_jitter": 0.3, "ramp_lo": 0.35, "ramp_hi": 0.8, "offset": [0, 0.35, 0]}
+  ]
+}

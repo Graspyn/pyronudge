@@ -1,0 +1,24 @@
+; Throwaway lab project for work package 32, step 1 (renderer test). Separate from the engine project in engine/:
+; the engine's editor and exports skip a folder with its own project.godot, so nothing here reaches the player.
+; Native runs choose the renderer on the command line (--rendering-method); the web always uses .web below.
+
+config_version=5
+
+[application]
+
+config/name="Realistic renderer test"
+run/main_scene="res://bench.tscn"
+config/features=PackedStringArray("4.7", "Forward Plus")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/resizable=false
+window/vsync/vsync_mode=0
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
+renderer/rendering_method.mobile="mobile"
+renderer/rendering_method.web="gl_compatibility"

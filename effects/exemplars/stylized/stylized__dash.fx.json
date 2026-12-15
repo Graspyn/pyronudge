@@ -1,0 +1,352 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "stylized__dash",
+  "name": "Dash strike",
+  "style_pack": "stylized-mobile",
+  "target": "mobile",
+  "class": "light",
+  "role": "strike",
+  "palette": "team_blue",
+  "seed": 7,
+  "scale": 1,
+  "tier": 2,
+  "length": 1.2,
+  "impact": 0.45,
+  "focus": [
+    0,
+    0.9,
+    0
+  ],
+  "tags": [
+    "dash",
+    "stylized"
+  ],
+  "stage": {
+    "ground": "calm",
+    "target": {
+      "animation": "hit_light",
+      "character": "default:target"
+    },
+    "backdrop": "calm",
+    "performer": {
+      "animation": "strike_light",
+      "character": "default:fighter",
+      "position": [
+        -3.7,
+        0,
+        0
+      ],
+      "motions": [
+        {
+          "type": "drag",
+          "start": 0.02,
+          "end": 0.34,
+          "ease": 2.2,
+          "curve": {
+            "source": "line",
+            "from": [
+              0,
+              0,
+              0
+            ],
+            "to": [
+              2.6,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "layers": [
+    {
+      "type": "trail",
+      "window": 0.18,
+      "texture": "trail_hd",
+      "anchor": "head",
+      "span_to": "foot_r",
+      "span": 1.0,
+      "anchor_follow": "continuous",
+      "fill": "sheet",
+      "sheet_falloff": 1.0,
+      "sheet_floor": 0.45,
+      "copies": 3,
+      "copy_spread": 0.4,
+      "copy_lag": 0.012,
+      "start": 0.02,
+      "life": 0.4,
+      "ramp_lo": 0.25,
+      "ramp_hi": 0.65,
+      "intensity": 1.2,
+      "fade_out": 0.5,
+      "soft_opacity": 0.25,
+      "erosion": 0.3,
+      "opacity": 1.0
+    },
+    {
+      "type": "smoke",
+      "texture": "lib_sim_smoke_puff_toon",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "count": 6,
+      "emit": "line",
+      "offset": [
+        0.25,
+        0.15,
+        0
+      ],
+      "radius": 0.15,
+      "speed_min": 0.3,
+      "speed_max": 0.8,
+      "outward": 0.3,
+      "drag": 2.5,
+      "rise": 0.3,
+      "puff_life": 0.6,
+      "life_jitter": 0.3,
+      "size_from": 0.35,
+      "size_to": 0.8,
+      "spin": 0.3,
+      "fade_in": 0.03,
+      "fade_out": 0.5,
+      "color_at": 0.75,
+      "smoke_sat": 0.3,
+      "motion": 1,
+      "toon_steps": 3,
+      "dissolve": 0.5,
+      "start": 0,
+      "life": 0.8,
+      "pop_in": 0.1,
+      "pop_ease": "back",
+      "pop_amount": 0.3,
+      "anchor": "foot_l",
+      "line": [
+        -0.9,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "trail",
+      "window": 0.16,
+      "width": 0.14,
+      "texture": "slash_paint",
+      "span_to": "weapon_grip",
+      "span": 0.85,
+      "fill": "sheet",
+      "start": 0.03,
+      "life": 0.28,
+      "ramp_lo": 0.5,
+      "intensity": 2,
+      "anchor": "weapon_tip",
+      "anchor_follow": "continuous",
+      "start_at": "windup"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "offset": [
+        -0.15,
+        0,
+        0.1
+      ],
+      "size_from": 1.2,
+      "size_to": 2.2,
+      "size_ease": 5,
+      "fade_out": 0.6,
+      "random_spin": false,
+      "start": 0,
+      "life": 0.16,
+      "ramp_lo": 0.55,
+      "ramp_hi": 0.9,
+      "opacity": 0.9,
+      "on_top": true,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "size_from": 1.0,
+      "size_to": 1.4,
+      "size_ease": 3,
+      "fade_out": 0.8,
+      "start": 0,
+      "life": 0.1,
+      "ramp_lo": 0.6,
+      "ramp_hi": 1,
+      "additive": true,
+      "on_top": true,
+      "intensity": 1.3,
+      "anchor": "target:chest",
+      "start_at": "contact",
+      "offset": [
+        -0.15,
+        0,
+        0.1
+      ]
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "offset": [
+        -0.15,
+        0,
+        0.1
+      ],
+      "size_from": 0.9,
+      "size_to": 1.3,
+      "size_ease": 5,
+      "fade_out": 0.7,
+      "random_spin": false,
+      "start": 0,
+      "life": 0.1,
+      "additive": true,
+      "ramp_lo": 0.8,
+      "on_top": true,
+      "priority": 1,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "smoke",
+      "texture": "lib_sim_smoke_puff_toon",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "count": 4,
+      "emit": "point",
+      "offset": [
+        -0.15,
+        -0.1,
+        0.1
+      ],
+      "radius": 0.2,
+      "speed_min": 1.0,
+      "speed_max": 2.0,
+      "outward": 0.8,
+      "drag": 2.5,
+      "rise": 0.4,
+      "puff_life": 0.5,
+      "life_jitter": 0.3,
+      "size_from": 0.3,
+      "size_to": 0.7,
+      "spin": 0.3,
+      "fade_in": 0.03,
+      "fade_out": 0.5,
+      "color_at": 0.75,
+      "smoke_sat": 0.4,
+      "motion": 1,
+      "toon_steps": 3,
+      "dissolve": 0.5,
+      "start": 0.02,
+      "life": 0.6,
+      "pop_in": 0.1,
+      "pop_ease": "back",
+      "pop_amount": 0.3,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "spark_field",
+      "count": 200,
+      "emit": "point",
+      "offset": [
+        -0.15,
+        0,
+        0.1
+      ],
+      "radius": 0.15,
+      "direction": [
+        1,
+        0.2,
+        0
+      ],
+      "spread": 55,
+      "speed_min": 3,
+      "speed_max": 8,
+      "gravity": 4,
+      "drag": 1.6,
+      "size": 0.025,
+      "stretch": 9,
+      "core": 0.5,
+      "core_width": 0.3,
+      "tail_fade": 1,
+      "heat_from": 0.86,
+      "heat_to": 0.5,
+      "collide": true,
+      "start": 0,
+      "life": 0.6,
+      "intensity": 1.8,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "impact_frame",
+      "style": "none",
+      "hitstop": 0.1,
+      "start": 0,
+      "life": 0.12,
+      "start_at": "contact"
+    },
+    {
+      "type": "shake",
+      "amplitude": 0.06,
+      "frequency": 30,
+      "life": 0.12,
+      "start_at": "contact"
+    },
+    {
+      "type": "distort",
+      "shape": "cone",
+      "offset": [
+        0,
+        1.0,
+        0
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "size": 0.8,
+      "length": 2.0,
+      "strength": 0.6,
+      "start": 0.02,
+      "life": 0.3,
+      "anchor": "chest",
+      "anchor_orient": "facing"
+    },
+    {
+      "type": "light",
+      "offset": [
+        0,
+        0.2,
+        0.3
+      ],
+      "energy": 2.5,
+      "light_range": 2.4,
+      "color_at": 0.6,
+      "pop": 0.03,
+      "hold": 0.05,
+      "decay": 0.5,
+      "start": 0,
+      "life": 0.4,
+      "follow": true,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    }
+  ]
+}

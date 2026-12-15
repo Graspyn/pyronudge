@@ -1,0 +1,6 @@
+{
+  "brief": "An ice shell grows round the target and shatters",
+  "verdict": "pass",
+  "note": "An ice shell grows round the target, holds with a frosted rim, then shatters into falling shards and knocks the target back.",
+  "weak": []
+}

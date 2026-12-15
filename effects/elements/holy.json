@@ -1,0 +1,417 @@
+{
+  "format": "fxelementkit",
+  "version": 1,
+  "element": "holy",
+  "palette": "holy",
+  "title": "Holy: light rays, soft flares, a sacred circle and feathers",
+  "words": [
+    "holy",
+    "divine",
+    "sacred",
+    "radiant",
+    "angel*",
+    "heaven*",
+    "celestial",
+    "blessed",
+    "heilig*",
+    "göttlich*",
+    "himml*",
+    "engel*"
+  ],
+  "signature": [
+    "circle_holy",
+    "rays",
+    "feather"
+  ],
+  "signature_types": [],
+  "replace": {
+    "shape": {
+      "realistic": "lib_shape_flare",
+      "stylized": "lib_shape_flare_toon"
+    },
+    "puff": {
+      "realistic": "lib_sim_smoke_puff",
+      "stylized": "lib_sim_smoke_puff_toon"
+    },
+    "single": {
+      "realistic": "lib_spark_star4",
+      "stylized": "star5"
+    }
+  },
+  "mark": {
+    "ground_mark": {
+      "texture": "lib_pt_magic_circle",
+      "glow": 1.2,
+      "glow_end": 0.3,
+      "cool_time": 1.0
+    },
+    "sprite": {
+      "realistic": {
+        "textures": [
+          "lib_caustic"
+        ],
+        "ramp_lo": 0.55,
+        "ramp_hi": 1.0
+      },
+      "stylized": {
+        "textures": [
+          "pt_circle_holy_a"
+        ],
+        "ramp_lo": 0.55,
+        "ramp_hi": 1.0
+      }
+    }
+  },
+  "swaps": [
+    {
+      "label": "dust to bright haze",
+      "textures": [
+        "^lib_sim_dust",
+        "^lib_lit_dust",
+        "^lib_fb_dust",
+        "^lib_pt_dust_cloud$",
+        "^fb_dust_sty"
+      ],
+      "set": {
+        "ramp_lo": 0.6,
+        "ramp_hi": 0.95,
+        "opacity": 0.4
+      }
+    },
+    {
+      "label": "smoke to light clouds",
+      "types": [
+        "smoke"
+      ],
+      "set": {
+        "color_at": 0.9,
+        "smoke_sat": 0.2
+      }
+    }
+  ],
+  "parts": {
+    "rays": {
+      "label": "light rays",
+      "tag": "rays",
+      "place": "hit",
+      "layer": {
+        "type": "sprite",
+        "textures": [
+          "rays"
+        ],
+        "offset": [
+          0,
+          0.8,
+          0
+        ],
+        "size_from": 1.2,
+        "size_to": 3.4,
+        "size_ease": 3,
+        "fade_out": 0.6,
+        "random_spin": true,
+        "spin_speed": 0.4,
+        "life": 0.6,
+        "additive": true,
+        "ramp_lo": 0.6,
+        "ramp_hi": 1,
+        "opacity": 0.8
+      }
+    },
+    "flares": {
+      "label": "soft flares",
+      "tag": "flares",
+      "place": "hit",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 10,
+          "origin": [
+            0,
+            0.3,
+            0
+          ],
+          "origin_radius": 0.7,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 25,
+          "speed_min": 0.4,
+          "speed_max": 1.1,
+          "gravity": -0.5,
+          "drag": 0.6,
+          "life_min": 0.6,
+          "size": 0.25,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 1.2,
+          "delay_jitter": 0.3,
+          "heat_min": 0.8,
+          "heat_max": 1.0,
+          "shrink": 0.3,
+          "start": 0.05,
+          "life": 1.2,
+          "textures": [
+            "lib_shape_flare"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "cell_rate": 0
+        },
+        "stylized": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 10,
+          "origin": [
+            0,
+            0.3,
+            0
+          ],
+          "origin_radius": 0.7,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 25,
+          "speed_min": 0.4,
+          "speed_max": 1.1,
+          "gravity": -0.5,
+          "drag": 0.6,
+          "life_min": 0.6,
+          "size": 0.4,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 1.2,
+          "delay_jitter": 0.3,
+          "heat_min": 0.8,
+          "heat_max": 1.0,
+          "shrink": 0.3,
+          "start": 0.05,
+          "life": 1.2,
+          "textures": [
+            "lib_shape_flare_toon"
+          ],
+          "toon": true,
+          "outline": 0.22,
+          "cells": [
+            4,
+            4
+          ],
+          "cell_rate": 0
+        }
+      }
+    },
+    "motes": {
+      "label": "rising motes",
+      "tag": "glints",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 12,
+          "origin": [
+            0,
+            0.6,
+            0
+          ],
+          "origin_radius": 0.8,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 90,
+          "speed_min": 0.3,
+          "speed_max": 1.2,
+          "gravity": 0,
+          "drag": 1,
+          "life_min": 0.6,
+          "size": 0.18,
+          "size_jitter": 0.4,
+          "stretch": 1,
+          "spin_speed": 0,
+          "delay_jitter": 0.25,
+          "heat_min": 0.85,
+          "heat_max": 1.0,
+          "shrink": 0.8,
+          "start": 0.02,
+          "life": 1.2,
+          "additive": true,
+          "textures": [
+            "lib_spark_star4"
+          ]
+        },
+        "stylized": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 12,
+          "origin": [
+            0,
+            0.6,
+            0
+          ],
+          "origin_radius": 0.8,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 90,
+          "speed_min": 0.3,
+          "speed_max": 1.2,
+          "gravity": 0,
+          "drag": 1,
+          "life_min": 0.6,
+          "size": 0.24,
+          "size_jitter": 0.4,
+          "stretch": 1,
+          "spin_speed": 0,
+          "delay_jitter": 0.25,
+          "heat_min": 0.85,
+          "heat_max": 1.0,
+          "shrink": 0.8,
+          "start": 0.02,
+          "life": 1.2,
+          "additive": true,
+          "textures": [
+            "star5"
+          ]
+        }
+      }
+    },
+    "feathers": {
+      "label": "falling feathers",
+      "tag": "feathers",
+      "place": "hit",
+      "layer": {
+        "realistic": null,
+        "stylized": {
+          "type": "sparks",
+          "textures": [
+            "pt_feather_a"
+          ],
+          "orient": 1,
+          "count": 8,
+          "origin": [
+            0,
+            1.4,
+            0
+          ],
+          "origin_radius": 0.8,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 60,
+          "speed_min": 0.5,
+          "speed_max": 1.4,
+          "gravity": 0.6,
+          "drag": 1.4,
+          "life_min": 0.9,
+          "size": 0.3,
+          "size_jitter": 0.3,
+          "stretch": 1,
+          "spin_speed": 2,
+          "heat_min": 0.8,
+          "heat_max": 1.0,
+          "shrink": 0.2,
+          "start": 0.05,
+          "life": 1.6,
+          "toon": true,
+          "outline": 0.22
+        }
+      }
+    },
+    "pool": {
+      "label": "a pool of light",
+      "tag": "runes",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sprite",
+          "mode": 1,
+          "offset": [
+            0,
+            0.025,
+            0
+          ],
+          "size_from": 1.8,
+          "size_to": 2.6,
+          "size_ease": 3,
+          "fade_in": 0.05,
+          "fade_out": 0.45,
+          "random_spin": false,
+          "spin_speed": 0.3,
+          "life": 1.4,
+          "ramp_lo": 0.5,
+          "ramp_hi": 1.0,
+          "additive": true,
+          "textures": [
+            "lib_caustic"
+          ]
+        },
+        "stylized": {
+          "type": "sprite",
+          "mode": 1,
+          "offset": [
+            0,
+            0.025,
+            0
+          ],
+          "size_from": 1.8,
+          "size_to": 2.6,
+          "size_ease": 3,
+          "fade_in": 0.05,
+          "fade_out": 0.45,
+          "random_spin": false,
+          "spin_speed": 0.3,
+          "life": 1.4,
+          "ramp_lo": 0.5,
+          "ramp_hi": 1.0,
+          "additive": true,
+          "textures": [
+            "pt_circle_holy_a"
+          ]
+        }
+      }
+    }
+  },
+  "light": {
+    "color_at": 0.9
+  },
+  "sound": {
+    "cues": [
+      "twinkle",
+      "beam"
+    ],
+    "words": "holy, radiant, bell-like choir shimmer"
+  },
+  "directions": {
+    "close": [
+      "rays",
+      "flares"
+    ],
+    "bold": [
+      "rays",
+      "pool",
+      "flares",
+      "motes",
+      "feathers"
+    ],
+    "other": {
+      "label": "radiant pool",
+      "parts": [
+        "pool",
+        "motes",
+        "feathers"
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "description": "An ice area burst: a frost ring expands from the centre, ice shards fly outwards and a cold mist lingers briefly.",
+  "role": "style",
+  "target": "mobile",
+  "references": [
+    {
+      "file": "key.png",
+      "role": "style",
+      "note": "the colours and shapes"
+    }
+  ]
+}

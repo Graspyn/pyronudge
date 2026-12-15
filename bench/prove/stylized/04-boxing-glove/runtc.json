@@ -1,0 +1,28 @@
+{
+ "effectId": "01a2748d-2ec8-747f-88ec-6119ef912de0",
+ "rounds": 5,
+ "forced": false,
+ "eye": "at",
+ "note": "A red glove with a white cuff shoots out on a coil spring, hits with a star and puffs, throws the target back and pulls in again; glove and spring stay together now.",
+ "exemplar": "stylized__light_hit",
+ "recipesReturned": [],
+ "recipesUsed": [],
+ "calls": {
+  "total": 30,
+  "plan_parts": 1,
+  "get_effect_catalogue": 1,
+  "compose_effect": 1,
+  "use_exemplar": 1,
+  "edits": 5,
+  "get_effect": 7,
+  "make_mesh": 1,
+  "update_effect_layers": 4,
+  "refused": 1,
+  "set_stage": 1,
+  "render_clip": 3,
+  "check_bar": 3,
+  "auto_sound": 3,
+  "finish_effect": 3,
+  "look_check": 1
+ }
+}

@@ -1,0 +1,185 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "realistic__sim_flipbooks__fire",
+  "name": "Simulated flipbooks",
+  "style_pack": "realistic",
+  "target": "desktop",
+  "class": "hero",
+  "role": "strike",
+  "palette": "fire",
+  "seed": 7,
+  "scale": 1.0,
+  "tier": 2,
+  "length": 3.0,
+  "impact": 0.6,
+  "focus": [
+    0.0,
+    0.899999976158142,
+    0.0
+  ],
+  "tags": [
+    "sim_flipbooks",
+    "realistic"
+  ],
+  "stage": {
+    "performer": {
+      "character": "default:fighter",
+      "animation": "strike_heavy"
+    },
+    "target": {
+      "character": "default:target",
+      "animation": "hit_heavy"
+    },
+    "backdrop": "dark",
+    "ground": "dark"
+  },
+  "layers": [
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_sim_explosion"
+      ],
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "offset": [
+        0,
+        0.2,
+        0
+      ],
+      "size_from": 2.2,
+      "size_to": 2.8,
+      "fade_out": 0.3,
+      "random_spin": false,
+      "fb_rate": 0,
+      "motion": 1.0,
+      "life": 1.6,
+      "ramp_hi": 0.9,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "smoke",
+      "texture": "lib_sim_smoke_puff",
+      "count": 8,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "radius": 0.4,
+      "spread": 80.0,
+      "speed_min": 0.6,
+      "speed_max": 1.8,
+      "rise": 0.5,
+      "puff_life": 2.0,
+      "size_from": 0.8,
+      "size_to": 1.8,
+      "motion": 1.0,
+      "normal_map": 1.0,
+      "start": 0.35,
+      "life": 2.4,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "lib_shape_rock"
+      ],
+      "orient": 1,
+      "cells": [
+        4,
+        4
+      ],
+      "cell_rate": 18.0,
+      "count": 10,
+      "origin": [
+        0,
+        0.1,
+        0
+      ],
+      "origin_radius": 0.3,
+      "cone_deg": 55.0,
+      "speed_min": 3.0,
+      "speed_max": 6.5,
+      "gravity": 14.0,
+      "bounce": 0.3,
+      "friction": 0.6,
+      "life_min": 0.9,
+      "size": 0.16,
+      "stretch": 1.0,
+      "spin_speed": 0.0,
+      "heat_min": 0.3,
+      "heat_max": 0.6,
+      "shrink": 0.1,
+      "life": 1.6,
+      "anchor": "target:ground",
+      "start_at": "contact"
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "lib_shape_ember"
+      ],
+      "orient": 1,
+      "cells": [
+        4,
+        4
+      ],
+      "cell_rate": 14.0,
+      "count": 24,
+      "origin": [
+        0,
+        0.4,
+        0
+      ],
+      "origin_radius": 0.6,
+      "cone_deg": 40.0,
+      "speed_min": 0.4,
+      "speed_max": 1.8,
+      "gravity": -0.8,
+      "drag": 0.8,
+      "life_min": 0.8,
+      "size": 0.07,
+      "stretch": 1.0,
+      "spin_speed": 2.0,
+      "delay_jitter": 0.3,
+      "shrink": 0.5,
+      "start": 0.1,
+      "life": 2.0,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "flare",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "size": 1.4,
+      "life": 0.2,
+      "intensity": 3.0,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "light",
+      "offset": [
+        0.0,
+        0.4,
+        0.0
+      ],
+      "energy": 5.0,
+      "light_range": 6.0,
+      "color_at": 0.75,
+      "life": 0.9,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    }
+  ]
+}

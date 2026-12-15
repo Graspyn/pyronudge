@@ -1,0 +1,23 @@
+// Water caustics: bright wandering lines of light, as on the bottom of a pool, for water rings, splashes seen from
+// above and wet ground. Fades at the edge of the square.
+// p.x scale (0 = 3), p.y speed (0 = 0.5), p.z line sharpness (0 = 8).
+vec4 fx_code(vec2 uv, float time, float life, vec4 color, vec4 p) {
+	float scale = p.x == 0.0 ? 3.0 : p.x;
+	float speed = p.y == 0.0 ? 0.5 : p.y;
+	float sharp = p.z == 0.0 ? 8.0 : p.z;
+	vec2 z = uv * scale * 6.2831 - 250.0;
+	vec2 i = z;
+	float c = 1.0;
+	for (int k = 0; k < 4; k++) {
+		float t = time * speed * (1.0 - 3.5 / float(k + 1));
+		i = z + vec2(cos(t - i.x) + sin(t + i.y), sin(t - i.y) + cos(t + i.x));
+		c += 1.0 / length(vec2(z.x / (sin(i.x + t) / 0.005), z.y / (cos(i.y + t) / 0.005)));
+	}
+	c /= 4.0;
+	c = 1.17 - pow(c, 1.4);
+	float lines = pow(abs(c), sharp);
+	vec2 e = min(uv, 1.0 - uv);
+	float rim = smoothstep(0.0, 0.15, min(e.x, e.y));
+	float a = clamp(lines * 1.4, 0.0, 1.0) * rim * color.a;
+	return vec4(fx_ramp(mix(0.5, 0.98, clamp(lines, 0.0, 1.0))), a);
+}

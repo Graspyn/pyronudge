@@ -1,0 +1,167 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "01-tentacles-drag",
+ "name": "tentacles drag",
+ "style_pack": "realistic",
+ "target": "desktop",
+ "class": "hero",
+ "role": "area",
+ "palette": "abyss",
+ "seed": 7,
+ "scale": 1,
+ "tier": 2,
+ "length": 3.0,
+ "impact": 0.9,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [],
+ "layers": [
+  {
+   "type": "light",
+   "life": 3.0
+  },
+  {
+   "type": "sweep",
+   "start": 0.0,
+   "life": 3.0,
+   "fade_out": 0.03,
+   "ramp_lo": 0.02,
+   "ramp_hi": 0.45,
+   "width": 0.13,
+   "tip": 0.02,
+   "curves": [
+    {
+     "source": "strand",
+     "count": 5,
+     "place": "ring",
+     "place_center": "target:ground",
+     "place_radius": 1.3,
+     "length": 2.4,
+     "mods": [
+      {
+       "type": "grow",
+       "in": 0.25,
+       "style": "push",
+       "stagger": 0.4
+      },
+      {
+       "type": "wrap",
+       "from": "target:hips",
+       "to": "target:chest",
+       "start": 0.3,
+       "radius": 0.3
+      }
+     ]
+    }
+   ],
+   "material": {
+    "base": {
+     "tex": "lib_tentacle_skin",
+     "scale": [
+      1.0,
+      5.0
+     ],
+     "r_alpha": 0.0
+    },
+    "gradient": {
+     "tex": "palette:flesh"
+    }
+   }
+  },
+  {
+   "type": "sprite",
+   "start": 0.1,
+   "life": 1.4,
+   "textures": [
+    "lib_sim_dust"
+   ],
+   "grid": [
+    8,
+    8
+   ],
+   "frames": 64,
+   "count": 6,
+   "offset": [
+    0,
+    0.1,
+    0
+   ],
+   "spread": 1.2,
+   "on_ring": true,
+   "outward": 1.3,
+   "rise": 0.15,
+   "size_from": 1.17,
+   "size_to": 2.21,
+   "size_jitter": 0.3,
+   "fade_out": 0.5,
+   "random_spin": false,
+   "delay_jitter": 0.06,
+   "fb_rate": 0,
+   "ramp_lo": 0,
+   "ramp_hi": 0.17,
+   "opacity": 0.7,
+   "motion": 1.0
+  },
+  {
+   "type": "ground_mark",
+   "start": 0.1,
+   "life": 2.9,
+   "mark": "crack",
+   "size": 3.2,
+   "offset": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "type": "light",
+   "start": 0.9,
+   "life": 1.2,
+   "offset": [
+    0,
+    1.0,
+    0
+   ],
+   "energy": 3.0,
+   "pop": 0.02,
+   "decay": 0.6,
+   "light_range": 4.5
+  },
+  {
+   "type": "shake",
+   "start": 0.95,
+   "life": 0.35,
+   "amplitude": 0.06
+  },
+  {
+   "type": "hitflash",
+   "start": 0.95,
+   "life": 0.25
+  }
+ ],
+ "stage": {
+  "target": {
+   "animation": "hit_heavy",
+   "motions": [
+    {
+     "type": "shake",
+     "start": 0.9,
+     "end": 1.4,
+     "amount": 0.04
+    },
+    {
+     "type": "sink",
+     "start": 1.6,
+     "end": 2.8,
+     "depth": 1.2,
+     "ease": 0.6
+    }
+   ]
+  }
+ }
+}

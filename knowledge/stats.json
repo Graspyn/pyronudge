@@ -1,0 +1,12 @@
+{
+  "format": "fx-knowledge-stats",
+  "version": 1,
+  "createdAt": "2026-12-02T00:00:00.000Z",
+  "effects": {
+    "kept": 0,
+    "undone": 0,
+    "installs": 0
+  },
+  "recipes": {},
+  "looks": {}
+}

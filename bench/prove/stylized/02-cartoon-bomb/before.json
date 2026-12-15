@@ -1,0 +1,16 @@
+{
+ "rounds": 3,
+ "score": 10,
+ "verdict": "at the bar",
+ "criteria": {
+  "shape": 10,
+  "palette": 10,
+  "timing": 10,
+  "density": 10,
+  "readability": 10,
+  "perf": 10
+ },
+ "eye": "near",
+ "note": "dark toon bomb travels low to the target and pops into a cartoon blast; it flies rather than rolls, the fuse spark is tiny, the target does not react",
+ "sheet": "before/stylized_02-cartoon-bomb.jpg"
+}

@@ -1,0 +1,29 @@
+{
+ "effectId": "01a2748d-05b1-722c-acd9-ba5d55d428c1",
+ "rounds": 4,
+ "forced": false,
+ "eye": "at",
+ "note": "Stacked teal wind ribbons form a funnel that widens upward, lifts and spins the target. plan_parts did not offer a recipe for this brief; vortex_lift came from its one line in the playbook. A couple of loose teal puffs at the base.",
+ "exemplar": "anime__spin_strike",
+ "recipesReturned": [],
+ "recipesUsed": [
+  "vortex_lift (asked for by name)"
+ ],
+ "calls": {
+  "total": 25,
+  "plan_parts": 1,
+  "get_effect_catalogue": 1,
+  "compose_effect": 1,
+  "use_exemplar": 1,
+  "edits": 4,
+  "get_effect": 5,
+  "update_effect_layers": 2,
+  "set_stage": 1,
+  "render_clip": 3,
+  "check_bar": 3,
+  "auto_sound": 3,
+  "finish_effect": 3,
+  "look_check": 1,
+  "refused": 1
+ }
+}

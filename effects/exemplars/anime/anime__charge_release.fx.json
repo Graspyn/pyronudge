@@ -1,0 +1,431 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "anime__charge_release",
+  "name": "anime__charge_release",
+  "style_pack": "anime",
+  "target": "mobile",
+  "class": "medium",
+  "role": "shot",
+  "palette": "anime_ice",
+  "seed": 7,
+  "scale": 1.2,
+  "tier": 2,
+  "length": 1.6,
+  "impact": 0.66,
+  "focus": [
+    0,
+    0.9,
+    0
+  ],
+  "tags": [
+    "charge_release",
+    "anime",
+    "ice"
+  ],
+  "stage": {
+    "ground": "calm",
+    "target": {
+      "animation": "hit_heavy",
+      "character": "default:target"
+    },
+    "backdrop": "calm",
+    "performer": {
+      "animation": "cast",
+      "character": "default:fighter"
+    }
+  },
+  "layers": [
+    {
+      "type": "glyph",
+      "texture": "lib_glyph_circle_a",
+      "radius": 1.3,
+      "offset": [
+        0,
+        0.03,
+        0
+      ],
+      "spin": 25,
+      "draw_in": 0.35,
+      "fade_out": 0.3,
+      "start": -0.45,
+      "life": 0.9,
+      "intensity": 1.2,
+      "backing": 0.35,
+      "anchor": "root",
+      "start_at": "release"
+    },
+    {
+      "type": "glint",
+      "count": 14,
+      "emit": "shell",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "radius": 1.2,
+      "size": 0.416,
+      "drift": -2.6,
+      "glint_life": 0.32,
+      "spread": 0.75,
+      "start": -0.45,
+      "life": 0.5,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous",
+      "start_at": "release"
+    },
+    {
+      "type": "mesh",
+      "shape": "sphere",
+      "size": [
+        0.22,
+        0.22,
+        0.22
+      ],
+      "grow_from": 0.1,
+      "grow_to": 1.0,
+      "grow_ease": 0.6,
+      "fade_out": 0.15,
+      "start": -0.42,
+      "life": 0.44,
+      "ramp_lo": 0.45,
+      "ramp_hi": 0.95,
+      "intensity": 1.2,
+      "material": {
+        "cel": {
+          "steps": 3,
+          "rim": 0.4,
+          "rim_glow": 0.4,
+          "core": 0.35,
+          "core_glow": 1.0,
+          "outline": 0.08
+        }
+      },
+      "anchor": "hand_r",
+      "anchor_follow": "continuous",
+      "start_at": "release"
+    },
+    {
+      "type": "projectile",
+      "head_texture": "glow_hard",
+      "head_size": 0.625,
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0,
+        0
+      ],
+      "anchor": "hand_r",
+      "anchor_to": "target:chest",
+      "arc_height": 0.0,
+      "trail_len": 14,
+      "trail_width": 0.42,
+      "trail_texture": "lib_streak_soft",
+      "head_spin": 0,
+      "halo_size": 0.9,
+      "sparkle_size": 0.9,
+      "puff_rate": 60,
+      "puff_life": 0.25,
+      "puff_size": 0.18,
+      "puff_texture": "lib_anime_spark",
+      "start": 0.5,
+      "life": 0.16,
+      "ramp_lo": 0.5
+    },
+    {
+      "type": "glint",
+      "count": 1,
+      "emit": "ball",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "radius": 0.01,
+      "size": 1.95,
+      "points": 4,
+      "secondary": 0.5,
+      "thin": 0.05,
+      "core": 0.3,
+      "spin": 25,
+      "flicker": 0,
+      "glint_life": 0.22,
+      "spread": 0.02,
+      "start": 0.16,
+      "life": 0.25,
+      "on_top": true,
+      "intensity": 1.3,
+      "anchor": "target:chest",
+      "start_at": "release"
+    },
+    {
+      "type": "crystals",
+      "count": 7,
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "radius": 0.45,
+      "height": 1.6,
+      "thickness": 0.42,
+      "lean_deg": 24,
+      "grow": 0.1,
+      "stagger": 0.02,
+      "shatter_at": 0.75,
+      "start": 0.16,
+      "life": 0.95,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "lib_anime_shard"
+      ],
+      "cells": [
+        4,
+        4
+      ],
+      "orient": 1,
+      "stretch": 1,
+      "cell_rate": 10,
+      "count": 18,
+      "origin": [
+        0,
+        0.6,
+        0
+      ],
+      "origin_radius": 0.4,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "cone_deg": 80,
+      "speed_min": 2.5,
+      "speed_max": 6,
+      "gravity": 11,
+      "drag": 0.6,
+      "bounce": 0.3,
+      "friction": 0.6,
+      "life_min": 0.6,
+      "size": 0.33,
+      "spin_speed": 10,
+      "heat_min": 0.55,
+      "heat_max": 0.95,
+      "start": 0.84,
+      "life": 0.7,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "impact_frame",
+      "style": "none",
+      "hitstop": 0.08,
+      "start": 0.16,
+      "life": 0.1,
+      "start_at": "release"
+    },
+    {
+      "type": "shake",
+      "amplitude": 0.1,
+      "start": 0.16,
+      "life": 0.22,
+      "start_at": "release"
+    },
+    {
+      "type": "spark_field",
+      "count": 180,
+      "emit": "ring",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "radius": 1.1,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "spread": 50,
+      "speed_min": 0.3,
+      "speed_max": 0.6,
+      "gravity": 0,
+      "drag": 1.6,
+      "size": 0.025,
+      "stretch": 6,
+      "core": 0.5,
+      "core_width": 0.3,
+      "tail_fade": 1,
+      "heat_from": 0.86,
+      "heat_to": 0.6,
+      "collide": false,
+      "start": -0.45,
+      "life": 0.45,
+      "intensity": 1.6,
+      "anchor": "hand_r",
+      "start_at": "release",
+      "attract": 9,
+      "attract_point": [
+        0,
+        0,
+        0
+      ],
+      "attract_radius": 2.2,
+      "vortex": 5,
+      "anchor_follow": "continuous",
+      "emit_time": 0.38
+    },
+    {
+      "type": "spark_field",
+      "count": 240,
+      "emit": "point",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "radius": 0.2,
+      "direction": [
+        1,
+        0.3,
+        0
+      ],
+      "spread": 75,
+      "speed_min": 3,
+      "speed_max": 8,
+      "gravity": 3,
+      "drag": 1.6,
+      "size": 0.025,
+      "stretch": 9,
+      "core": 0.5,
+      "core_width": 0.3,
+      "tail_fade": 1,
+      "heat_from": 0.86,
+      "heat_to": 0.7,
+      "collide": true,
+      "start": 0.16,
+      "life": 0.8,
+      "intensity": 1.8,
+      "anchor": "target:chest",
+      "start_at": "release"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_ring_shock"
+      ],
+      "mode": 0,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "size_from": 0.4,
+      "size_to": 2.6,
+      "size_ease": 5,
+      "fade_out": 0.6,
+      "random_spin": false,
+      "start": 0.16,
+      "life": 0.25,
+      "ramp_lo": 0.55,
+      "ramp_hi": 0.9,
+      "additive": true,
+      "intensity": 1.3,
+      "pop_in": 0.06,
+      "pop_ease": "back",
+      "pop_amount": 0.35,
+      "anchor": "target:chest",
+      "start_at": "release"
+    },
+    {
+      "type": "ground_mark",
+      "mark": "frost_pool",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "size": 2.6,
+      "grow": 0.2,
+      "fade_out": 0.5,
+      "cool_time": 1.2,
+      "glow": 1.2,
+      "start": 0.16,
+      "life": 1.2,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "light",
+      "offset": [
+        0,
+        0.2,
+        0.4
+      ],
+      "energy": 3.5,
+      "light_range": 2.4,
+      "color_at": 0.6,
+      "pop": 0.03,
+      "hold": 0.15,
+      "decay": 0.5,
+      "start": 0.16,
+      "life": 0.7,
+      "follow": true,
+      "anchor": "target:chest",
+      "start_at": "release"
+    },
+    {
+      "type": "distort",
+      "shape": "ring",
+      "facing": "camera",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "size": 2.0,
+      "size_from": 0.3,
+      "strength": 0.9,
+      "rim": 0.3,
+      "color_at": 0.7,
+      "start": 0.16,
+      "life": 0.4,
+      "anchor": "target:chest",
+      "start_at": "release",
+      "chroma": 0.3
+    },
+    {
+      "type": "grade",
+      "lift": [
+        0.0,
+        0.0,
+        0.01
+      ],
+      "gamma": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gain": [
+        1.03,
+        1.0,
+        0.99
+      ],
+      "saturation": 1.12,
+      "contrast": 1.05,
+      "amount": 1,
+      "fade_in": 0,
+      "fade_out": 0.15,
+      "start": 0,
+      "life": 1.6
+    }
+  ]
+}

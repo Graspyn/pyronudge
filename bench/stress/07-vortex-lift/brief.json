@@ -1,0 +1,9 @@
+{
+  "brief": "A vortex funnel lifts the target and spins it",
+  "verdict": "pass",
+  "note": "A twisting funnel grows from a rune, the target rises inside it, spins and drops when it closes. Reads from every view.",
+  "weak": [
+    "The funnel hides the target from the side views; an opening near the top or a lower opacity there would help.",
+    "The dust sprites at the start drift too far out."
+  ]
+}

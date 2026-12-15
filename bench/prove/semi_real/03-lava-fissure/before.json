@@ -1,0 +1,16 @@
+{
+ "rounds": 5,
+ "score": 9.8,
+ "verdict": "at the bar",
+ "criteria": {
+  "shape": 10,
+  "palette": 10,
+  "timing": 9.1,
+  "density": 10,
+  "readability": 9.4,
+  "perf": 10
+ },
+ "eye": "near",
+ "note": "line of molten marks + target blast; lava blobs read as orange balls; iso shows only the target end",
+ "sheet": "before/semi_real_03-lava-fissure.jpg"
+}

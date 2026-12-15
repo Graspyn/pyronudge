@@ -1,0 +1,684 @@
+{
+	"anchors": [
+		{
+			"info": "the character's root, on the ground; moves with the animation",
+			"name": "root"
+		},
+		{
+			"info": "the hips projected onto the ground",
+			"name": "ground"
+		},
+		{
+			"info": "hip / pelvis",
+			"name": "hips"
+		},
+		{
+			"info": "upper chest",
+			"name": "chest"
+		},
+		{
+			"info": "middle of the head",
+			"name": "head"
+		},
+		{
+			"info": "left palm",
+			"name": "hand_l"
+		},
+		{
+			"info": "right palm",
+			"name": "hand_r"
+		},
+		{
+			"info": "grip of the held weapon",
+			"name": "weapon_grip"
+		},
+		{
+			"info": "tip of the held weapon",
+			"name": "weapon_tip"
+		},
+		{
+			"info": "ball of the left foot",
+			"name": "foot_l"
+		},
+		{
+			"info": "ball of the right foot",
+			"name": "foot_r"
+		}
+	],
+	"backdrops": [
+		"meadow",
+		"dark",
+		"neutral",
+		"grit",
+		"calm"
+	],
+	"characters": {
+		"default:fighter": {
+			"height": 1.7,
+			"moves": {
+				"block": {
+					"events": {
+						"contact": 0.2,
+						"recover": 0.6,
+						"windup": 0.0
+					},
+					"length": 0.8,
+					"loop": false,
+					"weapon": true
+				},
+				"cast": {
+					"events": {
+						"recover": 0.8,
+						"release": 0.5,
+						"windup": 0.1
+					},
+					"length": 1.0,
+					"loop": false,
+					"weapon": false
+				},
+				"hit_heavy": {
+					"events": {
+						"contact": 0.0,
+						"recover": 0.7
+					},
+					"length": 0.9,
+					"loop": false,
+					"weapon": true
+				},
+				"hit_light": {
+					"events": {
+						"contact": 0.0,
+						"recover": 0.4
+					},
+					"length": 0.6,
+					"loop": false,
+					"weapon": true
+				},
+				"idle": {
+					"events": {},
+					"length": 1.6,
+					"loop": true,
+					"weapon": true
+				},
+				"knockdown": {
+					"events": {
+						"contact": 0.0,
+						"recover": 1.2
+					},
+					"length": 1.4,
+					"loop": false,
+					"weapon": true
+				},
+				"shoot": {
+					"events": {
+						"recover": 0.7,
+						"release": 0.45,
+						"windup": 0.1
+					},
+					"length": 0.9,
+					"loop": false,
+					"weapon": false
+				},
+				"strike_heavy": {
+					"events": {
+						"contact": 0.49,
+						"recover": 0.85,
+						"windup": 0.1
+					},
+					"length": 1.1,
+					"loop": false,
+					"weapon": true
+				},
+				"strike_light": {
+					"events": {
+						"contact": 0.32,
+						"recover": 0.55,
+						"windup": 0.08
+					},
+					"length": 0.7,
+					"loop": false,
+					"weapon": true
+				},
+				"strike_spin": {
+					"events": {
+						"contact": 0.3,
+						"recover": 0.75,
+						"windup": 0.1
+					},
+					"length": 1.0,
+					"loop": false,
+					"weapon": true
+				}
+			},
+			"weapon": true
+		},
+		"default:target": {
+			"height": 1.7,
+			"moves": {
+				"block": {
+					"events": {
+						"contact": 0.2,
+						"recover": 0.6,
+						"windup": 0.0
+					},
+					"length": 0.8,
+					"loop": false,
+					"weapon": true
+				},
+				"cast": {
+					"events": {
+						"recover": 0.8,
+						"release": 0.5,
+						"windup": 0.1
+					},
+					"length": 1.0,
+					"loop": false,
+					"weapon": false
+				},
+				"hit_heavy": {
+					"events": {
+						"contact": 0.0,
+						"recover": 0.7
+					},
+					"length": 0.9,
+					"loop": false,
+					"weapon": true
+				},
+				"hit_light": {
+					"events": {
+						"contact": 0.0,
+						"recover": 0.4
+					},
+					"length": 0.6,
+					"loop": false,
+					"weapon": true
+				},
+				"idle": {
+					"events": {},
+					"length": 1.6,
+					"loop": true,
+					"weapon": true
+				},
+				"knockdown": {
+					"events": {
+						"contact": 0.0,
+						"recover": 1.2
+					},
+					"length": 1.4,
+					"loop": false,
+					"weapon": true
+				},
+				"shoot": {
+					"events": {
+						"recover": 0.7,
+						"release": 0.45,
+						"windup": 0.1
+					},
+					"length": 0.9,
+					"loop": false,
+					"weapon": false
+				},
+				"strike_heavy": {
+					"events": {
+						"contact": 0.49,
+						"recover": 0.85,
+						"windup": 0.1
+					},
+					"length": 1.1,
+					"loop": false,
+					"weapon": true
+				},
+				"strike_light": {
+					"events": {
+						"contact": 0.32,
+						"recover": 0.55,
+						"windup": 0.08
+					},
+					"length": 0.7,
+					"loop": false,
+					"weapon": true
+				},
+				"strike_spin": {
+					"events": {
+						"contact": 0.3,
+						"recover": 0.75,
+						"windup": 0.1
+					},
+					"length": 1.0,
+					"loop": false,
+					"weapon": true
+				}
+			},
+			"weapon": false
+		}
+	},
+	"events": [
+		"windup",
+		"contact",
+		"release",
+		"recover"
+	],
+	"far": [
+		-3.4,
+		0.0,
+		1.6
+	],
+	"format": "fxstage",
+	"graph_version": "0.2",
+	"grounds": [
+		"meadow",
+		"dark",
+		"neutral",
+		"grit",
+		"calm",
+		"none"
+	],
+	"heavy_tags": [
+		"heavy_slam",
+		"hero_slam3d",
+		"hero_game_golem_slam",
+		"hero_game_skeleton_smash",
+		"hero_game_megacube_ram",
+		"hero_game_vault_leap",
+		"hero_game_piggy_jump"
+	],
+	"knockdown_tags": [
+		"death_poof",
+		"hero_poof3d"
+	],
+	"motions": {
+		"common": {
+			"back": {
+				"default": 0.0,
+				"doc": "seconds over which it goes back after end (0 = it stays)"
+			},
+			"ease": {
+				"default": 1.0,
+				"doc": "above 1 eases out (fast, then slow), below 1 eases in (slow, then fast)"
+			},
+			"end": {
+				"default": 1.0,
+				"doc": "effect seconds at which it is complete"
+			},
+			"start": {
+				"default": 0.0,
+				"doc": "effect seconds at which it begins"
+			}
+		},
+		"types": {
+			"drag": {
+				"doc": "dragged along a curve (a curve spec: helix, path, points, orbit ...), turning to face along it",
+				"ease": 1.0,
+				"fields": {
+					"curve": {
+						"default": {},
+						"doc": "a curve (fx_curves.gd); its points are in effect space (m), or from where the slot stands with relative"
+					},
+					"face": {
+						"default": true,
+						"doc": "turn to face along the curve"
+					},
+					"relative": {
+						"default": true,
+						"doc": "the curve starts where the slot stands"
+					}
+				}
+			},
+			"freeze": {
+				"doc": "the animation stops (or slows): frozen in ice, held by a spell, a hit pause",
+				"ease": 1.0,
+				"fields": {
+					"rate": {
+						"default": 0.0,
+						"doc": "speed of the animation meanwhile: 0 stopped, 0.2 slow motion"
+					}
+				}
+			},
+			"knockback": {
+				"doc": "thrown away from the other character (or `from`), on an arc, tumbling",
+				"ease": 2.0,
+				"fields": {
+					"distance": {
+						"default": 2.0,
+						"doc": "metres thrown"
+					},
+					"from": {
+						"default": "other",
+						"doc": "where the blow comes from: other (the other character) or a point [x, y, z]"
+					},
+					"height": {
+						"default": 0.5,
+						"doc": "height of the arc (m)"
+					},
+					"tumble": {
+						"default": 0.0,
+						"doc": "degrees it tips over backwards on the way"
+					}
+				}
+			},
+			"lift": {
+				"doc": "levitates: rises, then hovers with a slow bob",
+				"ease": 2.0,
+				"fields": {
+					"bob": {
+						"default": 0.06,
+						"doc": "metres of hover bob"
+					},
+					"bob_speed": {
+						"default": 0.8,
+						"doc": "bobs per second"
+					},
+					"height": {
+						"default": 1.2,
+						"doc": "metres it rises"
+					},
+					"tilt": {
+						"default": 0.0,
+						"doc": "degrees it leans back as it rises (limp, held up)"
+					}
+				}
+			},
+			"scale": {
+				"doc": "shrinks, grows or stretches about the feet",
+				"ease": 1.0,
+				"fields": {
+					"to": {
+						"default": 0.3,
+						"doc": "the size at the end: a number, or [x, y, z] to stretch"
+					}
+				}
+			},
+			"shake": {
+				"doc": "trembles in place (struck, shocked, frozen solid, rattled)",
+				"ease": 1.0,
+				"fields": {
+					"amount": {
+						"default": 0.04,
+						"doc": "metres"
+					},
+					"freq": {
+						"default": 14.0,
+						"doc": "shakes per second"
+					}
+				}
+			},
+			"sink": {
+				"doc": "sinks into the floor (quicksand, a portal, a grave)",
+				"ease": 1.0,
+				"fields": {
+					"depth": {
+						"default": 1.9,
+						"doc": "metres it goes down"
+					},
+					"wobble": {
+						"default": 6.0,
+						"doc": "degrees it sways as it sinks"
+					}
+				}
+			},
+			"slam": {
+				"doc": "yanked up into the air and slammed down into the floor",
+				"ease": 1.0,
+				"fields": {
+					"height": {
+						"default": 1.5,
+						"doc": "metres up at the top"
+					},
+					"top": {
+						"default": 0.55,
+						"doc": "share of the time going up"
+					},
+					"tumble": {
+						"default": 0.0,
+						"doc": "degrees it tips over on the way down"
+					}
+				}
+			},
+			"spin": {
+				"doc": "turns about an axis through the hips",
+				"ease": 1.0,
+				"fields": {
+					"axis": {
+						"default": "up",
+						"doc": "up, forward (a cartwheel) or side (a flip)"
+					},
+					"deg": {
+						"default": 360.0,
+						"doc": "degrees turned"
+					},
+					"pivot": {
+						"default": 0.9,
+						"doc": "height of the axis above the feet (m)"
+					}
+				}
+			},
+			"squash": {
+				"doc": "a toon hit reaction: squashed flat at `start`, then springs back past its size and wobbles to rest by `end`, keeping its volume",
+				"ease": 1.0,
+				"fields": {
+					"amount": {
+						"default": 0.22,
+						"doc": "share it is squashed by at the hit (0.2 = 20 % lower, wider)"
+					},
+					"wobbles": {
+						"default": 2.0,
+						"doc": "spring swings before it rests"
+					}
+				}
+			}
+		}
+	},
+	"preroll_max": 1.0,
+	"role_by_tag": {
+		"aoe_blast": "area",
+		"buff_aura": "buff",
+		"coin_burst": "area",
+		"death_poof": "hit",
+		"ev_club": "strike",
+		"ev_jab": "strike",
+		"ev_piggy_ram": "strike",
+		"heal_pulse": "buff",
+		"heavy_slam": "strike",
+		"hero_arcane_barrage": "cast",
+		"hero_blast3d": "area",
+		"hero_blizzard": "area",
+		"hero_chain_lightning": "cast",
+		"hero_divine_judgment": "area",
+		"hero_frost_prison": "area",
+		"hero_game_archer_duo": "shot",
+		"hero_game_balloon_pop": "hit",
+		"hero_game_dash_courier": "strike",
+		"hero_game_dodo_blessing": "buff",
+		"hero_game_frost_clerk": "cast",
+		"hero_game_gold_rain": "area",
+		"hero_game_golem_slam": "strike",
+		"hero_game_heal_paladin": "buff",
+		"hero_game_heal_storm": "buff",
+		"hero_game_heal_warden": "buff",
+		"hero_game_interest_beam": "cast",
+		"hero_game_megacube_ram": "strike",
+		"hero_game_minicube_jabs": "strike",
+		"hero_game_piggy_jump": "strike",
+		"hero_game_piggy_shell": "buff",
+		"hero_game_pyro_fireball": "shot",
+		"hero_game_shield_break": "hit",
+		"hero_game_skeleton_smash": "strike",
+		"hero_game_sky_plasma": "area",
+		"hero_game_vault_leap": "strike",
+		"hero_game_whirl": "strike",
+		"hero_inferno_nova": "area",
+		"hero_lava_fissure": "area",
+		"hero_meteor_shower": "area",
+		"hero_plague_cloud": "area",
+		"hero_poof3d": "hit",
+		"hero_real_blizzard": "area",
+		"hero_slam3d": "strike",
+		"hero_thorn_eruption": "area",
+		"hero_thunderstorm": "area",
+		"hero_tornado": "area",
+		"hero_treasure_fountain": "area",
+		"hero_void_rift": "area",
+		"level_up": "buff",
+		"lightning_strike": "area",
+		"melee_hit": "strike",
+		"projectile": "shot",
+		"shield_dome": "buff",
+		"stun_stars": "hit",
+		"summon": "cast"
+	},
+	"roles": {
+		"area": {
+			"performer": {
+				"animation": "cast",
+				"character": "default:fighter",
+				"facing": 25.2,
+				"position": [
+					-3.4,
+					0.0,
+					1.6
+				],
+				"sync": "release"
+			},
+			"target": {
+				"animation": "hit_heavy",
+				"character": "default:target",
+				"facing": -154.8,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"sync": "contact"
+			},
+			"why": "area: fighter cast, target hit heavy"
+		},
+		"buff": {
+			"performer": {
+				"animation": "idle",
+				"character": "default:fighter",
+				"facing": 0.0,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"sync": ""
+			},
+			"target": {
+				"animation": "hit_light",
+				"character": "none",
+				"facing": -180.0,
+				"position": [
+					1.1,
+					0,
+					0
+				],
+				"sync": "contact"
+			},
+			"why": "buff: fighter idle, no target"
+		},
+		"cast": {
+			"performer": {
+				"animation": "cast",
+				"character": "default:fighter",
+				"facing": 25.2,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"sync": "release"
+			},
+			"target": {
+				"animation": "hit_light",
+				"character": "none",
+				"facing": -154.8,
+				"position": [
+					3.4,
+					0,
+					-1.6
+				],
+				"sync": "contact"
+			},
+			"why": "cast: fighter cast, no target"
+		},
+		"hit": {
+			"performer": {
+				"animation": "strike_light",
+				"character": "none",
+				"facing": 0.0,
+				"position": [
+					-1.1,
+					0,
+					0
+				],
+				"sync": "contact"
+			},
+			"target": {
+				"animation": "hit_light",
+				"character": "default:target",
+				"facing": -180.0,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"sync": "contact"
+			},
+			"why": "hit: no performer, target hit light"
+		},
+		"shot": {
+			"performer": {
+				"animation": "shoot",
+				"character": "default:fighter",
+				"facing": 25.2,
+				"position": [
+					-3.4,
+					0.0,
+					1.6
+				],
+				"sync": "release"
+			},
+			"target": {
+				"animation": "hit_light",
+				"character": "default:target",
+				"facing": -154.8,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"sync": "contact"
+			},
+			"why": "shot: fighter shoot, target hit light"
+		},
+		"strike": {
+			"performer": {
+				"animation": "strike_light",
+				"character": "default:fighter",
+				"facing": 0.0,
+				"position": [
+					-1.1,
+					0,
+					0
+				],
+				"sync": "contact"
+			},
+			"target": {
+				"animation": "hit_light",
+				"character": "default:target",
+				"facing": -180.0,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"sync": "contact"
+			},
+			"why": "strike: fighter strike light, target hit light"
+		}
+	},
+	"spin_tags": [
+		"hero_game_whirl"
+	]
+}

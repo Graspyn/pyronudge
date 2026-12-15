@@ -1,0 +1,11 @@
+{
+ "brief": "Lightning strikes the target from above and leaves a glowing glyph on the ground",
+ "look": "anime",
+ "changes": [
+  "Palette: tried the anime lightning palette; check_bar scored it lower (its violet spread over two hue families on screen, 108° against 50°), so the stock lightning palette stays.",
+  "Brief: the glyph was gone before the bolt had faded; now it draws in before the strike, stays glowing on the ground after it and fades out over the last half second.",
+  "Timing: the flicker glints stay a little longer, so the strike dissipates instead of stopping."
+ ],
+ "verdict": "better",
+ "note": "The glyph now stays after the strike, which is what the brief asks; the bar score is level (8.9 against 9.0) because lightning on this engine stays pale: even the anime lightning exemplar scores 3.1 on palette."
+}

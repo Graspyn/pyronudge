@@ -1,0 +1,16 @@
+{
+ "rounds": 2,
+ "score": 10,
+ "verdict": "at the bar",
+ "criteria": {
+  "shape": 10,
+  "palette": 10,
+  "timing": 10,
+  "density": 10,
+  "readability": 10,
+  "perf": 10
+ },
+ "eye": "near",
+ "note": "rocket with a smoke trail rises and bursts into pink, blue and yellow toon stars; the rocket head is a brown rock, the burst is small next to the north stars and from the game camera the rise is not seen",
+ "sheet": "before/stylized_06-firework.jpg"
+}

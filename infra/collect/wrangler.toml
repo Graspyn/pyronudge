@@ -1,0 +1,28 @@
+# The upload API of contributions (spec 94c). Deploy steps, costs and the privacy settings are in README.md.
+# Nothing is deployed by the repository: run `npx wrangler@4 deploy` yourself after reading the README.
+name = "fx-collect"
+main = "src/worker.ts"
+compatibility_date = "2026-11-01"
+# no request logs with bodies or addresses; errors only
+[observability]
+enabled = false
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "fx-collect"
+# keep the data in the EU (the bucket must be created with: wrangler r2 bucket create fx-collect --jurisdiction eu)
+jurisdiction = "eu"
+
+# per IP and per install id: 20 uploads a minute (free on every plan)
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "9401"
+simple = { limit = 20, period = 60 }
+
+[vars]
+# who runs this endpoint: shown in the app next to the switch (an email address or a contact page)
+OPERATOR_CONTACT = ""
+PRIVACY_URL = "https://github.com/Graspyn/pyronudge/blob/main/docs/privacy.md"
+RETENTION_DAYS = "365"
+REGION = "EU"
+DAILY_BUNDLES = "200"

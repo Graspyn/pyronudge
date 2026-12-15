@@ -1,0 +1,218 @@
+{
+  "format": "fx-style-packs",
+  "version": 1,
+  "packs": [
+    {
+      "id": "anime",
+      "title": "Anime",
+      "description": "Polished cel-shaded fantasy action: clean crescent slashes, star glints, petals, feathers and glyph circles; meshes, blobs and smoke in two or three hard tone steps with a soft rim light; white-hot cores that grade into a saturated element colour and bloom softly. Each element has its own palette and vocabulary (effects/style-packs/anime-elements.json).",
+      "base": "stylized",
+      "target": "mobile",
+      "backdrop": "calm",
+      "palette": "anime_fire",
+      "palettes": {
+        "fire": "anime_fire",
+        "blood": "anime_fire",
+        "team_red": "anime_fire",
+        "frost": "anime_ice",
+        "team_blue": "anime_water",
+        "lightning": "anime_lightning",
+        "arcane": "anime_lightning",
+        "shadow": "anime_lightning",
+        "nature": "anime_nature",
+        "toxic": "anime_nature",
+        "holy": "anime_earth",
+        "gold": "anime_earth",
+        "sunburst": "anime_fire",
+        "sakura": "anime_sakura"
+      },
+      "words": ["anime", "cel", "cel-shaded", "cel shaded", "shonen", "shounen"],
+      "grade": {
+        "lift": [0.0, 0.0, 0.01],
+        "gamma": [1.0, 1.0, 1.0],
+        "gain": [1.03, 1.0, 0.99],
+        "saturation": 1.12,
+        "contrast": 1.05
+      },
+      "shading": {},
+      "cel": {
+        "steps": 3,
+        "rim": 0.3,
+        "rim_glow": 0.4,
+        "core": 0.25,
+        "core_glow": 0.8,
+        "outline": 0.08
+      },
+      "outline": {
+        "edges": 0
+      },
+      "stylize": {},
+      "motifs": ["crescent_slash", "glints", "petals", "glyph_circle", "cel_volumes", "core_bloom"]
+    },
+    {
+      "id": "anime_manga",
+      "title": "Anime (manga)",
+      "description": "The manga panel look: flat two-step colour with ink outlines, smears on the swing, speed lines over the screen and a two-frame ink impact frame on the hit.",
+      "base": "stylized",
+      "target": "mobile",
+      "backdrop": "meadow",
+      "palette": "sunburst",
+      "words": ["manga", "comic panel", "speed lines", "ink frame", "inked"],
+      "variant_of": "anime",
+      "grade": {
+        "lift": [0.0, 0.0, 0.02],
+        "gamma": [1.0, 1.0, 1.0],
+        "gain": [1.04, 1.0, 1.0],
+        "saturation": 1.25,
+        "contrast": 1.12
+      },
+      "shading": {
+        "outline": 0.3,
+        "toon_steps": 2,
+        "toon_outline": 0.06
+      },
+      "outline": {
+        "edges": 0.85,
+        "edge_threshold": 0.16,
+        "ink_from_palette": false
+      },
+      "stylize": {
+        "levels": 6,
+        "grain": 0.0
+      },
+      "motifs": ["smear", "speed_lines", "ink_frame"]
+    },
+    {
+      "id": "painterly",
+      "title": "Painterly",
+      "description": "Painted: soft shapes broken into flat brush strokes (a Kuwahara filter), warm paper grain that boils slowly, muted colour.",
+      "base": "stylized",
+      "target": "mobile",
+      "backdrop": "meadow",
+      "palette": "dusk",
+      "words": ["painterly", "painted", "painting", "watercolou?r", "oil paint", "gouache", "storybook", "gemalt"],
+      "grade": {
+        "lift": [0.03, 0.02, 0.0],
+        "gamma": [1.0, 1.0, 1.0],
+        "gain": [1.02, 1.0, 0.96],
+        "saturation": 0.9,
+        "contrast": 0.95
+      },
+      "shading": {
+        "outline": 0.08,
+        "toon_steps": 4,
+        "toon_outline": 0.0
+      },
+      "outline": {
+        "edges": 0.0
+      },
+      "stylize": {
+        "paint": 4,
+        "grain": 0.12,
+        "boil": 3
+      },
+      "impact_frame": {
+        "from": "ink",
+        "style": "flash",
+        "frames": 1,
+        "strength": 0.4
+      },
+      "motifs": ["brush_dabs"]
+    },
+    {
+      "id": "pixel",
+      "title": "Pixel art",
+      "description": "Pixel art: the picture in blocks of 4 screen pixels, few colour steps with an ordered dither, hard two-step shading.",
+      "base": "stylized",
+      "target": "mobile",
+      "backdrop": "meadow",
+      "palette": "retro",
+      "words": ["pixel", "pixel art", "pixelart", "8.?bit", "16.?bit", "retro", "sprite art", "lo-?fi", "pixelig"],
+      "grade": {
+        "lift": [0.0, 0.0, 0.0],
+        "gamma": [1.0, 1.0, 1.0],
+        "gain": [1.0, 1.0, 1.0],
+        "saturation": 1.15,
+        "contrast": 1.08
+      },
+      "shading": {
+        "outline": 0.25,
+        "toon_steps": 2,
+        "toon_outline": 0.05
+      },
+      "outline": {
+        "edges": 0.0
+      },
+      "stylize": {
+        "pixel": 4,
+        "levels": 5,
+        "dither": 0.6
+      },
+      "impact_frame": {
+        "from": "ink",
+        "style": "flash",
+        "frames": 1,
+        "strength": 0.4
+      },
+      "motifs": []
+    },
+    {
+      "id": "scifi_hologram",
+      "title": "Sci-fi hologram",
+      "description": "Holograms on the dark set: cyan light, a projected grid, scan lines that crawl over the bright parts and a flicker.",
+      "base": "realistic",
+      "target": "desktop",
+      "backdrop": "dark",
+      "palette": "holo",
+      "words": ["hologram", "holographic", "holo", "sci-?fi", "science fiction", "cyber", "futuristic"],
+      "grade": {
+        "lift": [0.0, 0.015, 0.025],
+        "gamma": [1.0, 1.0, 1.0],
+        "gain": [0.92, 1.02, 1.08],
+        "saturation": 0.85,
+        "contrast": 1.05
+      },
+      "shading": {},
+      "outline": {
+        "edges": 0.0
+      },
+      "stylize": {
+        "scanlines": 0.75,
+        "scan_px": 3,
+        "scan_speed": 18,
+        "scan_mask": 0.3,
+        "flicker": 0.35,
+        "tint": [0.9, 1.04, 1.1]
+      },
+      "motifs": ["holo_grid"]
+    },
+    {
+      "id": "dark_fantasy",
+      "title": "Dark fantasy",
+      "description": "Grim and heavy on the grit ground: crushed shadows, drained colour with one sickly glow, thin black ink on the edges and film grain.",
+      "base": "realistic",
+      "target": "desktop",
+      "backdrop": "grit",
+      "palette": "soulfire",
+      "words": ["dark fantasy", "grim", "gothic", "necro\\w*", "eldritch", "unholy", "d\u00fcster"],
+      "grade": {
+        "lift": [0.0, 0.0, 0.0],
+        "gamma": [0.9, 0.95, 0.92],
+        "gain": [0.96, 1.0, 0.94],
+        "saturation": 0.72,
+        "contrast": 1.22
+      },
+      "shading": {},
+      "outline": {
+        "edges": 0.45,
+        "edge_threshold": 0.22,
+        "ink_from_palette": false
+      },
+      "stylize": {
+        "grain": 0.16,
+        "boil": 12
+      },
+      "motifs": ["rune_ring"]
+    }
+  ]
+}

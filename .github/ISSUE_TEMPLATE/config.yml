@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://github.com/Graspyn/pyronudge/security/advisories/new
+    about: Report it privately, not in a public issue.
+  - name: Setup help
+    url: https://github.com/Graspyn/pyronudge#troubleshooting
+    about: The README's troubleshooting section covers the usual setup problems.

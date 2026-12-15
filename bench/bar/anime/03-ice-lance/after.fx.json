@@ -1,0 +1,346 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "anime__projectile",
+ "name": "anime 03-ice-lance",
+ "style_pack": "anime",
+ "target": "mobile",
+ "class": "medium",
+ "role": "shot",
+ "palette": "anime_ice",
+ "seed": 7,
+ "scale": 1,
+ "tier": 2,
+ "length": 1.4,
+ "impact": 0.62,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [
+  "projectile",
+  "anime",
+  "lightning"
+ ],
+ "stage": {
+  "ground": "meadow",
+  "target": {
+   "animation": "hit_light",
+   "character": "default:target"
+  },
+  "backdrop": "meadow",
+  "performer": {
+   "animation": "shoot",
+   "character": "default:fighter"
+  }
+ },
+ "layers": [
+  {
+   "type": "glint",
+   "count": 1,
+   "emit": "ball",
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "radius": 0.01,
+   "size": 0.55,
+   "points": 4,
+   "secondary": 0.4,
+   "spin": 90,
+   "glint_life": 0.27999999999999997,
+   "spread": 0.05,
+   "start": -0.3,
+   "life": 0.3,
+   "on_top": true,
+   "anchor": "hand_r",
+   "anchor_follow": "continuous",
+   "start_at": "release"
+  },
+  {
+   "type": "projectile",
+   "head_texture": "lib_anime_shard",
+   "head_size": 0.7,
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    0,
+    0,
+    0
+   ],
+   "anchor_to": "target:chest",
+   "arc_height": 0.15,
+   "trail_len": 16,
+   "trail_width": 0.22,
+   "trail_texture": "lib_streak_soft",
+   "head_spin": 0,
+   "halo_size": 0.8,
+   "sparkle_size": 1.1,
+   "puff_rate": 70,
+   "puff_life": 0.3,
+   "puff_size": 0.12,
+   "puff_texture": "lib_anime_shard",
+   "start": 0.45,
+   "life": 0.17,
+   "ramp_lo": 0.5,
+   "anchor": "hand_r"
+  },
+  {
+   "type": "glint",
+   "count": 1,
+   "emit": "ball",
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "radius": 0.01,
+   "size": 1.4,
+   "points": 4,
+   "secondary": 0.5,
+   "thin": 0.05,
+   "core": 0.3,
+   "spin": 25,
+   "flicker": 0,
+   "glint_life": 0.22,
+   "spread": 0.02,
+   "start": 0.17,
+   "life": 0.25,
+   "intensity": 1.3,
+   "on_top": true,
+   "anchor": "target:chest",
+   "start_at": "release"
+  },
+  {
+   "type": "glint",
+   "count": 8,
+   "emit": "shell",
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "radius": 0.6,
+   "size": 0.35,
+   "points": 6,
+   "glint_life": 0.3,
+   "spread": 0.25,
+   "rise": 0.4,
+   "drift": 1.6,
+   "start": 0.18,
+   "life": 0.8,
+   "anchor": "target:chest",
+   "start_at": "release",
+   "flicker": 5
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_anime_shard"
+   ],
+   "orient": 1,
+   "count": 12,
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "origin_radius": 0.15,
+   "direction": [
+    1,
+    0.3,
+    0
+   ],
+   "cone_deg": 70,
+   "speed_min": 3,
+   "speed_max": 8,
+   "gravity": 7,
+   "drag": 2,
+   "life_min": 0.3,
+   "size": 0.26,
+   "stretch": 1,
+   "spin_speed": 6,
+   "heat_min": 0.7,
+   "heat_max": 1,
+   "cells": [
+    4,
+    4
+   ],
+   "cell_rate": 10,
+   "start": 0.17,
+   "life": 0.8,
+   "additive": true,
+   "anchor": "target:chest",
+   "start_at": "release"
+  },
+  {
+   "type": "impact_frame",
+   "style": "none",
+   "hitstop": 0.06,
+   "start": 0.17,
+   "life": 0.1,
+   "start_at": "release"
+  },
+  {
+   "type": "shake",
+   "amplitude": 0.08,
+   "start": 0.17,
+   "life": 0.18,
+   "start_at": "release"
+  },
+  {
+   "type": "grade",
+   "lift": [
+    0,
+    0,
+    0.01
+   ],
+   "gamma": [
+    1,
+    1,
+    1
+   ],
+   "gain": [
+    1.03,
+    1,
+    0.99
+   ],
+   "saturation": 1.12,
+   "contrast": 1.05,
+   "amount": 1,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "start": 0,
+   "life": 1.4
+  },
+  {
+   "type": "mesh",
+   "glb": "lib_mesh_crystal_cluster",
+   "size": [
+    0.8,
+    1.0,
+    0.8
+   ],
+   "grow_from": 0.2,
+   "grow_to": 1.0,
+   "pop": 0.3,
+   "fade_out": 0.35,
+   "ramp_lo": 0.45,
+   "ramp_hi": 0.85,
+   "material": {
+    "cel": {
+     "steps": 3,
+     "rim": 0.4,
+     "rim_glow": 0.4,
+     "core": 0.25,
+     "core_glow": 0.8,
+     "outline": 0.08
+    }
+   },
+   "start": 0.17,
+   "life": 0.8,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_anime_shard"
+   ],
+   "orient": 1,
+   "count": 10,
+   "origin": [
+    0,
+    0.4,
+    0
+   ],
+   "origin_radius": 0.4,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 60,
+   "speed_min": 3,
+   "speed_max": 6.5,
+   "gravity": 11,
+   "drag": 0.8,
+   "bounce": 0.25,
+   "friction": 0.5,
+   "life_min": 0.65,
+   "size": 0.3,
+   "size_jitter": 0.35,
+   "stretch": 1,
+   "spin_speed": 0,
+   "heat_min": 0.6,
+   "heat_max": 0.95,
+   "shrink": 0.3,
+   "cells": [
+    4,
+    4
+   ],
+   "cell_rate": 20,
+   "life": 0.8,
+   "toon": true,
+   "outline": 0.22,
+   "anchor": "target:ground",
+   "start_at": "release",
+   "start": 0.62
+  },
+  {
+   "type": "slash",
+   "radius": 1.1,
+   "arc_deg": 160,
+   "width": 0.22,
+   "tilt_deg": 70,
+   "life": 0.3,
+   "intensity": 1.4,
+   "ramp_lo": 0.6,
+   "ramp_hi": 1.0,
+   "steps": 3,
+   "core": 0.45,
+   "rim": 0.08,
+   "streaks": 0.2,
+   "cross": 0.3,
+   "start": 0.17,
+   "anchor": "target:chest",
+   "start_at": "release"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_sim_smoke_puff_toon",
+   "count": 4,
+   "emit": "ring",
+   "radius": 0.5,
+   "outward": 1.2,
+   "size_from": 0.5,
+   "size_to": 1.1,
+   "puff_life": 0.6,
+   "life": 0.75,
+   "ramp_lo": 0.6,
+   "ramp_hi": 0.95,
+   "opacity": 0.5,
+   "cel": {
+    "steps": 3,
+    "rim": 0.4,
+    "rim_glow": 0.4,
+    "core": 0.25,
+    "core_glow": 0.8,
+    "outline": 0.08
+   },
+   "start": 0.22000000000000003,
+   "anchor": "target:ground",
+   "start_at": "release",
+   "offset": [
+    0,
+    0.3,
+    0
+   ]
+  }
+ ]
+}

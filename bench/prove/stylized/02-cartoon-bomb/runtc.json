@@ -1,0 +1,27 @@
+{
+ "effectId": "01a2748d-2739-706e-a008-070d2ef7553a",
+ "rounds": 4,
+ "forced": false,
+ "eye": "at",
+ "note": "A black bomb with a highlight and a fizzing spark rolls in for almost a second and explodes in toon fire and smoke that throws the target back.",
+ "exemplar": "stylized__projectile",
+ "recipesReturned": [],
+ "recipesUsed": [],
+ "calls": {
+  "total": 24,
+  "plan_parts": 1,
+  "get_effect_catalogue": 1,
+  "compose_effect": 1,
+  "use_exemplar": 1,
+  "edits": 4,
+  "get_effect": 5,
+  "make_mesh": 1,
+  "update_effect_layers": 2,
+  "set_stage": 1,
+  "render_clip": 2,
+  "check_bar": 2,
+  "auto_sound": 3,
+  "finish_effect": 3,
+  "look_check": 1
+ }
+}

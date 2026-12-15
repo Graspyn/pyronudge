@@ -1,0 +1,4 @@
+# Optional: 3D flipbooks (python -m fxpipe bake3d). Blender as a Python module, several hundred MB, CPU only.
+# Install on top of requirements.txt: pip install -r pipeline/requirements-3d.txt (Python 3.13)
+-r requirements.txt
+bpy==5.2.3

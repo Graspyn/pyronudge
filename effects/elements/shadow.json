@@ -1,0 +1,407 @@
+{
+  "format": "fxelementkit",
+  "version": 1,
+  "element": "shadow",
+  "palette": "shadow",
+  "title": "Shadow: dark wisps, black smoke, a burnt ring and a warp",
+  "words": [
+    "shadow*",
+    "dark",
+    "darkness",
+    "void",
+    "necro*",
+    "curse*",
+    "cursed",
+    "abyss*",
+    "umbra*",
+    "schatten*",
+    "dunkel*",
+    "fluch*"
+  ],
+  "signature": [
+    "(^|_)wisp(_|$)"
+  ],
+  "signature_types": [],
+  "replace": {
+    "shape": {
+      "realistic": "lib_shape_wisp",
+      "stylized": "lib_shape_wisp_toon"
+    },
+    "puff": {
+      "realistic": "lib_sim_smoke_puff",
+      "stylized": "lib_sim_smoke_puff_toon"
+    },
+    "single": {
+      "realistic": "lib_wisp",
+      "stylized": "lib_wisp"
+    }
+  },
+  "mark": {
+    "ground_mark": {
+      "texture": "lib_scorch_ring",
+      "glow": 0.6,
+      "glow_end": 0,
+      "cool_time": 0.9,
+      "ramp_lo": 0,
+      "ramp_hi": 0.35
+    },
+    "sprite": {
+      "realistic": {
+        "textures": [
+          "lib_scorch_ring"
+        ],
+        "ramp_lo": 0.0,
+        "ramp_hi": 0.35
+      },
+      "stylized": {
+        "textures": [
+          "pt_scorch_b"
+        ],
+        "ramp_lo": 0.0,
+        "ramp_hi": 0.35
+      }
+    }
+  },
+  "swaps": [
+    {
+      "label": "dust to black smoke",
+      "textures": [
+        "^lib_sim_dust",
+        "^lib_lit_dust",
+        "^lib_fb_dust",
+        "^lib_pt_dust_cloud$",
+        "^fb_dust_sty"
+      ],
+      "to": {
+        "realistic": "lib_sim_smoke_puff",
+        "stylized": "lib_sim_smoke_puff_toon"
+      },
+      "set": {
+        "ramp_lo": 0.02,
+        "ramp_hi": 0.3,
+        "opacity": 0.6
+      }
+    },
+    {
+      "label": "smoke blackened",
+      "types": [
+        "smoke"
+      ],
+      "set": {
+        "color_at": 0.15,
+        "smoke_sat": 0.5
+      }
+    },
+    {
+      "label": "3D debris to obsidian",
+      "types": [
+        "debris"
+      ],
+      "set": {
+        "color_at": 0.15,
+        "metallic": 0.5
+      }
+    }
+  ],
+  "parts": {
+    "wisps": {
+      "label": "dark wisps",
+      "tag": "wisps",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 12,
+          "origin": [
+            0,
+            0.3,
+            0
+          ],
+          "origin_radius": 0.9,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 25,
+          "speed_min": 0.4,
+          "speed_max": 1.1,
+          "gravity": -0.2,
+          "drag": 0.6,
+          "life_min": 1.0,
+          "size": 0.35,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 1.2,
+          "delay_jitter": 0.6,
+          "heat_min": 0.25,
+          "heat_max": 0.6,
+          "shrink": 0.3,
+          "start": 0.05,
+          "life": 2.0,
+          "spiral": 1.0,
+          "spiral_radius": 0.25,
+          "textures": [
+            "lib_shape_wisp"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "cell_rate": 0
+        },
+        "stylized": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 12,
+          "origin": [
+            0,
+            0.3,
+            0
+          ],
+          "origin_radius": 0.9,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 25,
+          "speed_min": 0.4,
+          "speed_max": 1.1,
+          "gravity": -0.2,
+          "drag": 0.6,
+          "life_min": 1.0,
+          "size": 0.56,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 1.2,
+          "delay_jitter": 0.6,
+          "heat_min": 0.25,
+          "heat_max": 0.6,
+          "shrink": 0.3,
+          "start": 0.05,
+          "life": 2.0,
+          "spiral": 1.0,
+          "spiral_radius": 0.25,
+          "textures": [
+            "lib_shape_wisp_toon"
+          ],
+          "toon": true,
+          "outline": 0.22,
+          "cells": [
+            4,
+            4
+          ],
+          "cell_rate": 0
+        }
+      }
+    },
+    "smoke": {
+      "label": "black smoke",
+      "tag": "mist",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sprite",
+          "grid": [
+            8,
+            8
+          ],
+          "frames": 64,
+          "count": 5,
+          "offset": [
+            0,
+            0.5,
+            0
+          ],
+          "spread": 0.9,
+          "on_ring": true,
+          "outward": 0.7,
+          "rise": 0.3,
+          "size_from": 1.2,
+          "size_to": 2.4,
+          "size_jitter": 0.3,
+          "fade_out": 0.4,
+          "delay_jitter": 0.08,
+          "fb_rate": 0,
+          "start": 0.03,
+          "life": 1.6,
+          "ramp_lo": 0.02,
+          "ramp_hi": 0.3,
+          "opacity": 0.6,
+          "textures": [
+            "lib_sim_smoke_puff"
+          ],
+          "motion": 1.0
+        },
+        "stylized": {
+          "type": "sprite",
+          "grid": [
+            8,
+            8
+          ],
+          "frames": 64,
+          "count": 5,
+          "offset": [
+            0,
+            0.5,
+            0
+          ],
+          "spread": 0.9,
+          "on_ring": true,
+          "outward": 0.7,
+          "rise": 0.3,
+          "size_from": 1.2,
+          "size_to": 2.4,
+          "size_jitter": 0.3,
+          "fade_out": 0.4,
+          "delay_jitter": 0.08,
+          "fb_rate": 0,
+          "start": 0.03,
+          "life": 1.6,
+          "ramp_lo": 0.02,
+          "ramp_hi": 0.3,
+          "opacity": 0.6,
+          "textures": [
+            "lib_sim_smoke_puff_toon"
+          ],
+          "toon": true,
+          "outline": 0.22
+        }
+      }
+    },
+    "haze": {
+      "label": "a void warp",
+      "tag": "haze",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "distort",
+          "shape": "ring",
+          "facing": "ground",
+          "offset": [
+            0,
+            0.05,
+            0
+          ],
+          "size": 3,
+          "size_from": 0.3,
+          "grow": 3,
+          "strength": 0.45,
+          "decay": 1.8,
+          "life": 0.4
+        },
+        "stylized": null
+      }
+    },
+    "motes": {
+      "label": "violet motes",
+      "tag": "glints",
+      "place": "hit",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 8,
+          "origin": [
+            0,
+            0.6,
+            0
+          ],
+          "origin_radius": 0.8,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 90,
+          "speed_min": 0.3,
+          "speed_max": 1.2,
+          "gravity": 0,
+          "drag": 1,
+          "life_min": 0.45,
+          "size": 0.18,
+          "size_jitter": 0.4,
+          "stretch": 1,
+          "spin_speed": 0,
+          "delay_jitter": 0.25,
+          "heat_min": 0.85,
+          "heat_max": 1.0,
+          "shrink": 0.8,
+          "start": 0.02,
+          "life": 0.9,
+          "additive": true,
+          "textures": [
+            "lib_spark_star4"
+          ]
+        },
+        "stylized": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 8,
+          "origin": [
+            0,
+            0.6,
+            0
+          ],
+          "origin_radius": 0.8,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 90,
+          "speed_min": 0.3,
+          "speed_max": 1.2,
+          "gravity": 0,
+          "drag": 1,
+          "life_min": 0.45,
+          "size": 0.24,
+          "size_jitter": 0.4,
+          "stretch": 1,
+          "spin_speed": 0,
+          "delay_jitter": 0.25,
+          "heat_min": 0.85,
+          "heat_max": 1.0,
+          "shrink": 0.8,
+          "start": 0.02,
+          "life": 0.9,
+          "additive": true,
+          "textures": [
+            "sparkle"
+          ]
+        }
+      }
+    }
+  },
+  "light": {
+    "color_at": 0.6
+  },
+  "sound": {
+    "cues": [
+      "boom",
+      "wind"
+    ],
+    "words": "dark, shadowy, hollow whoosh"
+  },
+  "directions": {
+    "close": [
+      "wisps",
+      "smoke"
+    ],
+    "bold": [
+      "smoke",
+      "wisps",
+      "haze",
+      "motes"
+    ],
+    "other": {
+      "label": "void",
+      "parts": [
+        "haze",
+        "motes"
+      ]
+    }
+  }
+}

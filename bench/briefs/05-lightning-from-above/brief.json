@@ -1,0 +1,12 @@
+{
+  "description": "A lightning strike from above: a thin bright bolt hits the ground at one point, followed by a flash, a ground scorch ring and rising sparks.",
+  "role": "style",
+  "target": "mobile",
+  "references": [
+    {
+      "file": "key.png",
+      "role": "style",
+      "note": "the colours and shapes"
+    }
+  ]
+}

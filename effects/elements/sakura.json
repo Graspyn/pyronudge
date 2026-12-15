@@ -1,0 +1,362 @@
+{
+  "format": "fxelementkit",
+  "version": 1,
+  "element": "sakura",
+  "palette": "sakura",
+  "title": "Sakura: pink petals that drift and swirl",
+  "words": [
+    "sakura",
+    "cherry*",
+    "blossom*",
+    "pink",
+    "rosa",
+    "kirsch*",
+    "blüte*"
+  ],
+  "signature": [
+    "petal"
+  ],
+  "signature_types": [],
+  "replace": {
+    "shape": {
+      "realistic": "lib_shape_petal",
+      "stylized": "lib_shape_petal_toon"
+    },
+    "puff": {
+      "realistic": "lib_sim_dust",
+      "stylized": "lib_sim_dust_toon"
+    },
+    "single": {
+      "realistic": "lib_shape_petal",
+      "stylized": "lib_shape_petal_toon"
+    }
+  },
+  "mark": {
+    "ground_mark": {
+      "texture": "lib_ring_rough",
+      "glow": 0.5,
+      "glow_end": 0,
+      "cool_time": 0.8
+    },
+    "sprite": {
+      "realistic": {
+        "textures": [
+          "grass_ring"
+        ],
+        "ramp_lo": 0.35,
+        "ramp_hi": 0.85
+      },
+      "stylized": {
+        "textures": [
+          "pt_grass_ring_b"
+        ],
+        "ramp_lo": 0.35,
+        "ramp_hi": 0.85
+      }
+    }
+  },
+  "swaps": [
+    {
+      "label": "sparks to pollen",
+      "types": [
+        "spark_field"
+      ],
+      "set": {
+        "heat_from": 0.9,
+        "heat_to": 0.6,
+        "gravity": 1
+      }
+    }
+  ],
+  "parts": {
+    "petals": {
+      "label": "drifting petals",
+      "tag": "petals",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 14,
+          "origin": [
+            0,
+            0.3,
+            0
+          ],
+          "origin_radius": 0.9,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 25,
+          "speed_min": 0.4,
+          "speed_max": 1.1,
+          "gravity": -0.3,
+          "drag": 0.6,
+          "life_min": 0.8,
+          "size": 0.1,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 1.2,
+          "delay_jitter": 0.6,
+          "heat_min": 0.7,
+          "heat_max": 0.95,
+          "shrink": 0.3,
+          "start": 0.05,
+          "life": 1.6,
+          "spiral": 1.5,
+          "spiral_radius": 0.25,
+          "textures": [
+            "lib_shape_petal"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "cell_rate": 12
+        },
+        "stylized": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 14,
+          "origin": [
+            0,
+            0.3,
+            0
+          ],
+          "origin_radius": 0.9,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 25,
+          "speed_min": 0.4,
+          "speed_max": 1.1,
+          "gravity": -0.3,
+          "drag": 0.6,
+          "life_min": 0.8,
+          "size": 0.16,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 1.2,
+          "delay_jitter": 0.6,
+          "heat_min": 0.7,
+          "heat_max": 0.95,
+          "shrink": 0.3,
+          "start": 0.05,
+          "life": 1.6,
+          "spiral": 1.5,
+          "spiral_radius": 0.25,
+          "textures": [
+            "lib_shape_petal_toon"
+          ],
+          "toon": true,
+          "outline": 0.22,
+          "cells": [
+            4,
+            4
+          ],
+          "cell_rate": 12
+        }
+      }
+    },
+    "spores": {
+      "label": "glowing spores",
+      "tag": "glints",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 14,
+          "origin": [
+            0,
+            0.6,
+            0
+          ],
+          "origin_radius": 0.8,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 90,
+          "speed_min": 0.3,
+          "speed_max": 1.2,
+          "gravity": 0,
+          "drag": 1,
+          "life_min": 0.7,
+          "size": 0.18,
+          "size_jitter": 0.4,
+          "stretch": 1,
+          "spin_speed": 0,
+          "delay_jitter": 0.25,
+          "heat_min": 0.85,
+          "heat_max": 1.0,
+          "shrink": 0.8,
+          "start": 0.02,
+          "life": 1.4,
+          "additive": true,
+          "textures": [
+            "lib_spark_star4"
+          ]
+        },
+        "stylized": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 14,
+          "origin": [
+            0,
+            0.6,
+            0
+          ],
+          "origin_radius": 0.8,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 90,
+          "speed_min": 0.3,
+          "speed_max": 1.2,
+          "gravity": 0,
+          "drag": 1,
+          "life_min": 0.7,
+          "size": 0.24,
+          "size_jitter": 0.4,
+          "stretch": 1,
+          "spin_speed": 0,
+          "delay_jitter": 0.25,
+          "heat_min": 0.85,
+          "heat_max": 1.0,
+          "shrink": 0.8,
+          "start": 0.02,
+          "life": 1.4,
+          "additive": true,
+          "textures": [
+            "sparkle"
+          ]
+        }
+      }
+    },
+    "burst": {
+      "label": "a burst of leaves",
+      "tag": "chunks",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "textures": [
+            "lib_shape_leaf"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "orient": 1,
+          "count": 12,
+          "origin": [
+            0,
+            0.4,
+            0
+          ],
+          "origin_radius": 0.4,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 70,
+          "speed_min": 2.5,
+          "speed_max": 5,
+          "gravity": 4,
+          "drag": 0.8,
+          "bounce": 0.25,
+          "friction": 0.5,
+          "life_min": 0.7,
+          "size": 0.13,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 3,
+          "cell_rate": 16,
+          "heat_min": 0.45,
+          "heat_max": 0.85,
+          "shrink": 0.3,
+          "life": 1.4
+        },
+        "stylized": {
+          "type": "sparks",
+          "textures": [
+            "lib_shape_leaf_toon"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "orient": 1,
+          "count": 12,
+          "origin": [
+            0,
+            0.4,
+            0
+          ],
+          "origin_radius": 0.4,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 70,
+          "speed_min": 2.5,
+          "speed_max": 5,
+          "gravity": 4,
+          "drag": 0.8,
+          "bounce": 0.25,
+          "friction": 0.5,
+          "life_min": 0.7,
+          "size": 0.195,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 3,
+          "cell_rate": 16,
+          "heat_min": 0.45,
+          "heat_max": 0.85,
+          "shrink": 0.3,
+          "life": 1.4,
+          "toon": true,
+          "outline": 0.22
+        }
+      }
+    }
+  },
+  "light": {
+    "color_at": 0.7
+  },
+  "sound": {
+    "cues": [
+      "leaves",
+      "wind"
+    ],
+    "words": "natural, earthy, leafy rustle"
+  },
+  "directions": {
+    "close": [
+      "petals",
+      "spores"
+    ],
+    "bold": [
+      "burst",
+      "petals",
+      "spores"
+    ],
+    "other": {
+      "label": "bloom",
+      "parts": [
+        "petals",
+        "spores"
+      ]
+    }
+  }
+}

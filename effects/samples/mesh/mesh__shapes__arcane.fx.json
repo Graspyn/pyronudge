@@ -1,0 +1,650 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "mesh__shapes__arcane",
+  "name": "Mesh shapes",
+  "style_pack": "stylized-mobile",
+  "target": "mobile",
+  "class": "medium",
+  "palette": "arcane",
+  "seed": 3,
+  "scale": 1.0,
+  "tier": 2,
+  "length": 4.0,
+  "impact": 0.5,
+  "focus": [
+    0,
+    0.6,
+    0
+  ],
+  "tags": [
+    "mesh",
+    "shapes"
+  ],
+  "stage": {
+    "performer": {
+      "character": "none"
+    },
+    "target": {
+      "character": "none"
+    },
+    "backdrop": "dark"
+  },
+  "layers": [
+    {
+      "type": "mesh",
+      "offset": [
+        -2.5999999999999996,
+        0.05,
+        -0.75
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.32
+      ],
+      "life": 4.0,
+      "fade_out": 0.0,
+      "spin": [
+        0,
+        30,
+        0
+      ],
+      "ramp_lo": 0.35,
+      "ramp_hi": 0.95,
+      "material": {
+        "base": {
+          "tex": "lib_noise_streaks",
+          "scale": [
+            2,
+            1
+          ],
+          "scroll": [
+            -0.4,
+            0
+          ],
+          "r_alpha": 0.5
+        },
+        "fresnel": {
+          "glow": 0.35
+        }
+      },
+      "shape": "crescent",
+      "rotate_deg": [
+        35,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "mesh",
+      "offset": [
+        -1.65,
+        0.05,
+        -0.75
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.32
+      ],
+      "life": 4.0,
+      "fade_out": 0.0,
+      "spin": [
+        0,
+        30,
+        0
+      ],
+      "ramp_lo": 0.35,
+      "ramp_hi": 0.95,
+      "material": {
+        "base": {
+          "tex": "lib_noise_streaks",
+          "scale": [
+            2,
+            1
+          ],
+          "scroll": [
+            -0.4,
+            0
+          ],
+          "r_alpha": 0.5
+        },
+        "fresnel": {
+          "glow": 0.35
+        }
+      },
+      "shape": "half_sphere"
+    },
+    {
+      "type": "mesh",
+      "offset": [
+        -0.7,
+        0.05,
+        -0.75
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.32
+      ],
+      "life": 4.0,
+      "fade_out": 0.0,
+      "spin": [
+        0,
+        30,
+        0
+      ],
+      "ramp_lo": 0.35,
+      "ramp_hi": 0.95,
+      "material": {
+        "base": {
+          "tex": "lib_noise_streaks",
+          "scale": [
+            2,
+            1
+          ],
+          "scroll": [
+            -0.4,
+            0
+          ],
+          "r_alpha": 0.5
+        },
+        "fresnel": {
+          "glow": 0.35
+        }
+      },
+      "shape": "sphere"
+    },
+    {
+      "type": "mesh",
+      "offset": [
+        0.25,
+        0.05,
+        -0.75
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.32
+      ],
+      "life": 4.0,
+      "fade_out": 0.0,
+      "spin": [
+        0,
+        30,
+        0
+      ],
+      "ramp_lo": 0.35,
+      "ramp_hi": 0.95,
+      "material": {
+        "base": {
+          "tex": "lib_noise_streaks",
+          "scale": [
+            2,
+            1
+          ],
+          "scroll": [
+            -0.4,
+            0
+          ],
+          "r_alpha": 0.5
+        },
+        "fresnel": {
+          "glow": 0.35
+        }
+      },
+      "shape": "cylinder"
+    },
+    {
+      "type": "mesh",
+      "offset": [
+        1.2,
+        0.05,
+        -0.75
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.32
+      ],
+      "life": 4.0,
+      "fade_out": 0.0,
+      "spin": [
+        0,
+        30,
+        0
+      ],
+      "ramp_lo": 0.35,
+      "ramp_hi": 0.95,
+      "material": {
+        "base": {
+          "tex": "lib_noise_streaks",
+          "scale": [
+            2,
+            1
+          ],
+          "scroll": [
+            -0.4,
+            0
+          ],
+          "r_alpha": 0.5
+        },
+        "fresnel": {
+          "glow": 0.35
+        }
+      },
+      "shape": "cone"
+    },
+    {
+      "type": "mesh",
+      "offset": [
+        -2.5999999999999996,
+        0.05,
+        0.3
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.32
+      ],
+      "life": 4.0,
+      "fade_out": 0.0,
+      "spin": [
+        0,
+        30,
+        0
+      ],
+      "ramp_lo": 0.35,
+      "ramp_hi": 0.95,
+      "material": {
+        "base": {
+          "tex": "lib_noise_streaks",
+          "scale": [
+            2,
+            1
+          ],
+          "scroll": [
+            -0.4,
+            0
+          ],
+          "r_alpha": 0.5
+        },
+        "fresnel": {
+          "glow": 0.35
+        }
+      },
+      "shape": "torus"
+    },
+    {
+      "type": "mesh",
+      "offset": [
+        -1.65,
+        0.05,
+        0.3
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.32
+      ],
+      "life": 4.0,
+      "fade_out": 0.0,
+      "spin": [
+        0,
+        30,
+        0
+      ],
+      "ramp_lo": 0.35,
+      "ramp_hi": 0.95,
+      "material": {
+        "base": {
+          "tex": "lib_noise_streaks",
+          "scale": [
+            2,
+            1
+          ],
+          "scroll": [
+            -0.4,
+            0
+          ],
+          "r_alpha": 0.5
+        },
+        "fresnel": {
+          "glow": 0.35
+        }
+      },
+      "shape": "tornado"
+    },
+    {
+      "type": "mesh",
+      "offset": [
+        -0.7,
+        0.05,
+        0.3
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.32
+      ],
+      "life": 4.0,
+      "fade_out": 0.0,
+      "spin": [
+        0,
+        30,
+        0
+      ],
+      "ramp_lo": 0.35,
+      "ramp_hi": 0.95,
+      "material": {
+        "base": {
+          "tex": "lib_noise_streaks",
+          "scale": [
+            2,
+            1
+          ],
+          "scroll": [
+            -0.4,
+            0
+          ],
+          "r_alpha": 0.5
+        },
+        "fresnel": {
+          "glow": 0.35
+        }
+      },
+      "shape": "spike"
+    },
+    {
+      "type": "mesh",
+      "offset": [
+        0.25,
+        0.35,
+        0.3
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.32
+      ],
+      "life": 4.0,
+      "fade_out": 0.0,
+      "spin": [
+        0,
+        30,
+        0
+      ],
+      "ramp_lo": 0.35,
+      "ramp_hi": 0.95,
+      "material": {
+        "base": {
+          "tex": "lib_noise_streaks",
+          "scale": [
+            2,
+            1
+          ],
+          "scroll": [
+            -0.4,
+            0
+          ],
+          "r_alpha": 0.5
+        },
+        "fresnel": {
+          "glow": 0.35
+        }
+      },
+      "shape": "wings"
+    },
+    {
+      "type": "mesh",
+      "offset": [
+        1.2,
+        0.05,
+        0.3
+      ],
+      "size": [
+        0.16,
+        0.16,
+        0.6
+      ],
+      "life": 4.0,
+      "fade_out": 0.0,
+      "spin": [
+        0,
+        30,
+        0
+      ],
+      "ramp_lo": 0.35,
+      "ramp_hi": 0.95,
+      "material": {
+        "base": {
+          "tex": "lib_noise_streaks",
+          "scale": [
+            2,
+            1
+          ],
+          "scroll": [
+            -0.4,
+            0
+          ],
+          "r_alpha": 0.5
+        },
+        "fresnel": {
+          "glow": 0.35
+        }
+      },
+      "shape": "beam",
+      "rotate_deg": [
+        -60,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "mesh",
+      "offset": [
+        -2.5999999999999996,
+        0.05,
+        1.35
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.32
+      ],
+      "life": 4.0,
+      "fade_out": 0.0,
+      "spin": [
+        0,
+        30,
+        0
+      ],
+      "ramp_lo": 0.35,
+      "ramp_hi": 0.95,
+      "material": {
+        "base": {
+          "tex": "lib_noise_streaks",
+          "scale": [
+            2,
+            1
+          ],
+          "scroll": [
+            -0.4,
+            0
+          ],
+          "r_alpha": 0.5
+        },
+        "fresnel": {
+          "glow": 0.35
+        }
+      },
+      "shape": "disc",
+      "rotate_deg": [
+        35,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "mesh",
+      "offset": [
+        -1.65,
+        0.35,
+        1.35
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.32
+      ],
+      "life": 4.0,
+      "fade_out": 0.0,
+      "spin": [
+        0,
+        30,
+        0
+      ],
+      "ramp_lo": 0.35,
+      "ramp_hi": 0.95,
+      "material": {
+        "base": {
+          "tex": "lib_noise_streaks",
+          "scale": [
+            2,
+            1
+          ],
+          "scroll": [
+            -0.4,
+            0
+          ],
+          "r_alpha": 0.5
+        },
+        "fresnel": {
+          "glow": 0.35
+        }
+      },
+      "shape": "quad"
+    },
+    {
+      "type": "mesh",
+      "offset": [
+        -0.7,
+        0.05,
+        1.35
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.32
+      ],
+      "life": 4.0,
+      "fade_out": 0.0,
+      "spin": [
+        0,
+        30,
+        0
+      ],
+      "ramp_lo": 0.35,
+      "ramp_hi": 0.95,
+      "material": {
+        "base": {
+          "tex": "lib_noise_streaks",
+          "scale": [
+            2,
+            1
+          ],
+          "scroll": [
+            -0.4,
+            0
+          ],
+          "r_alpha": 0.5
+        },
+        "fresnel": {
+          "glow": 0.35
+        }
+      },
+      "glb": "lib_mesh_crystal_cluster"
+    },
+    {
+      "type": "mesh",
+      "offset": [
+        0.25,
+        0.05,
+        1.35
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.32
+      ],
+      "life": 4.0,
+      "fade_out": 0.0,
+      "spin": [
+        0,
+        30,
+        0
+      ],
+      "ramp_lo": 0.35,
+      "ramp_hi": 0.95,
+      "material": {
+        "base": {
+          "tex": "lib_noise_streaks",
+          "scale": [
+            2,
+            1
+          ],
+          "scroll": [
+            -0.4,
+            0
+          ],
+          "r_alpha": 0.5
+        },
+        "fresnel": {
+          "glow": 0.35
+        }
+      },
+      "glb": "lib_mesh_rock_shard"
+    },
+    {
+      "type": "mesh",
+      "offset": [
+        1.2,
+        0.05,
+        1.35
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.32
+      ],
+      "life": 4.0,
+      "fade_out": 0.0,
+      "spin": [
+        0,
+        30,
+        0
+      ],
+      "ramp_lo": 0.35,
+      "ramp_hi": 0.95,
+      "material": {
+        "base": {
+          "tex": "lib_noise_streaks",
+          "scale": [
+            2,
+            1
+          ],
+          "scroll": [
+            -0.4,
+            0
+          ],
+          "r_alpha": 0.5
+        },
+        "fresnel": {
+          "glow": 0.35
+        }
+      },
+      "glb": "lib_mesh_swirl_ribbon"
+    }
+  ]
+}

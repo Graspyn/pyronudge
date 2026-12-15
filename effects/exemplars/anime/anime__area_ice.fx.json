@@ -1,0 +1,358 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "anime__area_ice",
+  "name": "anime__area_ice",
+  "style_pack": "anime",
+  "target": "mobile",
+  "class": "medium",
+  "role": "area",
+  "palette": "anime_ice",
+  "seed": 7,
+  "scale": 1.2,
+  "tier": 2,
+  "length": 1.8,
+  "impact": 0.5,
+  "focus": [
+    0,
+    0.9,
+    0
+  ],
+  "tags": [
+    "area_ice",
+    "anime",
+    "ice",
+    "area"
+  ],
+  "stage": {
+    "ground": "calm",
+    "target": {
+      "animation": "hit_heavy",
+      "character": "default:target"
+    },
+    "backdrop": "calm",
+    "performer": {
+      "animation": "cast",
+      "character": "default:fighter"
+    }
+  },
+  "layers": [
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_cel_smoke_puff"
+      ],
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "offset": [
+        0,
+        0.05,
+        0
+      ],
+      "size_from": 0.25,
+      "size_to": 0.55,
+      "fade_in": 0.1,
+      "fade_out": 0.4,
+      "random_spin": false,
+      "fb_rate": 18,
+      "start": -0.38,
+      "life": 0.4,
+      "ramp_lo": 0.55,
+      "ramp_hi": 1.0,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous",
+      "start_at": "release"
+    },
+    {
+      "type": "ground_mark",
+      "mark": "frost",
+      "size": 3.4,
+      "grow": 0.45,
+      "start": -0.3,
+      "life": 1.6,
+      "fade_out": 0.5,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "crystals",
+      "count": 11,
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "radius": 1.0,
+      "radius_jitter": 0.3,
+      "height": 1.5,
+      "thickness": 0.442,
+      "lean_deg": 30,
+      "grow": 0.12,
+      "stagger": 0.03,
+      "shatter_at": 0.8,
+      "start": 0.0,
+      "life": 1.25,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "crystals",
+      "count": 4,
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "radius": 0.0,
+      "height": 2.1,
+      "thickness": 0.585,
+      "lean_deg": 10,
+      "grow": 0.14,
+      "shatter_at": 0.8,
+      "start": 0.04,
+      "life": 1.21,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "glint",
+      "count": 14,
+      "emit": "ball",
+      "offset": [
+        0,
+        1.0,
+        0
+      ],
+      "radius": 1.4,
+      "size": 0.416,
+      "rise": 0.3,
+      "glint_life": 0.35,
+      "spread": 0.85,
+      "start": 0.05,
+      "life": 1.2,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_cel_smoke_puff"
+      ],
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "count": 6,
+      "offset": [
+        0,
+        0.45,
+        0
+      ],
+      "spread": 1.25,
+      "on_ring": true,
+      "outward": 0.5,
+      "rise": 0.25,
+      "size_from": 0.8,
+      "size_to": 1.5,
+      "size_jitter": 0.3,
+      "fade_out": 0.4,
+      "shrink_at": 0.65,
+      "delay_jitter": 0.15,
+      "random_spin": false,
+      "fb_rate": 18,
+      "start": 0.08,
+      "life": 1.05,
+      "ramp_lo": 0.55,
+      "ramp_hi": 1.0,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "lib_anime_shard"
+      ],
+      "cells": [
+        4,
+        4
+      ],
+      "orient": 1,
+      "stretch": 1,
+      "cell_rate": 10,
+      "count": 20,
+      "origin": [
+        0,
+        0.7,
+        0
+      ],
+      "origin_radius": 0.9,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "cone_deg": 80,
+      "speed_min": 2,
+      "speed_max": 5,
+      "gravity": 11,
+      "drag": 0.6,
+      "bounce": 0.3,
+      "friction": 0.6,
+      "life_min": 0.5,
+      "size": 0.33,
+      "spin_speed": 10,
+      "heat_min": 0.55,
+      "heat_max": 0.95,
+      "start": 1.0,
+      "life": 0.7,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "impact_frame",
+      "style": "none",
+      "hitstop": 0.07,
+      "start": 0.0,
+      "life": 0.1,
+      "start_at": "release"
+    },
+    {
+      "type": "shake",
+      "amplitude": 0.1,
+      "start": 0.0,
+      "life": 0.25,
+      "start_at": "release"
+    },
+    {
+      "type": "spark_field",
+      "count": 240,
+      "emit": "ring",
+      "offset": [
+        0,
+        0.2,
+        0
+      ],
+      "radius": 0.5,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "spread": 40,
+      "speed_min": 3,
+      "speed_max": 8,
+      "gravity": 3,
+      "drag": 1.6,
+      "size": 0.025,
+      "stretch": 9,
+      "core": 0.5,
+      "core_width": 0.3,
+      "tail_fade": 1,
+      "heat_from": 0.86,
+      "heat_to": 0.7,
+      "collide": true,
+      "start": 0,
+      "life": 0.9,
+      "intensity": 1.6,
+      "anchor": "target:ground",
+      "start_at": "release",
+      "outward": 2.4
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "shock_ck"
+      ],
+      "mode": 1,
+      "offset": [
+        0,
+        0.04,
+        0
+      ],
+      "size_from": 0.6,
+      "size_to": 4.0,
+      "size_ease": 5,
+      "fade_out": 0.6,
+      "random_spin": false,
+      "start": 0,
+      "life": 0.38,
+      "ramp_lo": 0.5,
+      "ramp_hi": 0.9,
+      "additive": true,
+      "intensity": 1.3,
+      "pop_in": 0.06,
+      "pop_ease": "back",
+      "pop_amount": 0.35,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "light",
+      "offset": [
+        0,
+        1.2,
+        0.4
+      ],
+      "energy": 3,
+      "light_range": 2.4,
+      "color_at": 0.6,
+      "pop": 0.03,
+      "hold": 0.3,
+      "decay": 0.6,
+      "start": 0,
+      "life": 1.0,
+      "follow": true,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "distort",
+      "shape": "ring",
+      "facing": "ground",
+      "offset": [
+        0,
+        0.05,
+        0
+      ],
+      "size": 3.6,
+      "size_from": 0.3,
+      "strength": 0.9,
+      "rim": 0.3,
+      "color_at": 0.7,
+      "start": 0,
+      "life": 0.45,
+      "anchor": "target:ground",
+      "start_at": "release",
+      "chroma": 0.3
+    },
+    {
+      "type": "grade",
+      "lift": [
+        0.0,
+        0.0,
+        0.01
+      ],
+      "gamma": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gain": [
+        1.03,
+        1.0,
+        0.99
+      ],
+      "saturation": 1.12,
+      "contrast": 1.05,
+      "amount": 1,
+      "fade_in": 0,
+      "fade_out": 0.15,
+      "start": 0,
+      "life": 1.8
+    }
+  ]
+}

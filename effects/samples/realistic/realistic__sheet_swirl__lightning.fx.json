@@ -1,0 +1,71 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "realistic__sheet_swirl__lightning",
+  "name": "Sheet of light swirl",
+  "style_pack": "realistic",
+  "target": "desktop",
+  "class": "hero",
+  "role": "strike",
+  "palette": "lightning",
+  "seed": 7,
+  "scale": 1.0,
+  "tier": 2,
+  "length": 1.8,
+  "impact": 0.6,
+  "focus": [
+    0.0,
+    0.9,
+    0.0
+  ],
+  "tags": [
+    "sheet_swirl",
+    "realistic"
+  ],
+  "stage": {
+    "performer": {
+      "character": "default:fighter",
+      "animation": "strike_spin"
+    },
+    "target": {
+      "character": "default:target",
+      "animation": "hit_heavy"
+    },
+    "backdrop": "dark",
+    "ground": "dark"
+  },
+  "layers": [
+    {
+      "type": "trail",
+      "fill": "sheet",
+      "window": 0.32,
+      "span_to": "weapon_grip",
+      "span": 1.0,
+      "copies": 5,
+      "copy_spread": 0.12,
+      "copy_lag": 0.015,
+      "width": 0.05,
+      "width_tail": 0.01,
+      "erosion": 0.55,
+      "soft_opacity": 0.5,
+      "life": 0.75,
+      "intensity": 2.2,
+      "anchor_follow": "continuous",
+      "start_at": "windup"
+    },
+    {
+      "type": "flare",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": 2.6,
+      "streak": 10.0,
+      "life": 0.45,
+      "intensity": 4.5,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    }
+  ]
+}
