@@ -17,6 +17,7 @@ regexes = [
   '''studio-test-token''',
   '''local-link-token''',
   '''e2e-ai-token''',
+  '''sk-test-SECRET-123''',
 ]
 paths = [
   '''package-lock\.json''',
