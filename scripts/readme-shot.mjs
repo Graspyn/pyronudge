@@ -1,7 +1,7 @@
 // The README picture (docs/readme/studio.png before conversion), from a running app with a player build:
 //
 //   npm run dev   (in another terminal)
-//   node scripts/readme-shot.mjs realistic__area_fire dark 2500 /tmp/studio.png 0.3 "<description>"
+//   node scripts/readme-shot.mjs realistic__beam dark 2500 /tmp/studio.png 0.4 "<description>"
 //
 // Arguments: exemplar, preview stage, wait in ms, output file, playhead (0..1 of the effect), description text,
 // camera nudge in px. It makes a project "My game" with the exemplar as an effect, opens it in the studio with the
