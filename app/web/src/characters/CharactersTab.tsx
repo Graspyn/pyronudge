@@ -46,17 +46,17 @@ export function CharactersTab({ projectId, readOnly }: { projectId: string; read
     }
   };
 
-  // dropped or picked files: .glb files are added one after the other; anything else is named and not uploaded
+  // dropped or picked files: .glb and .fbx files are added one after the other; anything else is named and not uploaded
   const addFiles = async (files: File[]) => {
     setError(null);
     setUnmapped(null);
-    const glbs = files.filter((f) => /\.glb$/i.test(f.name));
+    const glbs = files.filter((f) => /\.(glb|fbx)$/i.test(f.name));
     const others = files.filter((f) => !glbs.includes(f));
     const errors: string[] = [];
     if (others.length > 0) {
       errors.push(
-        `${others.map((f) => f.name).join(', ')} ${others.length === 1 ? 'is not a .glb file' : 'are not .glb files'}. ` +
-          'Characters are glTF binary files (.glb; Draco or meshopt compression is fine); pictures and videos go to the Library.',
+        `${others.map((f) => f.name).join(', ')} ${others.length === 1 ? 'is not a .glb or .fbx file' : 'are not .glb or .fbx files'}. ` +
+          'Characters are glTF binary (.glb) or FBX (.fbx) files; pictures and videos go to the Library.',
       );
     }
     for (const f of glbs) {
@@ -77,7 +77,7 @@ export function CharactersTab({ projectId, readOnly }: { projectId: string; read
       <div className={ui.toolbar}>
         <span className={ui.capsLabel}>Characters</span>
         <div className={ui.spacer} />
-        {!readOnly && <span className={ui.label}>Drop a .glb here or</span>}
+        {!readOnly && <span className={ui.label}>Drop a .glb or .fbx here or</span>}
         <button type="button" className={ui.primary} onClick={() => input.current?.click()} disabled={readOnly || upload !== null}>
           <PlusIcon />
           Add character
@@ -85,7 +85,7 @@ export function CharactersTab({ projectId, readOnly }: { projectId: string; read
         <input
           ref={input}
           type="file"
-          accept=".glb,model/gltf-binary"
+          accept=".glb,.fbx,model/gltf-binary"
           multiple
           hidden
           aria-hidden="true"

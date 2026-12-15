@@ -27,6 +27,11 @@ describe('sniffType', () => {
     expect(sniffType(Buffer.alloc(0))).toBeNull();
   });
 
+  it('reads FBX characters, binary and text', () => {
+    expect(sniffType(Buffer.from('Kaydara FBX Binary  \x00\x1a\x00', 'latin1'))).toBe('model/fbx');
+    expect(sniffType(Buffer.from('; FBX 7.4.0 project file\n', 'latin1'))).toBe('model/fbx');
+  });
+
   it('reads MP3 sounds (generated sound effects)', () => {
     expect(sniffType(Buffer.from('ID3\x04\x00\x00', 'latin1'))).toBe('audio/mpeg');
     expect(sniffType(Buffer.from([0xff, 0xfb, 0x90, 0x64]))).toBe('audio/mpeg');
