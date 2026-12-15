@@ -9,7 +9,7 @@ bring your own API key. Nobody pays for anybody else's use.
 
 ![The studio: an effect on the preview stage, its layers and timeline, and the AI box](docs/readme/studio.webp)
 
-<!-- The picture is a screenshot of the studio (npm run dev) with a bundled exemplar open. -->
+<!-- The picture is made with scripts/readme-shot.mjs: the realistic fire area burst on the dark stage. -->
 
 - **Code:** MIT. **Bundled effects, textures and flipbooks:** CC0, so whatever you make can ship in any game.
 - **Runs on your machine:** Windows, macOS and Linux. One command sets everything up.
