@@ -57,9 +57,10 @@ export const UPLOAD_TYPES = {
   // generated sounds are stored as WAV after trimming and normalising (spec 31): exact onsets, no encoder delay
   'audio/wav': { media: 'audio', ext: 'wav', maxBytes: 25 * MB },
   // characters (spec 30): glTF binary, checked by parsing (app/shared/src/character.ts); an FBX file is converted to
-  // glTF binary on upload (engine/tools/fbx_to_glb.gd) and stored as one
+  // glTF binary on upload (engine/tools/fbx_to_glb.gd) and stored as one. FBX files are much larger than the .glb
+  // they become (Mixamo often 50 to 150 MB), so they may be larger; the .glb must still fit the 40 MB
   'model/gltf-binary': { media: 'model', ext: 'glb', maxBytes: 40 * MB },
-  'model/fbx': { media: 'model', ext: 'fbx', maxBytes: 40 * MB },
+  'model/fbx': { media: 'model', ext: 'fbx', maxBytes: 200 * MB },
 } as const;
 export type UploadMime = keyof typeof UPLOAD_TYPES;
 export const MAX_UPLOAD_BYTES = 200 * MB;

@@ -241,6 +241,12 @@ describe('FBX characters', () => {
       expect(r.json.meta.character.bones.length).toBeGreaterThan(0);
       const stored = await call(app.app, { method: 'GET', url: `/api/assets/${r.json.id}/file` });
       expect(stored.body.equals(plain)).toBe(true);
+
+      // FBX files are much larger than the .glb they become: one over the 40 MB of a .glb is still taken
+      const big = Buffer.concat([fbx, Buffer.alloc(45 * 1024 * 1024, 1)]);
+      const large = await call(app.app, { method: 'POST', url: `/api/projects/${id}/assets`, ...multipart('Big.fbx', big) });
+      expect(large.status, JSON.stringify(large.json)).not.toBe(413);
+      expect(seen).toHaveLength(2);
     } finally {
       await app.close();
     }
