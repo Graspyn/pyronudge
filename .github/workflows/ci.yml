@@ -52,20 +52,24 @@ jobs:
     name: No keys in the repository
     runs-on: ubuntu-24.04
     timeout-minutes: 10
-    permissions:
-      contents: read
-      # the action lists the pull request's commits to scan only those
-      pull-requests: read
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - uses: gitleaks/gitleaks-action@v2
+      # The gitleaks command line tool (MIT), checksum-checked. The gitleaks GitHub Action needs a paid licence for
+      # organisation repositories; the tool itself does not.
+      - name: Scan with gitleaks
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITLEAKS_CONFIG: .gitleaks.toml
-          GITLEAKS_ENABLE_COMMENTS: 'false'
-          GITLEAKS_ENABLE_UPLOAD_ARTIFACT: 'false'
+          GITLEAKS_VERSION: 8.28.0
+          GITLEAKS_SHA256: a65b5253807a68ac0cafa4414031fd740aeb55f54fb7e55f386acb52e6a840eb
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          curl -sSfL -o gitleaks.tgz "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
+          echo "${GITLEAKS_SHA256}  gitleaks.tgz" | sha256sum -c -
+          tar -xzf gitleaks.tgz gitleaks
+          # a pull request: only its own commits; a push: the whole history
+          if [ -n "$BASE" ]; then range=(--log-opts="${BASE}..HEAD"); else range=(); fi
+          ./gitleaks git --config .gitleaks.toml --redact --no-banner --exit-code 1 "${range[@]}" .
 
   test:
     name: Setup, unit tests, engine, e2e
