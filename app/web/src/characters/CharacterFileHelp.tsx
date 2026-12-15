@@ -25,9 +25,10 @@ export function CharacterFileHelp({ open = false }: { open?: boolean }) {
           <dt>File</dt>
           <dd>
             One <span className="mono">.glb</span> file (glTF 2.0 binary) with the mesh, the rig, the textures and the
-            animations inside. <span className="mono">.gltf</span>, <span className="mono">.fbx</span>,{' '}
-            <span className="mono">.obj</span> and <span className="mono">.blend</span> are not read: in Blender use File ›
-            Export › glTF 2.0, format glTF Binary (.glb). Click Add character or drop the file on the page.
+            animations inside, or an <span className="mono">.fbx</span> file (for example from Mixamo, with skin), which
+            is converted to .glb on upload. <span className="mono">.gltf</span>, <span className="mono">.obj</span> and{' '}
+            <span className="mono">.blend</span> are not read: in Blender use File › Export › glTF 2.0, format glTF Binary
+            (.glb). Click Add character or drop the file on the page.
           </dd>
         </div>
         {refused.length > 0 && (

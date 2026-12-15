@@ -35,6 +35,9 @@ export function sniffType(head: Buffer): UploadMime | null {
   }
   // glTF binary (.glb): the magic "glTF"; the rest is checked by parsing it (checkGlb)
   if (head.length >= 4 && ascii(head, 0, 4) === 'glTF') return 'model/gltf-binary';
+  // FBX: binary files start with "Kaydara FBX Binary", text files with a "; FBX" comment line
+  if (head.length >= 18 && ascii(head, 0, 18) === 'Kaydara FBX Binary') return 'model/fbx';
+  if (head.length >= 5 && ascii(head, 0, 5) === '; FBX') return 'model/fbx';
   // MP3: an ID3 tag, or an MPEG audio layer III frame header right away
   if (head.length >= 3 && ascii(head, 0, 3) === 'ID3') return 'audio/mpeg';
   if (head.length >= 2 && head[0] === 0xff && (head[1]! & 0xe6) === 0xe2) return 'audio/mpeg';

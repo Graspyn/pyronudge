@@ -5,6 +5,7 @@ import type { Composer } from '../compose';
 import type { Db } from '../db';
 import type { LibraryOptions } from '../library/config';
 import type { MotionAnalyser } from '../characters/analyse';
+import type { FbxConverter } from '../characters/fbx';
 import type { TurntableRenderer } from '../characters/turntable';
 import type { Catalogue } from '../models';
 import { effects, projects } from '../db/schema';
@@ -38,6 +39,8 @@ export type ToolDeps = {
   soundLibraryDir?: string | undefined;
   /** Measures the moves of uploaded characters (Godot, spec 50). Absent: they are measured once the engine is there. */
   motion?: MotionAnalyser | undefined;
+  /** Converts an uploaded .fbx character to .glb (Godot). Absent: FBX uploads are refused with a hint. */
+  fbx?: FbxConverter | undefined;
   /** renders a character's turntable picture (engine/tools/turntable.gd); missing: characters show without one */
   turntable?: TurntableRenderer | undefined;
   /** Texture conversion and flipbooks (Python). Absent in some tests. */

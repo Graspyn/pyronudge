@@ -7,6 +7,7 @@ import type { Keyring } from '../src/secrets';
 import { buildApp } from '../src/app';
 import type { AppInfoOptions } from '../src/app-info';
 import type { AgentOptions } from '../src/agent';
+import type { FbxConverter } from '../src/characters/fbx';
 import type { TurntableRenderer } from '../src/characters/turntable';
 import type { JudgeOptions } from '../src/judge';
 import type { LibraryOptions } from '../src/library';
@@ -61,6 +62,8 @@ export async function makeApp(
     /** Measures uploaded characters' moves (spec 50). */
     motion?: MotionAnalyser;
     turntable?: TurntableRenderer;
+    /** Converts .fbx characters to .glb. Default: none, so FBX uploads are refused with a hint. */
+    fbx?: FbxConverter;
     /** The judge (spec 60): embedder, renderer, admins, bench folder. */
     judge?: Partial<JudgeOptions>;
     /** The global library (shared textures and flipbooks): embedder, licence list, thresholds, clock. */
@@ -99,6 +102,7 @@ export async function makeApp(
     sound: opts.sound,
     motion: opts.motion,
     turntable: opts.turntable,
+    fbx: opts.fbx,
     bake3d: opts.bake3d,
     libraryFile: opts.library?.file ?? join(dir, 'no-library.json'),
     libraryTexDir: opts.library?.texDir ?? join(dir, 'tex'),

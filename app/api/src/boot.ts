@@ -14,6 +14,7 @@ import { createGodotSpaceMeter, createStandInSpaceMeter } from './agent/space';
 import { createGodotForge, createStandInForge } from './forge';
 import { createStandInClient, demoScript } from './agent/standin';
 import { createMotionAnalyser } from './characters/analyse';
+import { createFbxConverter } from './characters/fbx';
 import { createTurntableRenderer } from './characters/turntable';
 import { createComposer } from './compose';
 import { loadConfig, type Config } from './config';
@@ -88,6 +89,7 @@ export async function openDeps(cfg: Config = loadConfig()): Promise<{
     composer: createComposer({ ...cfg.compose, client: claude }),
     motion: createMotionAnalyser({ godotPath: cfg.compose.godotPath, engineDir: cfg.compose.engineDir }),
     turntable: createTurntableRenderer({ godotPath: cfg.compose.godotPath, engineDir: cfg.compose.engineDir }),
+    fbx: createFbxConverter({ godotPath: cfg.compose.godotPath, engineDir: cfg.compose.engineDir }),
     catalogue: generation.catalogue,
     generationLimitUsd: cfg.generation.limitUsdPerDay,
     pipeline: createPythonPipeline(cfg.pipeline),
