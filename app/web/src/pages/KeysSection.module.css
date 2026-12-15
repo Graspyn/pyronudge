@@ -1,0 +1,75 @@
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--u) * 3);
+}
+.row {
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius);
+  padding: calc(var(--u) * 3);
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--u) * 2);
+}
+.head {
+  display: flex;
+  align-items: baseline;
+  gap: calc(var(--u) * 3);
+  flex-wrap: wrap;
+}
+.state {
+  color: var(--text-2);
+}
+.row[data-set='true'] .state {
+  color: var(--good);
+}
+.what {
+  color: var(--text-2);
+}
+.note {
+  color: var(--warn);
+}
+.form,
+.actions {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 2);
+  flex-wrap: wrap;
+}
+.form input {
+  flex: 1 1 260px;
+  min-width: 0;
+}
+.token {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 2);
+  flex-wrap: wrap;
+  padding: calc(var(--u) * 2);
+  border: var(--hairline) solid var(--good-line);
+  border-radius: var(--radius);
+}
+.token code {
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+.good {
+  color: var(--good);
+}
+.bad {
+  color: var(--danger);
+}
+
+/* Ready-to-paste connect commands under a new MCP token */
+.connect {
+  flex-basis: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-2);
+}

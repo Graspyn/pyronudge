@@ -1,0 +1,16 @@
+{
+ "rounds": 5,
+ "score": 9.6,
+ "verdict": "at the bar",
+ "criteria": {
+  "shape": 10,
+  "palette": 7.9,
+  "timing": 9.5,
+  "density": 10,
+  "readability": 10,
+  "perf": 10
+ },
+ "eye": "below",
+ "note": "implosion reads, the pull does not: small chips, faint core, dotted dust ring",
+ "sheet": "before/semi_real_04-gravity-well.jpg"
+}

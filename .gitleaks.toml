@@ -1,0 +1,23 @@
+# The secrets scan of CI (spec 95a): gitleaks' own rules, and the stand-in values the tests use on purpose. Real keys
+# never belong in the repository: put them in Settings > Keys or in .env (which git ignores).
+title = "PyroNudge secrets scan"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Fake keys of the tests and stand-ins"
+regexes = [
+  '''fal-test-key-1234567890abcdWXYZ''',
+  '''sk-ant-test-0{16}LAST''',
+  '''e2e-fal-key-0123456789abcdefWXYZ''',
+  '''another-key-0{12}''',
+  '''shell-key-0{12}''',
+  '''images-test-token''',
+  '''studio-test-token''',
+  '''local-link-token''',
+  '''e2e-ai-token''',
+]
+paths = [
+  '''package-lock\.json''',
+]

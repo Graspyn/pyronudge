@@ -1,0 +1,566 @@
+{
+  "format": "fx-element-presets",
+  "version": 1,
+  "pack": "anime",
+  "about": "The anime look (spec 92a, docs/anime-look.md) per element: palette, look, motion and the layers that carry it. Every fragment is a layer an effect can take as it is (add it, then place it with offset, anchor and start_at).",
+  "rules": [
+    "Shapes are clean and elegant: crescents, petals, feathers, shards, glyph circles, thin arcs and star glints. One big readable silhouette, fine detail at the edges.",
+    "Volumes (mesh, blob3d, smoke) take cel: 2 or 3 hard tone steps between ramp_lo 0.42 and ramp_hi 0.82, a soft rim, a white-hot core. Only the core blooms: intensity 1.2 to 1.6 on cores, slashes, glints and glyph lines, 1 elsewhere.",
+    "Timing: quick anticipation, a crisp impact with 1 to 3 hold frames, then a slower, graceful dissipation (ribbons erode from the tail, glints and petals linger).",
+    "No speed lines, ink bursts or ink impact frames: that is the anime_manga pack.",
+    "Two views: slashes get cross 0.3 to 0.6 so they read edge-on (a helix of slash with a big curl takes cross 1), ground circles read from above and at three quarters.",
+    "Slashes are the swing: skip soft sheet trails on the weapon, they read as a veil. A slash centred on the fighter (offset at the fighter's chest, no anchor) with radius about the reach passes through the target.",
+    "A projectile layer's own start (not start_at) is when the shot leaves the hand: the stage syncs the release to it. Hit layers then use start_at release with the flight time as start.",
+    "Skip hitflash in the anime look: it redraws every part of the target (about 26 draw calls against a budget of 24); the hit star glint sells the hit.",
+    "Fire clouds: blob3d with cel, heat_from about 1 (higher turns the whole cloud white), small rise; the hot core follows the heat patches and cools into the element colour."
+  ],
+  "elements": [
+    {
+      "id": "fire",
+      "palette": "anime_fire",
+      "words": ["fire", "flame", "burn", "blaze", "ember", "inferno", "feuer", "flamme"],
+      "look": "Crimson shade, orange body, gold light and a white-hot core. Flames are clean tongues and petals of fire, not noise; embers are small diamonds that flicker out.",
+      "motion": "A fast flare (1 to 2 frames), a short hold, then the flame curls up and away; embers rise and blink out over half a second.",
+      "vocabulary": {
+        "slash": "white edge into orange, deep red inner edge, many streaks (licks of flame)",
+        "particles": "lib_anime_spark diamonds rising (embers), lib_shape_flare_toon licks",
+        "glints": "4-point gold glints, 2 or 3",
+        "volume": "blob3d or mesh sphere with cel for a fireball; smoke lib_sim_fire_body_toon with cel",
+        "circle": "lib_glyph_circle_a",
+        "avoid": "grey smoke, brown debris"
+      },
+      "fragments": [
+        {
+          "job": "flame slash",
+          "layer": {
+            "type": "slash",
+            "radius": 1.6,
+            "arc_deg": 160,
+            "width": 0.32,
+            "tilt_deg": 55,
+            "life": 0.42,
+            "intensity": 1.3,
+            "ramp_lo": 0.5,
+            "ramp_hi": 1.0,
+            "steps": 3,
+            "core": 0.3,
+            "rim": 0.08,
+            "streaks": 0.6,
+            "cross": 0.4
+          }
+        },
+        {
+          "job": "rising embers",
+          "layer": {
+            "type": "sparks",
+            "textures": ["lib_anime_spark"],
+            "cells": [4, 4],
+            "cell_rate": 14,
+            "orient": 1,
+            "count": 10,
+            "size": 0.14,
+            "stretch": 1,
+            "speed_min": 1.0,
+            "speed_max": 2.5,
+            "gravity": -1.0,
+            "drag": 2.0,
+            "cone_deg": 70,
+            "life_min": 0.5,
+            "life": 0.9,
+            "ramp_lo": 0.6,
+            "ramp_hi": 1.0,
+            "direction": [0, 1, 0],
+            "additive": true
+          }
+        },
+        {
+          "job": "fire body",
+          "layer": {
+            "type": "smoke",
+            "texture": "lib_sim_fire_body_toon",
+            "count": 5,
+            "size_from": 0.6,
+            "size_to": 1.4,
+            "puff_life": 0.7,
+            "life": 0.9,
+            "speed_min": 0.6,
+            "speed_max": 1.4,
+            "rise": 0.8,
+            "ramp_lo": 0.45,
+            "ramp_hi": 0.85,
+            "cel": {
+              "steps": 3,
+              "rim": 0.3,
+              "rim_glow": 0.4,
+              "core": 0.25,
+              "core_glow": 0.8,
+              "outline": 0.08
+            }
+          }
+        },
+        {
+          "job": "hit glints",
+          "layer": {
+            "type": "glint",
+            "count": 4,
+            "size": 0.7,
+            "radius": 0.6,
+            "life": 0.45,
+            "glint_life": 0.3,
+            "intensity": 1.5,
+            "points": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "palette": "anime_water",
+      "words": ["water", "wave", "tide", "splash", "aqua", "bubble", "wasser", "welle"],
+      "look": "Deep blue shade, clean azure body, pale cyan light, white foam core. Water is ribbons and droplets with clean edges and a bright rim, plus round bubbles.",
+      "motion": "Ribbons curl and flow (curl on the slash), splashes rise and fall with gravity, bubbles drift up slowly and pop.",
+      "vocabulary": {
+        "slash": "curled ribbon, few streaks, a soft cross band",
+        "particles": "lib_anime_droplet falling with gravity, lib_anime_bubble drifting up",
+        "glints": "few, small, white",
+        "volume": "lib_sim_splash_toon sprites; water layer for a pool",
+        "circle": "lib_glyph_circle_c",
+        "avoid": "hard sparks, ink"
+      },
+      "fragments": [
+        {
+          "job": "water ribbon",
+          "layer": {
+            "type": "slash",
+            "radius": 1.6,
+            "arc_deg": 200,
+            "width": 0.36,
+            "tilt_deg": 55,
+            "life": 0.42,
+            "intensity": 1.3,
+            "ramp_lo": 0.45,
+            "ramp_hi": 1.0,
+            "steps": 3,
+            "core": 0.3,
+            "rim": 0.08,
+            "streaks": 0.2,
+            "cross": 0.4,
+            "curl": 0.35
+          }
+        },
+        {
+          "job": "droplets",
+          "layer": {
+            "type": "sparks",
+            "textures": ["lib_anime_droplet"],
+            "cells": [4, 4],
+            "cell_rate": 0,
+            "orient": 1,
+            "count": 10,
+            "size": 0.18,
+            "stretch": 1,
+            "speed_min": 2.5,
+            "speed_max": 4.5,
+            "gravity": 7.0,
+            "drag": 2.0,
+            "cone_deg": 45,
+            "life_min": 0.5,
+            "life": 0.9,
+            "ramp_lo": 0.55,
+            "ramp_hi": 0.95
+          }
+        },
+        {
+          "job": "bubbles",
+          "layer": {
+            "type": "sparks",
+            "textures": ["lib_anime_bubble"],
+            "cells": [4, 4],
+            "cell_rate": 6,
+            "orient": 1,
+            "count": 6,
+            "size": 0.2,
+            "stretch": 1,
+            "speed_min": 0.3,
+            "speed_max": 0.9,
+            "gravity": -0.6,
+            "drag": 2.0,
+            "cone_deg": 60,
+            "life_min": 0.9,
+            "life": 1.4,
+            "ramp_lo": 0.55,
+            "ramp_hi": 0.95
+          }
+        }
+      ]
+    },
+    {
+      "id": "ice",
+      "palette": "anime_ice",
+      "words": ["ice", "frost", "freeze", "frozen", "snow", "cold", "crystal", "eis", "schnee"],
+      "look": "Cobalt shade, sky-blue body, pale cyan light and pure white. Hard faceted shards with a lit facet and a shade facet, six-point glints like snowflakes, a thin frost mist.",
+      "motion": "Shards snap out in 1 frame and hold; glints twinkle slowly; mist hangs and fades by shrinking.",
+      "vocabulary": {
+        "slash": "few streaks, high core, crisp",
+        "particles": "lib_anime_shard turning slowly",
+        "glints": "6-point, slow flicker",
+        "volume": "mesh glb lib_mesh_crystal_cluster or shape spike copies with cel",
+        "circle": "lib_glyph_circle_b",
+        "avoid": "warm colours, soft blobs"
+      },
+      "fragments": [
+        {
+          "job": "ice shards",
+          "layer": {
+            "type": "sparks",
+            "textures": ["lib_anime_shard"],
+            "cells": [4, 4],
+            "cell_rate": 4,
+            "orient": 1,
+            "count": 8,
+            "size": 0.3,
+            "stretch": 1,
+            "speed_min": 3.0,
+            "speed_max": 5.0,
+            "gravity": 4.0,
+            "drag": 2.0,
+            "cone_deg": 70,
+            "life_min": 0.5,
+            "life": 0.9,
+            "ramp_lo": 0.55,
+            "ramp_hi": 0.95
+          }
+        },
+        {
+          "job": "crystal spikes",
+          "layer": {
+            "type": "mesh",
+            "glb": "lib_mesh_crystal_cluster",
+            "size": [0.9, 1.1, 0.9],
+            "grow_from": 0.2,
+            "grow_to": 1.0,
+            "pop": 0.3,
+            "life": 1.0,
+            "fade_out": 0.2,
+            "ramp_lo": 0.45,
+            "ramp_hi": 0.85,
+            "material": {
+              "cel": {
+                "steps": 3,
+                "rim": 0.4,
+                "rim_glow": 0.4,
+                "core": 0.25,
+                "core_glow": 0.8,
+                "outline": 0.08
+              }
+            }
+          }
+        },
+        {
+          "job": "snow glints",
+          "layer": {
+            "type": "glint",
+            "count": 5,
+            "size": 0.7,
+            "radius": 0.6,
+            "life": 0.45,
+            "glint_life": 0.3,
+            "intensity": 1.5,
+            "points": 6,
+            "secondary": 0.0,
+            "flicker": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "lightning",
+      "palette": "anime_lightning",
+      "words": ["lightning", "thunder", "electric", "volt", "spark", "storm", "blitz", "donner"],
+      "look": "Deep indigo shade, violet body, lilac light and a white core. Sharp angular arcs, square sparks, hard 4-point glints that flicker fast.",
+      "motion": "Strikes in 1 frame, 2 or 3 hold frames that flicker, then gone in 0.1 s; sparks scatter fast and stop hard.",
+      "vocabulary": {
+        "slash": "thin (width 0.2), no streaks, flicker by a short life",
+        "particles": "lib_anime_spark squares, fast, no tumble",
+        "glints": "4-point, flicker 24",
+        "volume": "lightning2 bolts with the violet palette",
+        "circle": "lib_glyph_circle_b",
+        "avoid": "soft smoke, slow fades"
+      },
+      "fragments": [
+        {
+          "job": "bolt",
+          "layer": {
+            "type": "lightning2",
+            "life": 0.3
+          }
+        },
+        {
+          "job": "square sparks",
+          "layer": {
+            "type": "sparks",
+            "textures": ["lib_anime_spark"],
+            "cells": [4, 4],
+            "cell_rate": 0,
+            "orient": 1,
+            "count": 12,
+            "size": 0.12,
+            "stretch": 1,
+            "speed_min": 4,
+            "speed_max": 8,
+            "gravity": 0,
+            "drag": 5,
+            "cone_deg": 180,
+            "life_min": 0.2,
+            "life": 0.4,
+            "ramp_lo": 0.7,
+            "ramp_hi": 1.0,
+            "additive": true
+          }
+        },
+        {
+          "job": "flicker glints",
+          "layer": {
+            "type": "glint",
+            "count": 5,
+            "size": 0.7,
+            "radius": 0.6,
+            "life": 0.45,
+            "glint_life": 0.18,
+            "intensity": 1.5,
+            "points": 4,
+            "flicker": 24,
+            "flicker_amount": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "id": "wind",
+      "palette": "anime_wind",
+      "words": ["wind", "air", "gust", "tornado", "cyclone", "whirl", "breeze", "sturm", "wirbel"],
+      "look": "Deep teal shade, jade body, mint light, white core. Swirling crescents in flurries, drifting leaves and feathers, thin curved streaks.",
+      "motion": "Arcs whip round in a flurry (count 3, count_yaw 120), leaves tumble on curves, everything eases out slowly.",
+      "vocabulary": {
+        "slash": "flurry of 3 thin arcs with curl, streaks 0.5",
+        "particles": "lib_anime_leaf and lib_anime_feather tumbling on a vortex",
+        "glints": "few",
+        "volume": "mesh tornado with cel",
+        "circle": "none or lib_glyph_circle_c",
+        "avoid": "heavy smoke, sparks"
+      },
+      "fragments": [
+        {
+          "job": "wind flurry",
+          "layer": {
+            "type": "slash",
+            "radius": 1.6,
+            "arc_deg": 200,
+            "width": 0.2,
+            "tilt_deg": 15,
+            "life": 0.42,
+            "intensity": 1.3,
+            "ramp_lo": 0.45,
+            "ramp_hi": 1.0,
+            "steps": 3,
+            "core": 0.3,
+            "rim": 0.08,
+            "streaks": 0.45,
+            "cross": 0.4,
+            "count": 3,
+            "count_yaw": 120,
+            "count_delay": 0.05,
+            "count_roll": 12,
+            "curl": 0.4
+          }
+        },
+        {
+          "job": "tumbling leaves",
+          "layer": {
+            "type": "sparks",
+            "textures": ["lib_anime_leaf"],
+            "cells": [4, 4],
+            "cell_rate": 12,
+            "orient": 1,
+            "count": 8,
+            "size": 0.24,
+            "stretch": 1,
+            "speed_min": 1.5,
+            "speed_max": 3.0,
+            "gravity": 0.3,
+            "drag": 2.0,
+            "cone_deg": 90,
+            "life_min": 0.8,
+            "life": 1.2,
+            "ramp_lo": 0.55,
+            "ramp_hi": 0.95,
+            "vortex": 3.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "earth",
+      "palette": "anime_earth",
+      "words": ["earth", "rock", "stone", "ground", "quake", "sand", "boulder", "erde", "fels", "stein"],
+      "look": "Umber shade, amber body, golden light and a cream core. Chunky faceted shards and spikes in hard tone steps, gold dust in cel puffs, a glyph on the ground.",
+      "motion": "Heavy: a 0.15 s windup, a hard stop with 2 or 3 hold frames, rocks fall and bounce once, dust rolls out and shrinks.",
+      "vocabulary": {
+        "slash": "wide (0.4), few streaks, low arc",
+        "particles": "lib_anime_shard as rock chips with gravity and a bounce",
+        "glints": "gold, 2",
+        "volume": "mesh spike copies (a ring of spikes) with cel; smoke lib_sim_dust_toon with cel",
+        "circle": "lib_glyph_circle_a",
+        "avoid": "grey dust, many small bits"
+      },
+      "fragments": [
+        {
+          "job": "ground spikes",
+          "layer": {
+            "type": "mesh",
+            "shape": "spike",
+            "copies": 7,
+            "copy_radius": 1.6,
+            "copy_jitter": 0.4,
+            "piece_size": [0.3, 0.9, 0.3],
+            "stretch_from": [1, 0.05, 1],
+            "stretch_to": [1, 1, 1],
+            "stretch_ease": 4,
+            "life": 1.0,
+            "fade_out": 0.25,
+            "ramp_lo": 0.45,
+            "ramp_hi": 0.85,
+            "material": {
+              "cel": {
+                "steps": 3,
+                "rim": 0.3,
+                "rim_glow": 0.4,
+                "core": 0.25,
+                "core_glow": 0.8,
+                "outline": 0.08
+              }
+            }
+          }
+        },
+        {
+          "job": "rock chips",
+          "layer": {
+            "type": "sparks",
+            "textures": ["lib_anime_shard"],
+            "cells": [4, 4],
+            "cell_rate": 8,
+            "orient": 1,
+            "count": 8,
+            "size": 0.26,
+            "stretch": 1,
+            "speed_min": 4,
+            "speed_max": 6,
+            "gravity": 12,
+            "drag": 2.0,
+            "cone_deg": 50,
+            "life_min": 0.5,
+            "life": 0.9,
+            "ramp_lo": 0.45,
+            "ramp_hi": 0.85,
+            "bounce": 0.35
+          }
+        },
+        {
+          "job": "dust puffs",
+          "layer": {
+            "type": "smoke",
+            "texture": "lib_sim_dust_toon",
+            "emit": "ring",
+            "radius": 1.0,
+            "outward": 2.0,
+            "count": 6,
+            "size_from": 0.6,
+            "size_to": 1.3,
+            "puff_life": 0.8,
+            "life": 1.0,
+            "ramp_lo": 0.35,
+            "ramp_hi": 0.75,
+            "cel": {
+              "steps": 3,
+              "rim": 0.3,
+              "rim_glow": 0.4,
+              "core": 0.0,
+              "core_glow": 0.8,
+              "outline": 0.08
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "nature",
+      "palette": "anime_nature",
+      "words": ["nature", "leaf", "leaves", "vine", "bloom", "flower", "petal", "heal", "natur", "blatt", "blume"],
+      "look": "Forest shade, leaf green body, lime-gold light and a warm white core. Blossom petals drifting, leaves, soft round glints and a petal circle on the ground.",
+      "motion": "Gentle: petals drift down and sideways for a second or more, the circle draws in slowly, light pulses once.",
+      "vocabulary": {
+        "slash": "soft, curled, few streaks",
+        "particles": "lib_anime_petal drifting with low gravity, lib_anime_leaf",
+        "glints": "6-point with a big core, slow",
+        "volume": "none or a soft cel dome",
+        "circle": "lib_glyph_circle_c",
+        "avoid": "sharp sparks, dark smoke"
+      },
+      "fragments": [
+        {
+          "job": "petal drift",
+          "layer": {
+            "type": "sparks",
+            "textures": ["lib_anime_petal"],
+            "cells": [4, 4],
+            "cell_rate": 10,
+            "orient": 1,
+            "count": 10,
+            "size": 0.2,
+            "stretch": 1,
+            "speed_min": 0.8,
+            "speed_max": 2.0,
+            "gravity": 0.6,
+            "drag": 1.2,
+            "cone_deg": 80,
+            "life_min": 1.0,
+            "life": 1.6,
+            "ramp_lo": 0.55,
+            "ramp_hi": 0.95,
+            "turbulence": 1.0
+          }
+        },
+        {
+          "job": "petal circle",
+          "layer": {
+            "type": "glyph",
+            "texture": "lib_glyph_circle_c",
+            "radius": 1.6,
+            "life": 1.4,
+            "draw_in": 0.3,
+            "fade_out": 0.35,
+            "spin": 25,
+            "intensity": 1.3,
+            "backing": 0.35
+          }
+        },
+        {
+          "job": "soft glints",
+          "layer": {
+            "type": "glint",
+            "count": 4,
+            "size": 0.7,
+            "radius": 0.6,
+            "life": 0.45,
+            "glint_life": 0.3,
+            "intensity": 1.5,
+            "points": 6,
+            "secondary": 0.4,
+            "core": 0.35,
+            "flicker": 4
+          }
+        }
+      ]
+    }
+  ]
+}

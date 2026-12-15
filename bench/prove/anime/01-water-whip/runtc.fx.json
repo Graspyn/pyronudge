@@ -1,0 +1,495 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "anime__beam",
+ "name": "Water whip",
+ "style_pack": "anime",
+ "target": "mobile",
+ "class": "medium",
+ "role": "shot",
+ "palette": "anime_water",
+ "seed": 7,
+ "scale": 1.2,
+ "tier": 2,
+ "length": 2.4,
+ "impact": 0.7,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [
+  "beam",
+  "anime",
+  "water"
+ ],
+ "stage": {
+  "ground": "calm",
+  "target": {
+   "motions": [
+    {
+     "end": 1.75,
+     "rate": 0.1,
+     "type": "freeze",
+     "start": 1
+    },
+    {
+     "end": 1.7,
+     "type": "shake",
+     "start": 0.95,
+     "amount": 0.025
+    }
+   ],
+   "animation": "hit_heavy",
+   "character": "default:target"
+  },
+  "backdrop": "calm",
+  "performer": {
+   "animation": "cast",
+   "character": "default:fighter"
+  }
+ },
+ "sounds": [
+  {
+   "bus": "ambience",
+   "gain": -2.8,
+   "asset": "lib:drips",
+   "start": 0.8
+  },
+  {
+   "bus": "impact",
+   "gain": -4.5,
+   "asset": "lib:boom",
+   "start": 0.8
+  },
+  {
+   "bus": "ambience",
+   "gain": -2.2,
+   "asset": "lib:bubbles",
+   "start": 0.85
+  },
+  {
+   "bus": "ambience",
+   "gain": -4.2,
+   "asset": "lib:drips",
+   "pitch": -0.21,
+   "start": 1.7
+  }
+ ],
+ "finish": true,
+ "layers": [
+  {
+   "type": "sprite",
+   "textures": [
+    "lib_cel_water_ribbon"
+   ],
+   "grid": [
+    6,
+    6
+   ],
+   "frames": 36,
+   "offset": [
+    0.2,
+    0,
+    0
+   ],
+   "size_from": 0.9,
+   "size_to": 1.2,
+   "fade_out": 0.25,
+   "random_spin": false,
+   "spin_speed": 6,
+   "fb_rate": 0,
+   "start": -0.38,
+   "life": 0.45,
+   "ramp_lo": 0.25,
+   "ramp_hi": 1,
+   "anchor": "hand_r",
+   "anchor_follow": "continuous",
+   "start_at": "release"
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "lib_cel_splash"
+   ],
+   "grid": [
+    6,
+    6
+   ],
+   "frames": 36,
+   "offset": [
+    0,
+    0.6,
+    0
+   ],
+   "size_from": 1.3,
+   "size_to": 1.9,
+   "size_ease": 3,
+   "fade_out": 0.15,
+   "random_spin": false,
+   "fb_rate": 22,
+   "start": 0.1,
+   "life": 0.8,
+   "ramp_lo": 0.25,
+   "ramp_hi": 1,
+   "toon": true,
+   "outline": 0.5,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_anime_droplet"
+   ],
+   "orient": 1,
+   "count": 26,
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "origin_radius": 0.2,
+   "direction": [
+    1,
+    0.5,
+    0
+   ],
+   "cone_deg": 60,
+   "speed_min": 3,
+   "speed_max": 7,
+   "gravity": 10,
+   "drag": 1.2,
+   "life_min": 0.4,
+   "size": 0.3,
+   "size_jitter": 0.5,
+   "stretch": 1,
+   "spin_speed": 0,
+   "delay_jitter": 0.6,
+   "heat_min": 0.6,
+   "heat_max": 0.95,
+   "cells": [
+    4,
+    4
+   ],
+   "cell_rate": 10,
+   "start": 0.1,
+   "life": 0.9,
+   "anchor": "target:chest",
+   "start_at": "release"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_anime_bubble"
+   ],
+   "orient": 1,
+   "count": 10,
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "origin_radius": 0.35,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 80,
+   "speed_min": 0.4,
+   "speed_max": 1.2,
+   "gravity": -0.6,
+   "drag": 1.5,
+   "life_min": 0.6,
+   "size": 0.27,
+   "stretch": 1,
+   "spin_speed": 0,
+   "heat_min": 0.7,
+   "heat_max": 1,
+   "cells": [
+    4,
+    4
+   ],
+   "cell_rate": 10,
+   "turbulence": 0.8,
+   "start": 0.15,
+   "life": 1,
+   "anchor": "target:chest",
+   "start_at": "release"
+  },
+  {
+   "type": "impact_frame",
+   "style": "none",
+   "hitstop": 0.05,
+   "start": 0.1,
+   "life": 0.1,
+   "start_at": "release"
+  },
+  {
+   "type": "shake",
+   "amplitude": 0.06,
+   "start": 0.1,
+   "life": 0.25,
+   "start_at": "release"
+  },
+  {
+   "type": "light",
+   "offset": [
+    0,
+    0.2,
+    0.4
+   ],
+   "energy": 3,
+   "light_range": 2.4,
+   "color_at": 0.6,
+   "pop": 0.03,
+   "hold": 0.5,
+   "decay": 0.5,
+   "follow": true,
+   "start": 0.1,
+   "life": 0.9,
+   "anchor": "target:chest",
+   "start_at": "release"
+  },
+  {
+   "type": "grade",
+   "lift": [
+    0,
+    0,
+    0.01
+   ],
+   "gamma": [
+    1,
+    1,
+    1
+   ],
+   "gain": [
+    1.03,
+    1,
+    0.99
+   ],
+   "saturation": 1.12,
+   "contrast": 1.05,
+   "amount": 1,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "start": 0,
+   "life": 2.3
+  },
+  {
+   "type": "sweep",
+   "curves": [
+    {
+     "to": "target:chest",
+     "arc": 0.75,
+     "from": "hand_r",
+     "mods": [
+      {
+       "in": 0.22,
+       "ease": 2.4,
+       "type": "grow"
+      },
+      {
+       "type": "lash",
+       "decay": 6,
+       "times": [
+        0.25
+       ],
+       "amount": 0.35
+      },
+      {
+       "to": "tip",
+       "out": 0.3,
+       "ease": 1,
+       "type": "retract"
+      }
+     ],
+     "side": 0.5,
+     "source": "path",
+     "s_curve": 0.25
+    }
+   ],
+   "sides": 12,
+   "width": 0.13,
+   "tip": 0.07,
+   "taper": 0.8,
+   "width_keys": [
+    [
+     0,
+     0.6
+    ],
+    [
+     0.5,
+     1
+    ],
+    [
+     0.85,
+     1.35
+    ],
+    [
+     1,
+     0.5
+    ]
+   ],
+   "pulse": 0.25,
+   "pulse_freq": 5,
+   "pulse_speed": 3,
+   "specular": 0.8,
+   "rim": 0.6,
+   "material": {
+    "base": {
+     "tex": "lib_noise_streaks",
+     "scale": [
+      4,
+      1
+     ],
+     "scroll": [
+      -3,
+      0
+     ],
+     "r_alpha": 0
+    }
+   },
+   "start": 0.5,
+   "life": 0.85,
+   "ramp_lo": 0.42,
+   "ramp_hi": 0.95,
+   "toon": true,
+   "outline": 0.1,
+   "id": "whip"
+  },
+  {
+   "type": "sweep",
+   "curves": [
+    {
+     "to": {
+      "anchor": "target:chest",
+      "offset": [
+       0,
+       0.15,
+       0
+      ]
+     },
+     "from": {
+      "anchor": "target:hips",
+      "offset": [
+       0,
+       -0.35,
+       0
+      ]
+     },
+     "mods": [
+      {
+       "in": 0.28,
+       "ease": 2,
+       "type": "grow"
+      },
+      {
+       "to": "tip",
+       "out": 0.3,
+       "type": "retract"
+      }
+     ],
+     "spin": 120,
+     "turns": 2.4,
+     "radius": 0.46,
+     "source": "helix",
+     "radius_to": 0.4
+    }
+   ],
+   "sides": 12,
+   "width": 0.1,
+   "tip": 0.05,
+   "taper": 0.8,
+   "pulse": 0.25,
+   "pulse_freq": 5,
+   "pulse_speed": 3,
+   "specular": 0.8,
+   "rim": 0.6,
+   "material": {
+    "base": {
+     "tex": "lib_noise_streaks",
+     "scale": [
+      4,
+      1
+     ],
+     "scroll": [
+      -3,
+      0
+     ],
+     "r_alpha": 0
+    }
+   },
+   "start": 0.72,
+   "life": 1.15,
+   "ramp_lo": 0.42,
+   "ramp_hi": 0.95,
+   "toon": true,
+   "outline": 0.1,
+   "id": "coil"
+  },
+  {
+   "type": "slash",
+   "radius": 0.95,
+   "arc_deg": 210,
+   "width": 0.3,
+   "curl": 0.35,
+   "cross": 0.5,
+   "tilt_deg": 60,
+   "roll_deg": 20,
+   "sweep_in": 0.12,
+   "hold": 0.15,
+   "streaks": 0.2,
+   "start": 0.7,
+   "life": 0.4,
+   "ramp_lo": 0.45,
+   "intensity": 1.3,
+   "anchor": "target:chest"
+  },
+  {
+   "type": "glint",
+   "count": 3,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "radius": 0.35,
+   "size": 0.8,
+   "glint_life": 0.25,
+   "start": 0.7,
+   "life": 0.35,
+   "intensity": 1.5,
+   "on_top": true,
+   "anchor": "target:chest"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_anime_droplet"
+   ],
+   "orient": 1,
+   "count": 22,
+   "origin_radius": 0.45,
+   "cone_deg": 170,
+   "speed_min": 2,
+   "speed_max": 4.5,
+   "gravity": 9,
+   "drag": 1.5,
+   "life_min": 0.4,
+   "size": 0.24,
+   "stretch": 1,
+   "heat_min": 0.6,
+   "heat_max": 0.95,
+   "cells": [
+    4,
+    4
+   ],
+   "cell_rate": 10,
+   "start": 1.7,
+   "life": 0.7,
+   "anchor": "target:chest"
+  }
+ ]
+}

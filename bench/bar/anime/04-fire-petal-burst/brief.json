@@ -1,0 +1,10 @@
+{
+ "brief": "Fire bursts up under the target in a ring of flame petals",
+ "look": "anime",
+ "changes": [
+  "Palette: the anime fire palette (crimson shade, orange body, gold light, white-hot core) in place of the stock fire ramp.",
+  "Shape: the flame sprites in the ring are now petals, as the brief asks; fewer ember sparks to stay inside the medium budget (104 % before)."
+ ],
+ "verdict": "even",
+ "note": "Already at the bar; petals instead of flame cards and the anime fire palette. The bar score moved 0.3 down on a shorter-looking fade, within what one render varies."
+}

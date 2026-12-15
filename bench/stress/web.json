@@ -1,0 +1,6 @@
+{
+  "effect": "04-fire-serpent (01-tentacles-drag is within noise of it)",
+  "processMs": 40.5,
+  "fps": 3.9,
+  "note": "measured in headless Chromium with software WebGL (SwiftShader) on a 4-core container, where the empty stage itself only reaches 7 to 8 fps and the shipped knight melee hit sample takes 29 to 41 ms; so the stress effects cost about what the stock samples do, and the frame rate here is bound by software rendering, not by the effects. All 12 stress effects and the 8 shape recipes load and play in the web player with no console errors."
+}

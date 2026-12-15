@@ -1,0 +1,403 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "hero_game_minicube_jabs__team_red__w1_p2_magic__1",
+  "name": "hero__game_minicube_jabs__team_red",
+  "style_pack": "stylized-mobile",
+  "target": "mobile",
+  "class": "light",
+  "palette": "team_red",
+  "seed": 1,
+  "scale": 1.0,
+  "tier": 2,
+  "length": 1.0,
+  "impact": 0.4,
+  "focus": [
+    0.0,
+    0.949999988079071,
+    0.349999994039536
+  ],
+  "tags": [
+    "hero_game_minicube_jabs",
+    "team_red",
+    "w1",
+    "p2",
+    "magic",
+    "jabs",
+    "class_light"
+  ],
+  "layers": [
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "offset": [
+        -0.300000011920929,
+        1.04999995231628,
+        0.349999994039536
+      ],
+      "size_from": 0.4365,
+      "size_to": 0.60625,
+      "size_ease": 5.0,
+      "fade_out": 0.7,
+      "random_spin": false,
+      "start": 0.12,
+      "life": 0.09,
+      "additive": true,
+      "ramp_lo": 0.8,
+      "on_top": true,
+      "priority": 1
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "offset": [
+        -0.300000011920929,
+        1.04999995231628,
+        0.349999994039536
+      ],
+      "size_from": 0.666875,
+      "size_to": 1.030625,
+      "size_ease": 5.0,
+      "fade_out": 0.6,
+      "random_spin": false,
+      "start": 0.12,
+      "life": 0.14,
+      "ramp_lo": 0.6,
+      "ramp_hi": 0.9,
+      "opacity": 0.85,
+      "on_top": true
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "impact0",
+        "impact1",
+        "impact2",
+        "impact3"
+      ],
+      "offset": [
+        -0.300000011920929,
+        1.04999995231628,
+        0.349999994039536
+      ],
+      "size_from": 0.35,
+      "size_to": 1.7,
+      "pop": 0.35,
+      "start": 0.12,
+      "life": 0.16,
+      "ramp_lo": 0.59,
+      "ramp_hi": 0.92,
+      "on_top": true
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "spark_ck"
+      ],
+      "count": 5,
+      "origin": [
+        -0.300000011920929,
+        1.04999995231628,
+        0.349999994039536
+      ],
+      "direction": [
+        0.0,
+        0.400000005960464,
+        1.0
+      ],
+      "speed_min": 2.025,
+      "speed_max": 4.5,
+      "gravity": 11.0,
+      "drag": 2.2,
+      "bounce": 0.3,
+      "life_min": 0.22,
+      "size": 0.2,
+      "stretch": 2.4,
+      "heat_min": 0.55,
+      "start": 0.12,
+      "life": 0.659912,
+      "additive": true,
+      "ramp_lo": 0.3,
+      "brightness": 1.1,
+      "on_top": true
+    },
+    {
+      "type": "hitflash",
+      "strength": 0.35,
+      "start": 0.12,
+      "life": 0.08
+    },
+    {
+      "type": "shake",
+      "amplitude": 0.03,
+      "start": 0.12,
+      "life": 0.1
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "offset": [
+        0.300000011920929,
+        0.899999976158142,
+        0.400000005960464
+      ],
+      "size_from": 0.4365,
+      "size_to": 0.60625,
+      "size_ease": 5.0,
+      "fade_out": 0.7,
+      "random_spin": false,
+      "start": 0.26,
+      "life": 0.09,
+      "additive": true,
+      "ramp_lo": 0.8,
+      "on_top": true,
+      "priority": 1
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "offset": [
+        0.300000011920929,
+        0.899999976158142,
+        0.400000005960464
+      ],
+      "size_from": 0.666875,
+      "size_to": 1.030625,
+      "size_ease": 5.0,
+      "fade_out": 0.6,
+      "random_spin": false,
+      "start": 0.26,
+      "life": 0.14,
+      "ramp_lo": 0.6,
+      "ramp_hi": 0.9,
+      "opacity": 0.85,
+      "on_top": true
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "impact0",
+        "impact1",
+        "impact2",
+        "impact3"
+      ],
+      "offset": [
+        0.300000011920929,
+        0.899999976158142,
+        0.400000005960464
+      ],
+      "size_from": 0.35,
+      "size_to": 1.7,
+      "pop": 0.35,
+      "start": 0.26,
+      "life": 0.16,
+      "ramp_lo": 0.59,
+      "ramp_hi": 0.92,
+      "on_top": true
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "spark_ck"
+      ],
+      "count": 6,
+      "origin": [
+        0.300000011920929,
+        0.899999976158142,
+        0.400000005960464
+      ],
+      "direction": [
+        0.0,
+        0.400000005960464,
+        1.0
+      ],
+      "speed_min": 2.025,
+      "speed_max": 4.5,
+      "gravity": 11.0,
+      "drag": 2.2,
+      "bounce": 0.3,
+      "life_min": 0.22,
+      "size": 0.2,
+      "stretch": 2.4,
+      "heat_min": 0.55,
+      "start": 0.26,
+      "life": 0.683882,
+      "additive": true,
+      "ramp_lo": 0.3,
+      "brightness": 1.1,
+      "on_top": true
+    },
+    {
+      "type": "hitflash",
+      "strength": 0.35,
+      "start": 0.26,
+      "life": 0.08
+    },
+    {
+      "type": "shake",
+      "amplitude": 0.05,
+      "start": 0.26,
+      "life": 0.1
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "offset": [
+        0.0,
+        1.10000002384186,
+        0.430000007152557
+      ],
+      "size_from": 0.4365,
+      "size_to": 0.60625,
+      "size_ease": 5.0,
+      "fade_out": 0.7,
+      "random_spin": false,
+      "start": 0.4,
+      "life": 0.09,
+      "additive": true,
+      "ramp_lo": 0.8,
+      "on_top": true,
+      "priority": 1
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "offset": [
+        0.0,
+        1.10000002384186,
+        0.430000007152557
+      ],
+      "size_from": 0.666875,
+      "size_to": 1.030625,
+      "size_ease": 5.0,
+      "fade_out": 0.6,
+      "random_spin": false,
+      "start": 0.4,
+      "life": 0.14,
+      "ramp_lo": 0.6,
+      "ramp_hi": 0.9,
+      "opacity": 0.85,
+      "on_top": true
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "impact0",
+        "impact1",
+        "impact2",
+        "impact3"
+      ],
+      "offset": [
+        0.0,
+        1.10000002384186,
+        0.430000007152557
+      ],
+      "size_from": 0.5,
+      "size_to": 1.7,
+      "pop": 0.35,
+      "start": 0.4,
+      "life": 0.16,
+      "ramp_lo": 0.59,
+      "ramp_hi": 0.92,
+      "on_top": true
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "spark_ck"
+      ],
+      "count": 7,
+      "origin": [
+        0.0,
+        1.10000002384186,
+        0.430000007152557
+      ],
+      "direction": [
+        0.0,
+        0.400000005960464,
+        1.0
+      ],
+      "speed_min": 2.025,
+      "speed_max": 4.5,
+      "gravity": 11.0,
+      "drag": 2.2,
+      "bounce": 0.3,
+      "life_min": 0.22,
+      "size": 0.2,
+      "stretch": 2.4,
+      "heat_min": 0.55,
+      "start": 0.4,
+      "life": 0.713419,
+      "additive": true,
+      "ramp_lo": 0.3,
+      "brightness": 1.1,
+      "on_top": true
+    },
+    {
+      "type": "hitflash",
+      "strength": 0.5,
+      "start": 0.4,
+      "life": 0.08
+    },
+    {
+      "type": "shake",
+      "amplitude": 0.07,
+      "start": 0.4,
+      "life": 0.1
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "shock_ck"
+      ],
+      "mode": 1,
+      "offset": [
+        0.0,
+        0.0,
+        0.349999994039536
+      ],
+      "size_from": 0.24,
+      "size_to": 1.552,
+      "size_ease": 3.0,
+      "fade_out": 0.75,
+      "noise_scale": 2.0,
+      "start": 0.4,
+      "life": 0.28,
+      "ramp_lo": 0.36,
+      "opacity": 0.7
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "darken"
+      ],
+      "mode": 1,
+      "offset": [
+        0.0,
+        0.0020000000949949,
+        0.349999994039536
+      ],
+      "size_from": 1.2416,
+      "size_to": 1.7072,
+      "size_ease": 5.0,
+      "fade_in": 0.04,
+      "random_spin": false,
+      "start": 0.4,
+      "life": 0.45,
+      "opacity": 0.55,
+      "priority": -2
+    }
+  ]
+}

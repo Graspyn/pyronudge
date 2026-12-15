@@ -1,0 +1,8 @@
+{
+  "brief": "Goo erupts under the target, then pulls back into a ball",
+  "verdict": "pass",
+  "note": "Goo bursts up under the target in merging blobs, splashes outward, then pulls back into one ball and drops the target. The metaballs merge and split as one surface.",
+  "weak": [
+    "The blobs fly a little far and land near the caster; a smaller cone would keep it tidy."
+  ]
+}

@@ -1,0 +1,49 @@
+name: Bug report
+description: Something does not work as it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what you saw instead. A screenshot or a short clip helps a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the studio
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Output of npm run doctor
+      description: It shows versions and what is set up; it never prints your keys.
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: ai
+    attributes:
+      label: How do you drive the AI?
+      options:
+        - MCP with my own Claude
+        - My own API key
+        - Neither (manual editing only)
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: Windows 11, macOS 15, Ubuntu 24.04, ...
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: The terminal output of npm run dev around the error. Remove anything private first.
+      render: text

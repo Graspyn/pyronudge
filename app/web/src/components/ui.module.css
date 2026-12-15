@@ -1,0 +1,214 @@
+/* Shared controls. Flat, 1 px lines, 3 px corners; the accent is for the one main action and the selection. */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--u) * 1.5);
+  min-height: var(--control-h);
+  padding: 0 calc(var(--u) * 3);
+  border: var(--hairline) solid var(--line-strong);
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.button:hover {
+  background: var(--raised);
+}
+.button:disabled {
+  color: var(--text-off);
+  cursor: default;
+  background: transparent;
+}
+
+.primary {
+  composes: button;
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+}
+.primary:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+.primary:disabled,
+.primary:disabled:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+  opacity: 0.4;
+}
+
+.danger {
+  composes: button;
+  color: var(--danger);
+}
+
+.iconButton {
+  composes: button;
+  padding: 0;
+  width: var(--control-h);
+  justify-content: center;
+  border-color: transparent;
+  color: var(--text-2);
+}
+.iconButton:hover,
+.iconButton[aria-expanded='true'] {
+  color: var(--text);
+  border-color: var(--line-strong);
+  background: var(--raised);
+}
+
+.input {
+  width: 100%;
+  min-height: 32px;
+  padding: 0 calc(var(--u) * 2);
+  background: var(--bg);
+  border: var(--hairline) solid var(--line-strong);
+  border-radius: var(--radius);
+}
+.input:focus-visible {
+  outline-offset: 0;
+}
+
+.label {
+  font-size: var(--size-label);
+  color: var(--text-2);
+}
+
+.capsLabel {
+  font-size: var(--size-label);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-2);
+}
+
+.badge {
+  font-family: var(--font-mono);
+  font-size: var(--size-label);
+  color: var(--text-2);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius);
+  padding: 0 calc(var(--u) * 1.5);
+  line-height: 18px;
+  display: inline-block;
+}
+
+.error {
+  border: var(--hairline) solid #6b3a33;
+  background: #241816;
+  color: #f0b4aa;
+  border-radius: var(--radius);
+  padding: calc(var(--u) * 2) calc(var(--u) * 3);
+}
+.error ul {
+  margin: var(--u) 0 0;
+  padding-left: calc(var(--u) * 4);
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 2);
+  min-height: 48px;
+  padding: calc(var(--u) * 2) calc(var(--u) * 4);
+  border-bottom: var(--hairline) solid var(--line);
+  background: var(--panel);
+}
+.spacer {
+  flex: 1 1 auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.table th {
+  text-align: left;
+  font-weight: 400;
+  font-size: var(--size-label);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-2);
+  padding: calc(var(--u) * 2) calc(var(--u) * 4);
+  border-bottom: var(--hairline) solid var(--line);
+  white-space: nowrap;
+}
+.table td {
+  padding: 0 calc(var(--u) * 4);
+  height: 36px;
+  border-bottom: var(--hairline) solid var(--line);
+  white-space: nowrap;
+}
+.table tbody tr:hover {
+  background: var(--panel);
+}
+.table .num {
+  text-align: right;
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+.table th.num {
+  font-family: var(--font-sans);
+  font-size: var(--size-label);
+}
+.table .muted {
+  color: var(--text-2);
+}
+.table .grow {
+  width: 100%;
+}
+.rowLink {
+  display: inline-block;
+  max-width: 560px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  vertical-align: middle;
+}
+.rowLink:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--text-off);
+}
+
+.empty {
+  padding: calc(var(--u) * 10) calc(var(--u) * 4);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: calc(var(--u) * 3);
+  color: var(--text-2);
+}
+
+.segmented {
+  display: inline-flex;
+  border: var(--hairline) solid var(--line-strong);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.segmented button {
+  border: 0;
+  border-left: var(--hairline) solid var(--line-strong);
+  background: transparent;
+  color: var(--text-2);
+  min-height: calc(var(--control-h) - 2px);
+  padding: 0 calc(var(--u) * 2.5);
+  cursor: pointer;
+}
+.segmented button:first-child {
+  border-left: 0;
+}
+.segmented button:hover {
+  color: var(--text);
+}
+.segmented button[aria-pressed='true'] {
+  background: var(--raised);
+  color: var(--text);
+}
+.segmented button:focus-visible {
+  outline-offset: -2px;
+}

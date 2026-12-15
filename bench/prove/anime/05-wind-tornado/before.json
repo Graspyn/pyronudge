@@ -1,0 +1,16 @@
+{
+ "rounds": 5,
+ "score": 9.2,
+ "verdict": "at the bar",
+ "criteria": {
+  "shape": 10,
+  "palette": 9.6,
+  "timing": 7,
+  "density": 10,
+  "readability": 10,
+  "perf": 10
+ },
+ "eye": "near",
+ "note": "strong cel tornado + lift, but the target keeps hovering after the tornado ends; top cut by close camera",
+ "sheet": "before/anime_05-wind-tornado.jpg"
+}

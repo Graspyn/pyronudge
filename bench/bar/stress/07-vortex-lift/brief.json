@@ -1,0 +1,11 @@
+{
+ "brief": "A vortex funnel lifts the target and spins it",
+ "look": "semi_real",
+ "changes": [
+  "Palette: grey lit smoke and dust in the funnel take the candy purple down to an accent.",
+  "Grit: rocks torn up by the funnel, a dust burst, a darkened ground and shimmer through the column.",
+  "Timing: the funnel thins out over its last half second."
+ ],
+ "verdict": "better",
+ "note": "The stress set is all semi-real (realistic pack): the first builds had the hard shapes but little of the look (few layers, no grit, tails that stopped at the last frame). The after builds keep the shapes and add the grit the look asks for."
+}

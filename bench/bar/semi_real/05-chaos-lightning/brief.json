@@ -1,0 +1,12 @@
+{
+ "brief": "Purple chaos lightning strikes down onto the target with smoke and a scorch",
+ "look": "semi_real",
+ "changes": [
+  "Palette: the brief asks for purple chaos lightning; it was on the blue lightning palette. The shadow palette gives dark violet smoke and magenta bolts with a white core.",
+  "Perf: over the medium budget on draw calls and overdraw (six full-height bolts); one main bolt and one fork now, fewer GPU sparks, and the flare, the shock ring, the embers, the arc cards, the plasma puff and a second dust layer are gone.",
+  "Palette: less burnt-out white (no flare), and darker smoke that rolls on after the strike.",
+  "Timing: the scorch and the darkened ground ran past the end of the effect and dropped at the cut; they fade out inside it now."
+ ],
+ "verdict": "better",
+ "note": "Purple now and within budget but for a warning, but still near the bar, not at it: the strike drops off at the end (timing 4.9) and the shadow palette stays saturated. The one brief of the bench left short."
+}

@@ -1,0 +1,90 @@
+.actions {
+  padding: 0 calc(var(--u) * 4) calc(var(--u) * 3);
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--u) * 2);
+}
+.row {
+  display: flex;
+  gap: calc(var(--u) * 2);
+  flex-wrap: wrap;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--u) * 2);
+  padding: calc(var(--u) * 3);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+}
+.form button[type='submit'] {
+  align-self: flex-start;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--u);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.radio {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 2);
+}
+.hint {
+  margin: 0;
+  color: var(--text-2);
+  font-size: var(--size-label);
+}
+
+.compare {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: calc(var(--u) * 2);
+  margin: 0 calc(var(--u) * 4);
+}
+.compare figure {
+  margin: 0;
+}
+.compare figcaption {
+  margin-top: var(--u);
+  font-size: var(--size-label);
+  color: var(--text-2);
+  text-align: center;
+}
+.plate {
+  aspect-ratio: 1;
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.plate img {
+  max-width: 100%;
+  max-height: 100%;
+  display: block;
+}
+/* the two grounds a texture has to read on: the dark showcase floor and a bright stone */
+.plate[data-plate='raw'],
+.plate[data-plate='dark'] {
+  background: #0f1116;
+}
+.plate[data-plate='bright'] {
+  background: #c9c4b5;
+}
+
+.flipbook {
+  margin: 0 calc(var(--u) * 4);
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--u) * 2);
+  align-items: flex-start;
+}
+.flipbook .plate {
+  width: 100%;
+}

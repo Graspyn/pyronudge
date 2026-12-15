@@ -1,0 +1,30 @@
+{
+ "effectId": "01a2748c-faa3-72b1-b3fb-91594775e453",
+ "rounds": 6,
+ "forced": false,
+ "eye": "at",
+ "note": "Dense petals hide the hero, a petal trail crosses and they burst again where the hero reappears over a glyph. The first look check was answered no (swirls too small), so they were scaled up about a third, as in 96c. The return is close to the right edge of the frame.",
+ "exemplar": "stylized__death_dissolve",
+ "recipesReturned": [
+  "vortex_lift",
+  "vines_grow_up"
+ ],
+ "recipesUsed": [],
+ "calls": {
+  "total": 30,
+  "plan_parts": 1,
+  "get_effect_catalogue": 1,
+  "compose_effect": 1,
+  "use_exemplar": 1,
+  "edits": 6,
+  "get_effect": 5,
+  "update_effect_layers": 3,
+  "set_stage": 2,
+  "render_clip": 4,
+  "refused": 1,
+  "check_bar": 4,
+  "auto_sound": 3,
+  "finish_effect": 3,
+  "look_check": 2
+ }
+}

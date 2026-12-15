@@ -1,0 +1,437 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "dark_fantasy__poison_cloud",
+  "name": "dark_fantasy__poison_cloud",
+  "style_pack": "dark_fantasy",
+  "target": "desktop",
+  "class": "medium",
+  "role": "area",
+  "palette": "toxic",
+  "seed": 7,
+  "scale": 1,
+  "tier": 2,
+  "length": 2.8,
+  "impact": 0.95,
+  "focus": [
+    0,
+    0.9,
+    0
+  ],
+  "tags": [
+    "poison_cloud",
+    "dark_fantasy"
+  ],
+  "stage": {
+    "target": {
+      "animation": "hit_light",
+      "character": "default:target"
+    },
+    "performer": {
+      "animation": "cast",
+      "character": "default:fighter"
+    },
+    "ground": "grit",
+    "backdrop": "grit"
+  },
+  "layers": [
+    {
+      "type": "sprite",
+      "textures": [
+        "darken"
+      ],
+      "mode": 1,
+      "offset": [
+        0,
+        0.01,
+        0
+      ],
+      "size_from": 2.4,
+      "size_to": 3.2,
+      "size_ease": 6,
+      "fade_in": 0.03,
+      "fade_out": 0.5,
+      "start": 0,
+      "life": 2.8,
+      "opacity": 0.5,
+      "priority": -2,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "pool"
+      ],
+      "mode": 1,
+      "offset": [
+        0,
+        0.02,
+        0
+      ],
+      "size_from": 1.6,
+      "size_to": 2.8,
+      "size_ease": 3,
+      "fade_in": 0.2,
+      "fade_out": 0.4,
+      "life": 2.8,
+      "ramp_lo": 0.45,
+      "ramp_hi": 0.7,
+      "opacity": 0.7,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_glow_soft"
+      ],
+      "mode": 1,
+      "offset": [
+        0,
+        0.05,
+        0
+      ],
+      "size_from": 2.6,
+      "size_to": 3.6,
+      "fade_in": 0.3,
+      "fade_out": 0.5,
+      "life": 2.8,
+      "additive": true,
+      "ramp_lo": 0.3,
+      "ramp_hi": 0.6,
+      "opacity": 0.5,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_sim_smoke_puff"
+      ],
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "offset": [
+        0,
+        0.8,
+        0
+      ],
+      "size_from": 1.92,
+      "size_to": 3.12,
+      "size_ease": 1.5,
+      "fade_out": 0.35,
+      "random_spin": false,
+      "fb_rate": 0,
+      "motion": 1,
+      "life": 2.6,
+      "ramp_lo": 0.38,
+      "ramp_hi": 0.8,
+      "opacity": 0.5,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_sim_smoke_puff"
+      ],
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "count": 5,
+      "offset": [
+        0,
+        0.5,
+        0
+      ],
+      "spread": 0.9,
+      "on_ring": true,
+      "outward": 0.3,
+      "rise": 0.25,
+      "size_from": 1.44,
+      "size_to": 2.64,
+      "size_jitter": 0.3,
+      "fade_out": 0.35,
+      "delay_jitter": 0.25,
+      "fb_rate": 0,
+      "motion": 1,
+      "start": 0.1,
+      "life": 2.3,
+      "ramp_lo": 0.38,
+      "ramp_hi": 0.8,
+      "opacity": 0.5,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "lib_pt_bubble"
+      ],
+      "orient": 1,
+      "count": 10,
+      "origin": [
+        0,
+        0.15,
+        0
+      ],
+      "origin_radius": 0.9,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "cone_deg": 10,
+      "speed_min": 0.4,
+      "speed_max": 0.9,
+      "gravity": -0.3,
+      "drag": 0.5,
+      "life_min": 0.6,
+      "size": 0.12,
+      "size_jitter": 0.4,
+      "stretch": 1,
+      "delay_jitter": 1.4,
+      "heat_min": 0.75,
+      "heat_max": 0.95,
+      "shrink": 0.3,
+      "start": 0.2,
+      "life": 2.6,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "embers",
+      "count": 300,
+      "offset": [
+        0,
+        0.6,
+        0
+      ],
+      "extents": [
+        1.8,
+        0.8,
+        1.8
+      ],
+      "gravity": -0.2,
+      "turbulence": 1.5,
+      "heat_from": 0.85,
+      "heat_to": 0.6,
+      "start": 0.2,
+      "life": 2.4,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "lib_shape_wisp"
+      ],
+      "orient": 1,
+      "count": 12,
+      "origin": [
+        0,
+        0.5,
+        0
+      ],
+      "origin_radius": 1,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "cone_deg": 30,
+      "speed_min": 0.3,
+      "speed_max": 0.8,
+      "gravity": -0.2,
+      "drag": 0.6,
+      "life_min": 1,
+      "size": 0.35,
+      "size_jitter": 0.4,
+      "stretch": 1,
+      "spin_speed": 0.8,
+      "delay_jitter": 1,
+      "heat_min": 0.55,
+      "heat_max": 0.8,
+      "shrink": 0.2,
+      "cells": [
+        4,
+        4
+      ],
+      "start": 0.2,
+      "life": 2.2,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "lib_shape_droplet"
+      ],
+      "orient": 1,
+      "count": 22,
+      "origin": [
+        0,
+        0.3,
+        0
+      ],
+      "origin_radius": 0.9,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "cone_deg": 40,
+      "speed_min": 1.8,
+      "speed_max": 3.6,
+      "gravity": 9,
+      "drag": 0.3,
+      "life_min": 0.6,
+      "size": 0.3,
+      "size_jitter": 0.4,
+      "stretch": 1,
+      "spin_speed": 0,
+      "delay_jitter": 1.2,
+      "heat_min": 0.6,
+      "heat_max": 0.85,
+      "shrink": 0.2,
+      "cells": [
+        4,
+        4
+      ],
+      "start": 0.15,
+      "life": 1,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "lib_shape_splat"
+      ],
+      "orient": 1,
+      "count": 10,
+      "origin": [
+        0,
+        0.08,
+        0
+      ],
+      "origin_radius": 1.2,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "cone_deg": 10,
+      "speed_min": 0,
+      "speed_max": 0.1,
+      "gravity": 0,
+      "drag": 0,
+      "life_min": 0.7,
+      "size": 0.6,
+      "size_jitter": 0.4,
+      "stretch": 1,
+      "spin_speed": 0,
+      "delay_jitter": 1.4,
+      "heat_min": 0.8,
+      "heat_max": 1,
+      "shrink": 0,
+      "cells": [
+        4,
+        4
+      ],
+      "start": 0.4,
+      "life": 1.4,
+      "ramp_lo": 0.1,
+      "ramp_hi": 1.2,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "light",
+      "offset": [
+        0,
+        0.8,
+        0.3
+      ],
+      "energy": 1.88,
+      "light_range": 4,
+      "color_at": 0.7,
+      "pop": 0.4,
+      "hold": 1,
+      "decay": 0.8,
+      "life": 2.6,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_rune_ring"
+      ],
+      "mode": 1,
+      "offset": [
+        0,
+        0.03,
+        0
+      ],
+      "size_from": 2.2399999999999998,
+      "size_to": 2.8,
+      "size_ease": 4,
+      "fade_in": 0.2,
+      "fade_out": 0.35,
+      "random_spin": false,
+      "spin_speed": 0.6,
+      "start": 0.7,
+      "life": 2.0999999999999996,
+      "ramp_lo": 0.55,
+      "ramp_hi": 0.95,
+      "opacity": 0.8,
+      "additive": true,
+      "priority": -1,
+      "anchor": "target:ground"
+    },
+    {
+      "type": "grade",
+      "lift": [
+        0,
+        0,
+        0
+      ],
+      "gamma": [
+        0.9,
+        0.95,
+        0.92
+      ],
+      "gain": [
+        0.96,
+        1,
+        0.94
+      ],
+      "saturation": 0.72,
+      "contrast": 1.22,
+      "amount": 1,
+      "fade_in": 0,
+      "fade_out": 0.15,
+      "start": 0,
+      "life": 2.8
+    },
+    {
+      "type": "stylize",
+      "amount": 1,
+      "fade_in": 0,
+      "fade_out": 0.15,
+      "edges": 0.45,
+      "edge_threshold": 0.22,
+      "ink_from_palette": false,
+      "grain": 0.16,
+      "boil": 12,
+      "start": 0,
+      "life": 2.8
+    }
+  ]
+}

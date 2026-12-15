@@ -1,0 +1,369 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "anime__shield_block",
+ "name": "anime 05-water-shield",
+ "style_pack": "anime",
+ "target": "mobile",
+ "class": "light",
+ "role": "buff",
+ "palette": "anime_water",
+ "seed": 7,
+ "scale": 1,
+ "tier": 2,
+ "length": 1.5,
+ "impact": 0.58,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [
+  "shield_block",
+  "anime",
+  "water"
+ ],
+ "stage": {
+  "ground": "meadow",
+  "target": {
+   "animation": "strike_light",
+   "character": "default:target"
+  },
+  "backdrop": "meadow",
+  "performer": {
+   "animation": "block",
+   "character": "default:fighter"
+  }
+ },
+ "layers": [
+  {
+   "type": "glyph",
+   "texture": "lib_glyph_circle_c",
+   "radius": 0.7,
+   "offset": [
+    0.55,
+    1.05,
+    0
+   ],
+   "yaw_deg": 90,
+   "tilt_deg": 90,
+   "spin": 60,
+   "draw_in": 0.15,
+   "fade_out": 0.45,
+   "inner_texture": "lib_glyph_circle_b",
+   "start": -0.12,
+   "life": 1.25,
+   "ramp_lo": 0.45,
+   "ramp_hi": 0.88,
+   "intensity": 1,
+   "anchor": "root",
+   "anchor_orient": "facing",
+   "start_at": "contact"
+  },
+  {
+   "type": "glint",
+   "count": 1,
+   "emit": "ball",
+   "offset": [
+    0.65,
+    1.15,
+    0
+   ],
+   "radius": 0.01,
+   "size": 1.5,
+   "points": 4,
+   "secondary": 0.5,
+   "thin": 0.05,
+   "core": 0.3,
+   "spin": 25,
+   "flicker": 0,
+   "glint_life": 0.22,
+   "spread": 0.02,
+   "start": 0,
+   "life": 0.25,
+   "intensity": 1.3,
+   "on_top": true,
+   "anchor": "root",
+   "anchor_orient": "facing",
+   "start_at": "contact"
+  },
+  {
+   "type": "slash",
+   "radius": 0.5,
+   "radius_to": 1.4,
+   "arc_deg": 359,
+   "width": 0.12,
+   "skew": 1,
+   "offset": [
+    0.55,
+    1.05,
+    0
+   ],
+   "yaw_deg": 90,
+   "tilt_deg": 90,
+   "sweep_in": 0.06,
+   "hold": 0.2,
+   "erode_noise": 0.7,
+   "trail": 1,
+   "streaks": 0.3,
+   "tail_alpha": 0.3,
+   "start": 0,
+   "life": 0.35,
+   "ramp_lo": 0.45,
+   "intensity": 1,
+   "anchor": "root",
+   "anchor_orient": "facing",
+   "start_at": "contact"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_anime_droplet"
+   ],
+   "orient": 1,
+   "count": 14,
+   "origin": [
+    0.65,
+    1.1,
+    0
+   ],
+   "origin_radius": 0.3,
+   "direction": [
+    1,
+    0.4,
+    0
+   ],
+   "cone_deg": 75,
+   "speed_min": 2,
+   "speed_max": 5,
+   "gravity": 9,
+   "drag": 1.5,
+   "life_min": 0.4,
+   "size": 0.16,
+   "stretch": 1,
+   "spin_speed": 0,
+   "heat_min": 0.6,
+   "heat_max": 0.95,
+   "cells": [
+    4,
+    4
+   ],
+   "cell_rate": 10,
+   "start": 0,
+   "life": 0.9,
+   "anchor": "root",
+   "anchor_orient": "facing",
+   "start_at": "contact"
+  },
+  {
+   "type": "glint",
+   "count": 7,
+   "emit": "shell",
+   "offset": [
+    0.65,
+    1.1,
+    0
+   ],
+   "radius": 0.4,
+   "size": 0.35,
+   "points": 4,
+   "glint_life": 0.3,
+   "spread": 0.25,
+   "rise": 0.4,
+   "drift": 1.6,
+   "start": 0.01,
+   "life": 0.45,
+   "anchor": "root",
+   "anchor_orient": "facing",
+   "start_at": "contact"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_anime_bubble"
+   ],
+   "orient": 1,
+   "count": 10,
+   "origin": [
+    0,
+    0.3,
+    0
+   ],
+   "origin_radius": 0.8,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 30,
+   "speed_min": 0.3,
+   "speed_max": 0.9,
+   "gravity": -0.5,
+   "drag": 1,
+   "life_min": 0.6,
+   "size": 0.14,
+   "stretch": 1,
+   "spin_speed": 0,
+   "heat_min": 0.7,
+   "heat_max": 1,
+   "cells": [
+    4,
+    4
+   ],
+   "cell_rate": 10,
+   "turbulence": 0.8,
+   "start": 0.05,
+   "life": 1.2,
+   "anchor": "root",
+   "start_at": "contact"
+  },
+  {
+   "type": "impact_frame",
+   "style": "none",
+   "hitstop": 0.06,
+   "start": 0,
+   "life": 0.1,
+   "start_at": "contact"
+  },
+  {
+   "type": "shake",
+   "amplitude": 0.05,
+   "start": 0,
+   "life": 0.12,
+   "start_at": "contact"
+  },
+  {
+   "type": "grade",
+   "lift": [
+    0,
+    0,
+    0.01
+   ],
+   "gamma": [
+    1,
+    1,
+    1
+   ],
+   "gain": [
+    1.03,
+    1,
+    0.99
+   ],
+   "saturation": 1.12,
+   "contrast": 1.05,
+   "amount": 1,
+   "fade_in": 0,
+   "fade_out": 0.5,
+   "start": 0,
+   "life": 1.5
+  },
+  {
+   "type": "glint",
+   "count": 3,
+   "size": 0.5,
+   "radius": 0.5,
+   "life": 0.25,
+   "glint_life": 0.2,
+   "intensity": 1.3,
+   "points": 6,
+   "start": -0.25,
+   "anchor": "root",
+   "start_at": "contact",
+   "offset": [
+    0,
+    1.0,
+    0.6
+   ]
+  },
+  {
+   "type": "glint",
+   "count": 1,
+   "size": 1.6,
+   "start": 0.38,
+   "life": 0.22,
+   "anchor": "root",
+   "start_at": "contact",
+   "offset": [
+    0,
+    1.1,
+    0.7
+   ]
+  },
+  {
+   "type": "slash",
+   "radius": 0.5,
+   "radius_to": 1.4,
+   "arc_deg": 359,
+   "width": 0.12,
+   "skew": 1,
+   "offset": [
+    0.55,
+    1.05,
+    0
+   ],
+   "yaw_deg": 90,
+   "tilt_deg": 90,
+   "sweep_in": 0.06,
+   "hold": 0.2,
+   "erode_noise": 0.7,
+   "trail": 1,
+   "streaks": 0.3,
+   "tail_alpha": 0.3,
+   "start": 0.38,
+   "life": 0.3,
+   "ramp_lo": 0.45,
+   "intensity": 1,
+   "anchor": "root",
+   "anchor_orient": "facing",
+   "start_at": "contact",
+   "opacity": 1.0
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_anime_droplet"
+   ],
+   "orient": 1,
+   "count": 12,
+   "origin": [
+    0.65,
+    1.1,
+    0
+   ],
+   "origin_radius": 0.3,
+   "direction": [
+    1,
+    0.4,
+    0
+   ],
+   "cone_deg": 75,
+   "speed_min": 2,
+   "speed_max": 5,
+   "gravity": 9,
+   "drag": 1.5,
+   "life_min": 0.4,
+   "size": 0.16,
+   "stretch": 1,
+   "spin_speed": 0,
+   "heat_min": 0.6,
+   "heat_max": 0.95,
+   "cells": [
+    4,
+    4
+   ],
+   "cell_rate": 10,
+   "start": 0.38,
+   "life": 0.8,
+   "anchor": "root",
+   "anchor_orient": "facing",
+   "start_at": "contact"
+  },
+  {
+   "type": "shake",
+   "start": 0.38,
+   "life": 0.12,
+   "amplitude": 0.05,
+   "start_at": "contact"
+  }
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "realistic__heavy_slam",
+ "name": "Lava fissure",
+ "style_pack": "realistic",
+ "target": "desktop",
+ "class": "medium",
+ "role": "area",
+ "palette": "fire",
+ "seed": 7,
+ "scale": 1,
+ "tier": 2,
+ "length": 2.4,
+ "impact": 0.55,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [
+  "heavy_slam",
+  "realistic"
+ ],
+ "stage": {
+  "ground": "grit",
+  "target": {
+   "motions": [
+    {
+     "end": 0.95,
+     "type": "knockback",
+     "start": 0.55,
+     "height": 0.6,
+     "tumble": 25,
+     "distance": 0.7
+    }
+   ],
+   "animation": "hit_heavy",
+   "character": "default:target"
+  },
+  "backdrop": "grit",
+  "performer": {
+   "animation": "cast",
+   "character": "default:fighter"
+  }
+ },
+ "layers": [
+  {
+   "type": "spark_field",
+   "count": 1400,
+   "emit": "path",
+   "emit_curve": {
+    "to": [
+     0,
+     0.03,
+     0
+    ],
+    "from": [
+     -1.9,
+     0.03,
+     0.9
+    ],
+    "source": "path"
+   },
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "spread": 25,
+   "speed_min": 2,
+   "speed_max": 6,
+   "gravity": 9,
+   "drag": 0.6,
+   "size": 0.03,
+   "stretch": 3,
+   "heat_from": 1,
+   "heat_to": 0.3,
+   "start": -0.3,
+   "life": 1.3,
+   "start_at": "impact"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_fire_burst",
+   "count": 2,
+   "emit": "point",
+   "offset": [
+    -1.61,
+    0.25,
+    0.77
+   ],
+   "radius": 0.25,
+   "spread": 70,
+   "speed_min": 0.3,
+   "speed_max": 1.2,
+   "drag": 2.5,
+   "rise": 0.35,
+   "puff_life": 0.8,
+   "life_jitter": 0.2,
+   "size_from": 0.7,
+   "size_to": 1.4,
+   "grow": 2.5,
+   "color_at": 0.3,
+   "smoke_sat": 0.6,
+   "depth_fade": 0.5,
+   "motion": 1,
+   "six_way": 1,
+   "sheet_glow": 1.1,
+   "glow_lo": 0.45,
+   "glow_hi": 0.92,
+   "start": -0.3,
+   "life": 0.9,
+   "anchor": "none",
+   "start_at": "impact"
+  },
+  {
+   "type": "ground_mark",
+   "mark": "molten",
+   "offset": [
+    -1.61,
+    0,
+    0.77
+   ],
+   "size": 1,
+   "grow": 0.15,
+   "fade_out": 0.5,
+   "glow": 1,
+   "cool_time": 0.8,
+   "start": -0.3,
+   "life": 1.8,
+   "anchor": "none",
+   "start_at": "impact"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_fire_burst",
+   "count": 2,
+   "emit": "point",
+   "offset": [
+    -1.04,
+    0.25,
+    0.5
+   ],
+   "radius": 0.25,
+   "spread": 70,
+   "speed_min": 0.3,
+   "speed_max": 1.2,
+   "drag": 2.5,
+   "rise": 0.35,
+   "puff_life": 0.8,
+   "life_jitter": 0.2,
+   "size_from": 0.7,
+   "size_to": 1.4,
+   "grow": 2.5,
+   "color_at": 0.3,
+   "smoke_sat": 0.6,
+   "depth_fade": 0.5,
+   "motion": 1,
+   "six_way": 1,
+   "sheet_glow": 1.1,
+   "glow_lo": 0.45,
+   "glow_hi": 0.92,
+   "start": -0.2,
+   "life": 0.9,
+   "anchor": "none",
+   "start_at": "impact"
+  },
+  {
+   "type": "ground_mark",
+   "mark": "molten",
+   "offset": [
+    -1.04,
+    0,
+    0.5
+   ],
+   "size": 1,
+   "grow": 0.15,
+   "fade_out": 0.5,
+   "glow": 1,
+   "cool_time": 0.8,
+   "start": -0.2,
+   "life": 1.8,
+   "anchor": "none",
+   "start_at": "impact"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_fire_burst",
+   "count": 2,
+   "emit": "point",
+   "offset": [
+    -0.47,
+    0.25,
+    0.23
+   ],
+   "radius": 0.25,
+   "spread": 70,
+   "speed_min": 0.3,
+   "speed_max": 1.2,
+   "drag": 2.5,
+   "rise": 0.35,
+   "puff_life": 0.8,
+   "life_jitter": 0.2,
+   "size_from": 0.7,
+   "size_to": 1.4,
+   "grow": 2.5,
+   "color_at": 0.3,
+   "smoke_sat": 0.6,
+   "depth_fade": 0.5,
+   "motion": 1,
+   "six_way": 1,
+   "sheet_glow": 1.1,
+   "glow_lo": 0.45,
+   "glow_hi": 0.92,
+   "start": -0.1,
+   "life": 0.9,
+   "anchor": "none",
+   "start_at": "impact"
+  },
+  {
+   "type": "ground_mark",
+   "mark": "molten",
+   "offset": [
+    -0.47,
+    0,
+    0.23
+   ],
+   "size": 1,
+   "grow": 0.15,
+   "fade_out": 0.5,
+   "glow": 1,
+   "cool_time": 0.8,
+   "start": -0.1,
+   "life": 1.8,
+   "anchor": "none",
+   "start_at": "impact"
+  },
+  {
+   "type": "ground_mark",
+   "mark": "burn",
+   "texture": "lib_pt_scorch",
+   "size": 2.8,
+   "grow": 0.15,
+   "fade_out": 0.5,
+   "glow": 1,
+   "glow_end": 0,
+   "cool_time": 0.7,
+   "cool_drop": 0.4,
+   "erode": 0.45,
+   "life": 1.9,
+   "anchor": "target:ground",
+   "start_at": "impact"
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "lib_sim_fire_body"
+   ],
+   "mode": 1,
+   "grid": [
+    8,
+    8
+   ],
+   "frames": 64,
+   "offset": [
+    0,
+    0.04,
+    0
+   ],
+   "size_from": 1.4,
+   "size_to": 4.4,
+   "size_ease": 2.5,
+   "fade_out": 0.4,
+   "fb_rate": 0,
+   "motion": 1,
+   "life": 1,
+   "ramp_lo": 0,
+   "ramp_hi": 0.9,
+   "opacity": 0.75,
+   "anchor": "target:ground",
+   "start_at": "impact"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_sim_fire_body",
+   "grid": [
+    8,
+    8
+   ],
+   "frames": 64,
+   "count": 7,
+   "emit": "ring",
+   "offset": [
+    0,
+    0.3,
+    0
+   ],
+   "radius": 0.8,
+   "emit_time": 0.06,
+   "speed_min": 0,
+   "speed_max": 0.3,
+   "outward": 1.3,
+   "drag": 2,
+   "rise": 0.15,
+   "puff_life": 1.5,
+   "life_jitter": 0.2,
+   "size_from": 1.17,
+   "size_to": 2.6,
+   "size_jitter": 0.3,
+   "fade_in": 0.05,
+   "fade_out": 0.5,
+   "color_at": 0.3,
+   "smoke_sat": 0.6,
+   "motion": 1,
+   "six_way": 1,
+   "upright": true,
+   "start": 0.02,
+   "life": 1.56,
+   "ramp_lo": 0,
+   "ramp_hi": 0.9,
+   "opacity": 0.85,
+   "anchor": "target:ground",
+   "start_at": "impact"
+  },
+  {
+   "type": "debris",
+   "count": 16,
+   "origin": [
+    0,
+    0.15,
+    0
+   ],
+   "speed_min": 3,
+   "speed_max": 7.5,
+   "cone_deg": 50,
+   "gravity": 15,
+   "bounce": 0.3,
+   "size": 0.16,
+   "size_jitter": 0.5,
+   "tumble": 10,
+   "color_at": 0.45,
+   "emission": 0.6,
+   "chunk": "rock",
+   "heat": 1.2,
+   "heat_time": 1,
+   "life": 1.6,
+   "anchor": "target:ground",
+   "start_at": "impact",
+   "id": "chunks"
+  },
+  {
+   "type": "spark_field",
+   "count": 700,
+   "offset": [
+    0,
+    0.2,
+    0
+   ],
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "spread": 70,
+   "speed_min": 3,
+   "speed_max": 8,
+   "gravity": 9.8,
+   "drag": 1.2,
+   "size": 0.012,
+   "stretch": 6,
+   "heat_from": 1,
+   "heat_to": 0.4,
+   "life": 0.7,
+   "anchor": "target:ground",
+   "start_at": "impact"
+  },
+  {
+   "type": "flare",
+   "offset": [
+    0,
+    0.3,
+    0
+   ],
+   "size": 1.8,
+   "streak": 3,
+   "streak_thickness": 0.05,
+   "pop": 0.02,
+   "decay": 0.08,
+   "life": 0.14,
+   "intensity": 3.2,
+   "anchor": "target:ground",
+   "start_at": "impact"
+  },
+  {
+   "type": "light",
+   "offset": [
+    0,
+    0.5,
+    0.3
+   ],
+   "energy": 3,
+   "light_range": 3.5,
+   "color_at": 0.75,
+   "pop": 0.01,
+   "hold": 0.03,
+   "decay": 0.12,
+   "flicker": 0.3,
+   "shadows": true,
+   "life": 0.3,
+   "anchor": "target:ground",
+   "start_at": "impact"
+  },
+  {
+   "type": "hitflash",
+   "strength": 0.6,
+   "life": 0.12,
+   "start_at": "impact"
+  },
+  {
+   "type": "shake",
+   "amplitude": 0.22,
+   "frequency": 24,
+   "life": 0.38,
+   "start_at": "impact"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_fire_burst",
+   "count": 2,
+   "emit": "point",
+   "offset": [
+    0,
+    0.25,
+    0
+   ],
+   "radius": 0.25,
+   "spread": 70,
+   "speed_min": 0.3,
+   "speed_max": 1.2,
+   "drag": 2.5,
+   "rise": 0.35,
+   "puff_life": 0.8,
+   "life_jitter": 0.2,
+   "size_from": 0.8,
+   "size_to": 1.6,
+   "grow": 2.5,
+   "color_at": 0.3,
+   "smoke_sat": 0.6,
+   "depth_fade": 0.5,
+   "motion": 1,
+   "six_way": 1,
+   "sheet_glow": 1.1,
+   "glow_lo": 0.45,
+   "glow_hi": 0.92,
+   "life": 0.9,
+   "anchor": "target:ground",
+   "start_at": "impact"
+  }
+ ]
+}

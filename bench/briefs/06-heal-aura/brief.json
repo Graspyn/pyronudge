@@ -1,0 +1,12 @@
+{
+  "description": "A healing aura around a character: soft green light rising in a ring, small plus-shaped sparkles drifting up, calm and readable, about 1.2 seconds.",
+  "role": "style",
+  "target": "mobile",
+  "references": [
+    {
+      "file": "key.png",
+      "role": "style",
+      "note": "the colours and shapes"
+    }
+  ]
+}

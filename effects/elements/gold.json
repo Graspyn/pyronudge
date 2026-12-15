@@ -1,0 +1,407 @@
+{
+  "format": "fxelementkit",
+  "version": 1,
+  "element": "gold",
+  "palette": "gold",
+  "title": "Gold: coins, glints, flares and a cracked crater",
+  "words": [
+    "gold*",
+    "coin*",
+    "treasure*",
+    "rich*",
+    "wealth*",
+    "money",
+    "loot",
+    "münz*",
+    "schatz*",
+    "geld",
+    "reich*"
+  ],
+  "signature": [
+    "coin",
+    "gold_glyph"
+  ],
+  "signature_types": [],
+  "replace": {
+    "shape": {
+      "realistic": "lib_shape_flare",
+      "stylized": "lib_shape_flare_toon"
+    },
+    "puff": {
+      "realistic": "lib_sim_dust",
+      "stylized": "lib_sim_dust_toon"
+    },
+    "single": {
+      "realistic": "lib_spark_star4",
+      "stylized": "pt_coin"
+    }
+  },
+  "mark": {
+    "ground_mark": {
+      "texture": "lib_pt_crater_crack",
+      "glow": 0.9,
+      "glow_end": 0,
+      "cool_time": 0.45,
+      "cool_drop": 0.5
+    },
+    "sprite": {
+      "realistic": {
+        "textures": [
+          "lib_pt_crater_crack"
+        ],
+        "ramp_lo": 0.25,
+        "ramp_hi": 0.7
+      },
+      "stylized": {
+        "textures": [
+          "lib_pt_crater_crack"
+        ],
+        "ramp_lo": 0.25,
+        "ramp_hi": 0.7
+      }
+    }
+  },
+  "swaps": [
+    {
+      "label": "3D debris to metal",
+      "types": [
+        "debris"
+      ],
+      "set": {
+        "metallic": 0.7,
+        "color_at": 0.6
+      }
+    }
+  ],
+  "parts": {
+    "coins": {
+      "label": "flying coins",
+      "tag": "coins",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "textures": [
+            "coin"
+          ],
+          "orient": 1,
+          "count": 12,
+          "origin": [
+            0,
+            0.4,
+            0
+          ],
+          "origin_radius": 0.4,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 55,
+          "speed_min": 3,
+          "speed_max": 6.5,
+          "gravity": 13,
+          "drag": 0.5,
+          "bounce": 0.35,
+          "friction": 0.6,
+          "life_min": 0.8,
+          "size": 0.12,
+          "size_jitter": 0.25,
+          "stretch": 1,
+          "spin_speed": 10,
+          "heat_min": 0.6,
+          "heat_max": 0.95,
+          "shrink": 0.2,
+          "life": 1.4
+        },
+        "stylized": {
+          "type": "sparks",
+          "textures": [
+            "coin_ck"
+          ],
+          "orient": 1,
+          "count": 12,
+          "origin": [
+            0,
+            0.4,
+            0
+          ],
+          "origin_radius": 0.4,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 55,
+          "speed_min": 3,
+          "speed_max": 6.5,
+          "gravity": 13,
+          "drag": 0.5,
+          "bounce": 0.35,
+          "friction": 0.6,
+          "life_min": 0.8,
+          "size": 0.2,
+          "size_jitter": 0.25,
+          "stretch": 1,
+          "spin_speed": 10,
+          "heat_min": 0.6,
+          "heat_max": 0.95,
+          "shrink": 0.2,
+          "life": 1.4,
+          "toon": true,
+          "outline": 0.22
+        }
+      }
+    },
+    "glints": {
+      "label": "gold glints",
+      "tag": "glints",
+      "place": "hit",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 10,
+          "origin": [
+            0,
+            0.6,
+            0
+          ],
+          "origin_radius": 0.8,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 90,
+          "speed_min": 0.3,
+          "speed_max": 1.2,
+          "gravity": 0,
+          "drag": 1,
+          "life_min": 0.3,
+          "size": 0.18,
+          "size_jitter": 0.4,
+          "stretch": 1,
+          "spin_speed": 0,
+          "delay_jitter": 0.25,
+          "heat_min": 0.85,
+          "heat_max": 1.0,
+          "shrink": 0.8,
+          "start": 0.02,
+          "life": 0.6,
+          "additive": true,
+          "textures": [
+            "lib_spark_star4"
+          ]
+        },
+        "stylized": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 10,
+          "origin": [
+            0,
+            0.6,
+            0
+          ],
+          "origin_radius": 0.8,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 90,
+          "speed_min": 0.3,
+          "speed_max": 1.2,
+          "gravity": 0,
+          "drag": 1,
+          "life_min": 0.3,
+          "size": 0.24,
+          "size_jitter": 0.4,
+          "stretch": 1,
+          "spin_speed": 0,
+          "delay_jitter": 0.25,
+          "heat_min": 0.85,
+          "heat_max": 1.0,
+          "shrink": 0.8,
+          "start": 0.02,
+          "life": 0.6,
+          "additive": true,
+          "textures": [
+            "sparkle"
+          ]
+        }
+      }
+    },
+    "flares": {
+      "label": "gleaming flares",
+      "tag": "flares",
+      "place": "hit",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 8,
+          "origin": [
+            0,
+            0.3,
+            0
+          ],
+          "origin_radius": 0.6,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 25,
+          "speed_min": 0.4,
+          "speed_max": 1.1,
+          "gravity": -0.3,
+          "drag": 0.6,
+          "life_min": 0.45,
+          "size": 0.22,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 1.2,
+          "delay_jitter": 0.25,
+          "heat_min": 0.8,
+          "heat_max": 1.0,
+          "shrink": 0.3,
+          "start": 0.05,
+          "life": 0.9,
+          "textures": [
+            "lib_shape_flare"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "cell_rate": 0
+        },
+        "stylized": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 8,
+          "origin": [
+            0,
+            0.3,
+            0
+          ],
+          "origin_radius": 0.6,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 25,
+          "speed_min": 0.4,
+          "speed_max": 1.1,
+          "gravity": -0.3,
+          "drag": 0.6,
+          "life_min": 0.45,
+          "size": 0.352,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 1.2,
+          "delay_jitter": 0.25,
+          "heat_min": 0.8,
+          "heat_max": 1.0,
+          "shrink": 0.3,
+          "start": 0.05,
+          "life": 0.9,
+          "textures": [
+            "lib_shape_flare_toon"
+          ],
+          "toon": true,
+          "outline": 0.22,
+          "cells": [
+            4,
+            4
+          ],
+          "cell_rate": 0
+        }
+      }
+    },
+    "glyph": {
+      "label": "a gold glyph",
+      "tag": "runes",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sprite",
+          "mode": 1,
+          "offset": [
+            0,
+            0.025,
+            0
+          ],
+          "size_from": 1.6,
+          "size_to": 2.4,
+          "size_ease": 3,
+          "fade_in": 0.05,
+          "fade_out": 0.45,
+          "random_spin": false,
+          "spin_speed": 0.5,
+          "life": 1.2,
+          "ramp_lo": 0.5,
+          "ramp_hi": 1.0,
+          "additive": true,
+          "textures": [
+            "lib_pt_magic_circle"
+          ]
+        },
+        "stylized": {
+          "type": "sprite",
+          "mode": 1,
+          "offset": [
+            0,
+            0.025,
+            0
+          ],
+          "size_from": 1.6,
+          "size_to": 2.4,
+          "size_ease": 3,
+          "fade_in": 0.05,
+          "fade_out": 0.45,
+          "random_spin": false,
+          "spin_speed": 0.5,
+          "life": 1.2,
+          "ramp_lo": 0.5,
+          "ramp_hi": 1.0,
+          "additive": true,
+          "textures": [
+            "gold_glyph"
+          ]
+        }
+      }
+    }
+  },
+  "light": {
+    "color_at": 0.8
+  },
+  "sound": {
+    "cues": [
+      "coins",
+      "twinkle"
+    ],
+    "words": "golden, metallic jingle"
+  },
+  "directions": {
+    "close": [
+      "glints",
+      "coins"
+    ],
+    "bold": [
+      "coins",
+      "glints",
+      "flares",
+      "glyph"
+    ],
+    "other": {
+      "label": "treasure",
+      "parts": [
+        "coins",
+        "glyph"
+      ]
+    }
+  }
+}

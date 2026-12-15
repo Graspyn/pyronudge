@@ -1,0 +1,6 @@
+# Python side of the texture and flipbook pipeline (pipeline/fxpipe). Install: pip install -r pipeline/requirements.txt
+numpy==2.5.3
+pillow==12.3.0
+scipy==1.18.1
+opencv-python-headless==5.0.0.93
+pytest==9.2.0

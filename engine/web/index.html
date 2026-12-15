@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FX player test</title>
+<style>
+	:root { --bg: #f4f4f2; --fg: #1d1d1f; --muted: #6b6b70; --line: #d4d4d0; --panel: #ffffff; --accent: #2f6fd0; }
+	@media (prefers-color-scheme: dark) {
+		:root { --bg: #18181a; --fg: #ececec; --muted: #9a9aa0; --line: #343438; --panel: #222225; --accent: #6aa0ff; }
+	}
+	* { box-sizing: border-box; }
+	body { margin: 0; padding: 16px; background: var(--bg); color: var(--fg); font: 14px/1.4 system-ui, sans-serif; }
+	h1 { font-size: 16px; margin: 0 0 12px; }
+	.wrap { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start; }
+	.stage { border: 1px solid var(--line); max-width: 100%; }
+	iframe { width: 640px; height: 640px; max-width: 100%; border: 0; background: #000; display: block; }
+	.side { flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+	textarea { width: 100%; height: 360px; font: 12px/1.35 ui-monospace, monospace; padding: 8px; border: 1px solid var(--line);
+		background: var(--panel); color: var(--fg); resize: vertical; }
+	.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+	button, select { font: inherit; padding: 6px 12px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); cursor: pointer; }
+	button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+	#status { color: var(--muted); font: 12px ui-monospace, monospace; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<h1>FX player test</h1>
+<div class="wrap">
+	<div class="stage"><iframe id="player" src="player.html" title="Effect player"></iframe></div>
+	<div class="side">
+		<div class="row">
+			<label for="sample">Sample</label>
+			<select id="sample"><option value="">(choose)</option></select>
+		</div>
+		<textarea id="graph" spellcheck="false" placeholder="Paste an effect graph (.fx.json) here"></textarea>
+		<div class="row">
+			<button id="load" class="primary">Load graph</button>
+			<button id="restart">Restart</button>
+		</div>
+		<div id="status">starting player...</div>
+	</div>
+</div>
+<script>
+const frame = document.getElementById("player");
+const area = document.getElementById("graph");
+const status = document.getElementById("status");
+const pick = document.getElementById("sample");
+
+function player() {
+	try { return frame.contentWindow.fxPlayer || null; } catch (e) { return null; }
+}
+
+document.getElementById("load").addEventListener("click", () => {
+	const p = player();
+	if (!p) { status.textContent = "player not ready"; return; }
+	p.load(area.value);
+});
+document.getElementById("restart").addEventListener("click", () => {
+	const p = player();
+	if (p) p.restart();
+});
+pick.addEventListener("change", async () => {
+	if (!pick.value) return;
+	const r = await fetch("samples/" + pick.value);
+	area.value = await r.text();
+});
+fetch("samples/index.json").then(r => r.json()).then(list => {
+	for (const n of list) {
+		const o = document.createElement("option");
+		o.value = n; o.textContent = n.replace(".fx.json", "");
+		pick.appendChild(o);
+	}
+}).catch(() => {});
+
+setInterval(() => {
+	const p = player();
+	if (!p) return;
+	status.textContent = "effect: " + p.name + "\nloads: " + p.loads + "   frames: " + p.frames + "   fps: " + p.fps +
+		(p.error ? "\nerror: " + p.error : "");
+}, 500);
+</script>
+</body>
+</html>

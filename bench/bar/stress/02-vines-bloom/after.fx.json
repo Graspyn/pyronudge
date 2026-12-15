@@ -1,0 +1,353 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "02-vines-bloom",
+ "name": "vines bloom",
+ "style_pack": "realistic",
+ "target": "desktop",
+ "class": "hero",
+ "role": "area",
+ "palette": "nature",
+ "seed": 7,
+ "scale": 1,
+ "tier": 2,
+ "length": 3.0,
+ "impact": 1.6,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [],
+ "layers": [
+  {
+   "type": "light",
+   "life": 3.0
+  },
+  {
+   "type": "sweep",
+   "start": 0.0,
+   "life": 3.0,
+   "ramp_lo": 0.15,
+   "ramp_hi": 0.45,
+   "width": 0.035,
+   "tip": 0.008,
+   "curves": [
+    {
+     "source": "helix",
+     "from": "target:ground",
+     "to": {
+      "anchor": "target:head",
+      "offset": [
+       0,
+       0.15,
+       0
+      ]
+     },
+     "radius": 0.32,
+     "turns": 2.5,
+     "count": 3,
+     "place": "same",
+     "vary": 0.3,
+     "mods": [
+      {
+       "type": "grow",
+       "in": 0.55,
+       "stagger": 0.15
+      },
+      {
+       "type": "wiggle",
+       "amount": 0.03
+      }
+     ]
+    }
+   ],
+   "fade_out": 0.35
+  },
+  {
+   "type": "instances",
+   "start": 0.0,
+   "life": 3.0,
+   "ramp_lo": 0.35,
+   "ramp_hi": 0.7,
+   "shape": "crescent",
+   "count": 30,
+   "size": [
+    0.12,
+    0.05,
+    0.08
+   ],
+   "size_jitter": 0.4,
+   "orient": "random",
+   "appear": 0.6,
+   "curves": [
+    {
+     "source": "helix",
+     "from": "target:ground",
+     "to": {
+      "anchor": "target:head",
+      "offset": [
+       0,
+       0.15,
+       0
+      ]
+     },
+     "radius": 0.34,
+     "turns": 2.5,
+     "count": 3,
+     "place": "same",
+     "vary": 0.3
+    }
+   ],
+   "fade_out": 0.35
+  },
+  {
+   "type": "instances",
+   "start": 1.6,
+   "life": 1.4,
+   "ramp_lo": 0.85,
+   "ramp_hi": 1.0,
+   "shape": "sphere",
+   "count": 9,
+   "size": [
+    0.09,
+    0.09,
+    0.09
+   ],
+   "size_keys": [
+    [
+     0,
+     0
+    ],
+    [
+     0.3,
+     1.3
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "orient": "up",
+   "curves": [
+    {
+     "source": "orbit",
+     "center": {
+      "anchor": "target:head",
+      "offset": [
+       0,
+       0.05,
+       0
+      ]
+     },
+     "radius": 0.3,
+     "rise": 0.25
+    }
+   ],
+   "fade_out": 0.35
+  },
+  {
+   "type": "ground_mark",
+   "start": 0.0,
+   "life": 3.0,
+   "mark": "rune",
+   "size": 1.6,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "fade_out": 0.35
+  },
+  {
+   "type": "flare",
+   "start": 1.6,
+   "life": 0.4,
+   "offset": [
+    0,
+    1.9,
+    0
+   ],
+   "size": 1.0
+  },
+  {
+   "type": "embers",
+   "start": 1.6,
+   "life": 1.4,
+   "ramp_lo": 0.7,
+   "ramp_hi": 1.0,
+   "fade_out": 0.35
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "darken"
+   ],
+   "mode": 1,
+   "offset": [
+    0,
+    0.01,
+    0
+   ],
+   "size_from": 2.2399999999999998,
+   "size_to": 2.8,
+   "size_ease": 6,
+   "fade_in": 0.03,
+   "fade_out": 0.5,
+   "start": 0.0,
+   "life": 2.9,
+   "opacity": 0.5,
+   "priority": -2,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_dust_burst",
+   "count": 6,
+   "emit": "ring",
+   "offset": [
+    0,
+    0.3,
+    0
+   ],
+   "radius": 0.8,
+   "speed_min": 0.0,
+   "speed_max": 0.3,
+   "outward": 1.3,
+   "drag": 2.0,
+   "rise": 0.15,
+   "puff_life": 1.26,
+   "life_jitter": 0.2,
+   "size_from": 1.0,
+   "size_to": 2.4,
+   "size_jitter": 0.3,
+   "fade_in": 0.05,
+   "fade_out": 0.5,
+   "color_at": 0.1,
+   "smoke_sat": 0.25,
+   "motion": 1,
+   "six_way": 1,
+   "emit_time": 0.08,
+   "start": 0.05,
+   "life": 1.4,
+   "opacity": 0.7,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "debris",
+   "count": 10,
+   "origin": [
+    0,
+    0.15,
+    0
+   ],
+   "speed_min": 3,
+   "speed_max": 7,
+   "cone_deg": 50,
+   "gravity": 15,
+   "bounce": 0.3,
+   "size": 0.16,
+   "size_jitter": 0.5,
+   "tumble": 10,
+   "color_at": 0.12,
+   "start": 0.05,
+   "life": 1.3,
+   "anchor": "target:ground",
+   "chunk": "rock",
+   "id": "chunks"
+  },
+  {
+   "type": "spark_field",
+   "count": 350,
+   "offset": [
+    0,
+    1.6,
+    0
+   ],
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "spread": 80,
+   "speed_min": 1.5,
+   "speed_max": 4,
+   "gravity": 9.8,
+   "drag": 1.2,
+   "size": 0.012,
+   "stretch": 6,
+   "heat_from": 0.9,
+   "heat_to": 0.5,
+   "start": 1.6,
+   "life": 0.9,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_smoke_puff",
+   "count": 5,
+   "emit": "point",
+   "offset": [
+    0,
+    1.4,
+    0
+   ],
+   "radius": 0.6,
+   "speed_min": 0.0,
+   "speed_max": 0.3,
+   "outward": 0.8,
+   "drag": 2.0,
+   "rise": 0.15,
+   "puff_life": 1.1700000000000002,
+   "life_jitter": 0.2,
+   "size_from": 0.6,
+   "size_to": 1.4,
+   "size_jitter": 0.3,
+   "fade_in": 0.05,
+   "fade_out": 0.6,
+   "color_at": 0.1,
+   "smoke_sat": 0.15,
+   "motion": 1,
+   "six_way": 1,
+   "emit_time": 0.08,
+   "start": 1.6,
+   "life": 1.3,
+   "opacity": 0.35,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "embers",
+   "count": 220,
+   "offset": [
+    0,
+    1.8,
+    0
+   ],
+   "extents": [
+    0.8,
+    0.6,
+    0.8
+   ],
+   "gravity": -0.2,
+   "heat_from": 0.9,
+   "heat_to": 0.6,
+   "start": 1.6,
+   "life": 1.35,
+   "anchor": "target:ground",
+   "fade_out": 0.35
+  }
+ ],
+ "stage": {
+  "target": {
+   "animation": "hit_light",
+   "motions": [
+    {
+     "type": "freeze",
+     "start": 0.8,
+     "end": 3.0,
+     "rate": 0.1
+    }
+   ]
+  }
+ }
+}

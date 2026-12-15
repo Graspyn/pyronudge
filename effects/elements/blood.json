@@ -1,0 +1,375 @@
+{
+  "format": "fxelementkit",
+  "version": 1,
+  "element": "blood",
+  "palette": "blood",
+  "title": "Blood: droplets, splats and a dark red mist",
+  "words": [
+    "blood*",
+    "bleed*",
+    "crimson",
+    "gore",
+    "vampir*",
+    "sanguine",
+    "blut*"
+  ],
+  "signature": [
+    "droplet",
+    "splat",
+    "puddle",
+    "^drop$",
+    "pt_drop"
+  ],
+  "signature_types": [],
+  "replace": {
+    "shape": {
+      "realistic": "lib_shape_droplet",
+      "stylized": "lib_shape_droplet_toon"
+    },
+    "puff": {
+      "realistic": "lib_sim_smoke_puff",
+      "stylized": "lib_sim_smoke_puff_toon"
+    },
+    "single": {
+      "realistic": "lib_pt_bubble",
+      "stylized": "pt_drop"
+    }
+  },
+  "mark": {
+    "ground_mark": {
+      "texture": "lib_pt_scorch",
+      "glow": 0.3,
+      "glow_end": 0,
+      "cool_time": 1.0,
+      "ramp_lo": 0.1,
+      "ramp_hi": 0.5
+    },
+    "sprite": {
+      "realistic": {
+        "textures": [
+          "lib_pt_scorch"
+        ],
+        "ramp_lo": 0.1,
+        "ramp_hi": 0.5
+      },
+      "stylized": {
+        "textures": [
+          "pt_puddle_c"
+        ],
+        "ramp_lo": 0.1,
+        "ramp_hi": 0.5
+      }
+    }
+  },
+  "swaps": [
+    {
+      "label": "dust to red mist",
+      "textures": [
+        "^lib_sim_dust",
+        "^lib_lit_dust",
+        "^lib_fb_dust",
+        "^lib_pt_dust_cloud$",
+        "^fb_dust_sty"
+      ],
+      "to": {
+        "realistic": "lib_sim_smoke_puff",
+        "stylized": "lib_sim_smoke_puff_toon"
+      },
+      "set": {
+        "ramp_lo": 0.15,
+        "ramp_hi": 0.55,
+        "opacity": 0.45
+      }
+    },
+    {
+      "label": "smoke to red mist",
+      "types": [
+        "smoke"
+      ],
+      "set": {
+        "color_at": 0.4,
+        "smoke_sat": 0.7
+      }
+    }
+  ],
+  "parts": {
+    "droplets": {
+      "label": "flying droplets",
+      "tag": "droplets",
+      "place": "hit",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "textures": [
+            "lib_shape_droplet"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "orient": 1,
+          "count": 16,
+          "origin": [
+            0,
+            0.4,
+            0
+          ],
+          "origin_radius": 0.4,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 70,
+          "speed_min": 2.5,
+          "speed_max": 6,
+          "gravity": 13,
+          "drag": 0.8,
+          "bounce": 0.25,
+          "friction": 0.5,
+          "life_min": 0.45,
+          "size": 0.09,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 0,
+          "cell_rate": 0,
+          "heat_min": 0.35,
+          "heat_max": 0.7,
+          "shrink": 0.3,
+          "life": 0.9
+        },
+        "stylized": {
+          "type": "sparks",
+          "textures": [
+            "lib_shape_droplet_toon"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "orient": 1,
+          "count": 16,
+          "origin": [
+            0,
+            0.4,
+            0
+          ],
+          "origin_radius": 0.4,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 70,
+          "speed_min": 2.5,
+          "speed_max": 6,
+          "gravity": 13,
+          "drag": 0.8,
+          "bounce": 0.25,
+          "friction": 0.5,
+          "life_min": 0.45,
+          "size": 0.135,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 0,
+          "cell_rate": 0,
+          "heat_min": 0.35,
+          "heat_max": 0.7,
+          "shrink": 0.3,
+          "life": 0.9,
+          "toon": true,
+          "outline": 0.22
+        }
+      }
+    },
+    "splats": {
+      "label": "splats on the ground",
+      "tag": "splats",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "textures": [
+            "lib_shape_splat"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "orient": 1,
+          "count": 5,
+          "origin": [
+            0,
+            0.03,
+            0
+          ],
+          "origin_radius": 1.0,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 5,
+          "speed_min": 0,
+          "speed_max": 0.05,
+          "gravity": 0,
+          "drag": 4,
+          "life_min": 1.2,
+          "size": 0.28,
+          "size_jitter": 0.4,
+          "stretch": 1,
+          "spin_speed": 0,
+          "delay_jitter": 0.2,
+          "heat_min": 0.2,
+          "heat_max": 0.5,
+          "shrink": 0.1,
+          "start": 0.15,
+          "life": 1.8
+        },
+        "stylized": {
+          "type": "sparks",
+          "textures": [
+            "lib_shape_splat_toon"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "orient": 1,
+          "count": 5,
+          "origin": [
+            0,
+            0.03,
+            0
+          ],
+          "origin_radius": 1.0,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 5,
+          "speed_min": 0,
+          "speed_max": 0.05,
+          "gravity": 0,
+          "drag": 4,
+          "life_min": 1.2,
+          "size": 0.42,
+          "size_jitter": 0.4,
+          "stretch": 1,
+          "spin_speed": 0,
+          "delay_jitter": 0.2,
+          "heat_min": 0.2,
+          "heat_max": 0.5,
+          "shrink": 0.1,
+          "start": 0.15,
+          "life": 1.8,
+          "toon": true,
+          "outline": 0.22
+        }
+      }
+    },
+    "mist": {
+      "label": "red mist",
+      "tag": "mist",
+      "place": "hit",
+      "layer": {
+        "realistic": {
+          "type": "sprite",
+          "grid": [
+            8,
+            8
+          ],
+          "frames": 64,
+          "count": 4,
+          "offset": [
+            0,
+            0.9,
+            0
+          ],
+          "spread": 0.9,
+          "on_ring": true,
+          "outward": 0.5,
+          "rise": 0.15,
+          "size_from": 0.8,
+          "size_to": 1.6,
+          "size_jitter": 0.3,
+          "fade_out": 0.4,
+          "delay_jitter": 0.08,
+          "fb_rate": 0,
+          "start": 0.03,
+          "life": 1.0,
+          "ramp_lo": 0.15,
+          "ramp_hi": 0.55,
+          "opacity": 0.45,
+          "textures": [
+            "lib_sim_smoke_puff"
+          ],
+          "motion": 1.0
+        },
+        "stylized": {
+          "type": "sprite",
+          "grid": [
+            8,
+            8
+          ],
+          "frames": 64,
+          "count": 4,
+          "offset": [
+            0,
+            0.9,
+            0
+          ],
+          "spread": 0.9,
+          "on_ring": true,
+          "outward": 0.5,
+          "rise": 0.15,
+          "size_from": 0.8,
+          "size_to": 1.6,
+          "size_jitter": 0.3,
+          "fade_out": 0.4,
+          "delay_jitter": 0.08,
+          "fb_rate": 0,
+          "start": 0.03,
+          "life": 1.0,
+          "ramp_lo": 0.15,
+          "ramp_hi": 0.55,
+          "opacity": 0.45,
+          "textures": [
+            "lib_sim_smoke_puff_toon"
+          ],
+          "toon": true,
+          "outline": 0.22
+        }
+      }
+    }
+  },
+  "light": {
+    "color_at": 0.5
+  },
+  "sound": {
+    "cues": [
+      "hit",
+      "drips"
+    ],
+    "words": "wet, visceral splatter"
+  },
+  "directions": {
+    "close": [
+      "droplets",
+      "mist"
+    ],
+    "bold": [
+      "droplets",
+      "splats",
+      "mist"
+    ],
+    "other": {
+      "label": "crimson mist",
+      "parts": [
+        "mist",
+        "splats"
+      ]
+    }
+  }
+}

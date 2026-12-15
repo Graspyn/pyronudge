@@ -1,0 +1,11 @@
+{
+ "brief": "A swarm of shards forms a giant hand that grabs the target",
+ "look": "semi_real",
+ "changes": [
+  "Grit: the shards gather from a cloud of GPU sparks; the grab lands with a spark burst, dust, rock chunks, a lit arcane swirl and shimmer round the caught body.",
+  "Perf: the hand was over the CPU budget (420 script-posed shards); now 38 larger shards per finger (228), with the small pieces on the GPU.",
+  "Timing: the grip and the swirl fade out after the grab instead of cutting off."
+ ],
+ "verdict": "better",
+ "note": "The stress set is all semi-real (realistic pack): the first builds had the hard shapes but little of the look (few layers, no grit, tails that stopped at the last frame). The after builds keep the shapes and add the grit the look asks for."
+}

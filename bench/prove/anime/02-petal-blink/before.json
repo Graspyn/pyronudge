@@ -1,0 +1,16 @@
+{
+ "rounds": 3,
+ "score": 10,
+ "verdict": "at the bar",
+ "criteria": {
+  "shape": 10,
+  "palette": 10,
+  "timing": 10,
+  "density": 10,
+  "readability": 10,
+  "perf": 10
+ },
+ "eye": "below",
+ "note": "green leaves not pink, hero does not vanish, reads as slide",
+ "sheet": "before/anime_02-petal-blink.jpg"
+}

@@ -1,0 +1,11 @@
+{
+ "brief": "A boulder lands on the target and breaks into chunks",
+ "look": "stylized",
+ "changes": [
+  "Brief: there was no boulder, only the landing; a big toon rock now falls onto the target (following it as it is knocked down) and breaks into bouncing chunks; the impact moves from 0.3 s to the landing at 0.8 s.",
+  "Readability: the inked impact frame filled the whole game view at the peak; on a phone screen the shake carries the hit, so it is gone.",
+  "Timing: the darkened ground and the crater ran to the last frame and dropped; they settle out before it now."
+ ],
+ "verdict": "better",
+ "note": "There is a boulder now; the impact sits on its landing."
+}

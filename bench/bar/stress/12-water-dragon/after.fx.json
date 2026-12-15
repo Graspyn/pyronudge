@@ -1,0 +1,390 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "12-water-dragon",
+ "name": "water dragon",
+ "style_pack": "realistic",
+ "target": "desktop",
+ "class": "hero",
+ "role": "area",
+ "palette": "team_blue",
+ "seed": 12,
+ "scale": 1,
+ "tier": 2,
+ "length": 3.2,
+ "impact": 2.3,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [],
+ "stage": {
+  "target": {
+   "animation": "hit_heavy",
+   "motions": [
+    {
+     "type": "knockback",
+     "start": 2.3,
+     "end": 2.9,
+     "distance": 1.6,
+     "height": 0.8,
+     "tumble": 60
+    }
+   ]
+  }
+ },
+ "layers": [
+  {
+   "type": "light",
+   "life": 3.2
+  },
+  {
+   "type": "water",
+   "start": 0.0,
+   "life": 2.9,
+   "offset": [
+    -1.3,
+    0,
+    1.2
+   ],
+   "radius": 0.95,
+   "keys": {
+    "swell": [
+     [
+      0,
+      0
+     ],
+     [
+      0.15,
+      0.6
+     ],
+     [
+      0.45,
+      0.2
+     ]
+    ],
+    "whirl": [
+     [
+      0,
+      0
+     ],
+     [
+      0.2,
+      0.5
+     ],
+     [
+      0.6,
+      0.2
+     ]
+    ]
+   },
+   "fade_out": 0.3
+  },
+  {
+   "type": "sweep",
+   "start": 0.4,
+   "life": 2.6,
+   "ramp_lo": 0.35,
+   "ramp_hi": 0.85,
+   "width": 0.4,
+   "tip": 0.02,
+   "width_keys": [
+    [
+     0,
+     0.15
+    ],
+    [
+     0.75,
+     1.0
+    ],
+    [
+     0.9,
+     1.35
+    ],
+    [
+     1,
+     0.4
+    ]
+   ],
+   "roughness": 0.1,
+   "specular": 0.9,
+   "rim": 0.8,
+   "fade_out": 0.08,
+   "material": {
+    "base": {
+     "tex": "noise_fbm",
+     "scale": [
+      8,
+      1
+     ],
+     "scroll": [
+      -1.5,
+      0
+     ]
+    }
+   },
+   "curves": [
+    {
+     "source": "join",
+     "parts": [
+      {
+       "source": "helix",
+       "from": [
+        -1.3,
+        -0.4,
+        1.2
+       ],
+       "to": [
+        -1.3,
+        2.8,
+        1.2
+       ],
+       "radius": 0.5,
+       "turns": 1.25
+      },
+      {
+       "source": "path",
+       "from": [
+        -1.3,
+        2.8,
+        1.2
+       ],
+       "to": "target:chest",
+       "arc": 0.6
+      }
+     ],
+     "mods": [
+      {
+       "type": "travel",
+       "body": 0.45,
+       "in": 0.85,
+       "ease": 1.2
+      },
+      {
+       "type": "wiggle",
+       "amount": 0.08,
+       "freq": 2,
+       "speed": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "sprite",
+   "start": 0.3,
+   "life": 1.4,
+   "textures": [
+    "lib_sim_splash"
+   ],
+   "grid": [
+    8,
+    8
+   ],
+   "frames": 64,
+   "count": 4,
+   "offset": [
+    -1.3,
+    0.2,
+    1.2
+   ],
+   "spread": 0.5,
+   "on_ring": true,
+   "size_from": 1.0,
+   "size_to": 1.4,
+   "random_spin": false,
+   "delay_jitter": 0.05,
+   "fb_rate": 0,
+   "motion": 1,
+   "ramp_lo": 0.5,
+   "ramp_hi": 1.0
+  },
+  {
+   "type": "sprite",
+   "start": 2.3,
+   "life": 1.0,
+   "textures": [
+    "lib_sim_splash"
+   ],
+   "grid": [
+    8,
+    8
+   ],
+   "frames": 64,
+   "count": 3,
+   "offset": [
+    0,
+    1.0,
+    0
+   ],
+   "spread": 0.4,
+   "on_ring": false,
+   "size_from": 1.2,
+   "size_to": 1.8,
+   "random_spin": false,
+   "delay_jitter": 0.05,
+   "fb_rate": 0,
+   "motion": 1,
+   "ramp_lo": 0.5,
+   "ramp_hi": 1.0,
+   "fade_out": 0.35
+  },
+  {
+   "type": "shake",
+   "start": 2.3,
+   "life": 0.35,
+   "amplitude": 0.09
+  },
+  {
+   "type": "hitflash",
+   "start": 2.3,
+   "life": 0.25
+  },
+  {
+   "type": "light",
+   "start": 2.3,
+   "life": 1.2,
+   "offset": [
+    0,
+    1.1,
+    0
+   ],
+   "energy": 3.0,
+   "pop": 0.02,
+   "decay": 0.5,
+   "light_range": 4.5
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "darken"
+   ],
+   "mode": 1,
+   "offset": [
+    0,
+    0.01,
+    0
+   ],
+   "size_from": 2.2399999999999998,
+   "size_to": 2.8,
+   "size_ease": 6,
+   "fade_in": 0.03,
+   "fade_out": 0.5,
+   "start": 0.0,
+   "life": 3.0,
+   "opacity": 0.5,
+   "priority": -2,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "spark_field",
+   "count": 500,
+   "offset": [
+    0,
+    0.3,
+    0
+   ],
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "spread": 60,
+   "speed_min": 2,
+   "speed_max": 6,
+   "gravity": 9.8,
+   "drag": 1.2,
+   "size": 0.014,
+   "stretch": 6,
+   "heat_from": 0.9,
+   "heat_to": 0.6,
+   "start": 0.3,
+   "life": 1.0,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "spark_field",
+   "count": 700,
+   "offset": [
+    0,
+    0.3,
+    0
+   ],
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "spread": 70,
+   "speed_min": 3,
+   "speed_max": 8,
+   "gravity": 9.8,
+   "drag": 1.2,
+   "size": 0.014,
+   "stretch": 6,
+   "heat_from": 0.95,
+   "heat_to": 0.6,
+   "start": 2.3,
+   "life": 0.8,
+   "anchor": "target:ground",
+   "fade_out": 0.35
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_ice_mist",
+   "count": 6,
+   "emit": "ring",
+   "offset": [
+    0,
+    0.25,
+    0
+   ],
+   "radius": 0.9,
+   "speed_min": 0.0,
+   "speed_max": 0.3,
+   "outward": 2.0,
+   "drag": 2.0,
+   "rise": 0.15,
+   "puff_life": 0.81,
+   "life_jitter": 0.2,
+   "size_from": 1.2,
+   "size_to": 2.6,
+   "size_jitter": 0.3,
+   "fade_in": 0.05,
+   "fade_out": 0.6,
+   "color_at": 0.4,
+   "smoke_sat": 0.3,
+   "motion": 1,
+   "six_way": 1,
+   "emit_time": 0.08,
+   "start": 2.3,
+   "life": 0.9,
+   "opacity": 0.5,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "debris",
+   "count": 8,
+   "origin": [
+    0,
+    0.15,
+    0
+   ],
+   "speed_min": 3,
+   "speed_max": 7,
+   "cone_deg": 50,
+   "gravity": 15,
+   "bounce": 0.3,
+   "size": 0.16,
+   "size_jitter": 0.5,
+   "tumble": 10,
+   "color_at": 0.12,
+   "start": 2.3,
+   "life": 0.9,
+   "anchor": "target:ground",
+   "chunk": "rock",
+   "id": "chunks"
+  }
+ ]
+}

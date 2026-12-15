@@ -1,0 +1,402 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "painterly__campfire",
+  "name": "painterly__campfire",
+  "style_pack": "painterly",
+  "target": "mobile",
+  "class": "medium",
+  "role": "area",
+  "palette": "fire",
+  "seed": 7,
+  "scale": 1,
+  "tier": 2,
+  "length": 2.4,
+  "impact": 0,
+  "focus": [
+    0,
+    0.6,
+    0
+  ],
+  "tags": [
+    "campfire",
+    "painterly"
+  ],
+  "stage": {
+    "ground": "calm",
+    "target": {
+      "character": "none"
+    },
+    "backdrop": "calm",
+    "performer": {
+      "character": "none"
+    }
+  },
+  "layers": [
+    {
+      "type": "sprite",
+      "textures": [
+        "darken"
+      ],
+      "mode": 1,
+      "offset": [
+        0,
+        0.01,
+        0
+      ],
+      "size_from": 1.8,
+      "size_to": 1.8,
+      "life": 2.4,
+      "opacity": 0.5,
+      "priority": -2
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "mode": 1,
+      "offset": [
+        0,
+        0.02,
+        0
+      ],
+      "size_from": 3.6,
+      "size_to": 3.6,
+      "life": 2.4,
+      "ramp_lo": 0.5,
+      "ramp_hi": 0.8,
+      "opacity": 0.3
+    },
+    {
+      "type": "mesh",
+      "shape": "cylinder",
+      "segments": 10,
+      "rings": 2,
+      "offset": [
+        0,
+        0.08,
+        0
+      ],
+      "rotate_deg": [
+        90,
+        30,
+        0
+      ],
+      "size": [
+        0.09,
+        1,
+        0.09
+      ],
+      "material": {},
+      "start": 0,
+      "life": 2.4,
+      "ramp_lo": 0,
+      "ramp_hi": 0.06,
+      "toon": true,
+      "outline": 0.08
+    },
+    {
+      "type": "mesh",
+      "shape": "cylinder",
+      "segments": 10,
+      "rings": 2,
+      "offset": [
+        0,
+        0.08,
+        0
+      ],
+      "rotate_deg": [
+        90,
+        -40,
+        0
+      ],
+      "size": [
+        0.09,
+        1,
+        0.09
+      ],
+      "material": {},
+      "start": 0,
+      "life": 2.4,
+      "ramp_lo": 0,
+      "ramp_hi": 0.06,
+      "toon": true,
+      "outline": 0.08
+    },
+    {
+      "type": "mesh",
+      "shape": "cylinder",
+      "segments": 10,
+      "rings": 2,
+      "offset": [
+        0,
+        0.08,
+        0
+      ],
+      "rotate_deg": [
+        90,
+        95,
+        0
+      ],
+      "size": [
+        0.09,
+        1,
+        0.09
+      ],
+      "material": {},
+      "start": 0,
+      "life": 2.4,
+      "ramp_lo": 0,
+      "ramp_hi": 0.06,
+      "toon": true,
+      "outline": 0.08
+    },
+    {
+      "type": "smoke",
+      "count": 60,
+      "emit": "point",
+      "offset": [
+        0,
+        0.2,
+        0
+      ],
+      "radius": 0.22,
+      "emit_time": 2.4,
+      "spread": 8,
+      "speed_min": 1.2,
+      "speed_max": 2,
+      "drag": 1,
+      "rise": 1.6,
+      "puff_life": 0.55,
+      "life_jitter": 0.3,
+      "size_from": 0.6,
+      "size_to": 0.18,
+      "grow": 1,
+      "spin": 1,
+      "color_at": 0.5,
+      "smoke_sat": 0.6,
+      "heat_from": 1,
+      "heat_to": 0.5,
+      "heat": 2.2,
+      "heat_decay": 4,
+      "toon_steps": 4,
+      "toon_outline": 0,
+      "start": 0,
+      "life": 2.4,
+      "toon": true,
+      "outline": 0.08
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "flame",
+        "pt_flame_a",
+        "pt_flame_b",
+        "pt_flame_c"
+      ],
+      "orient": 1,
+      "count": 70,
+      "origin": [
+        0,
+        0.2,
+        0
+      ],
+      "origin_radius": 0.22,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "cone_deg": 8,
+      "speed_min": 1,
+      "speed_max": 1.8,
+      "gravity": -1,
+      "drag": 1,
+      "life_min": 0.35,
+      "size": 0.7,
+      "size_jitter": 0.3,
+      "stretch": 1,
+      "spin_speed": 0,
+      "delay_jitter": 1,
+      "heat_min": 0.55,
+      "heat_max": 1,
+      "shrink": 0.9,
+      "start": 0,
+      "life": 2.4,
+      "toon": true,
+      "outline": 0.08
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "lib_shape_ember_toon"
+      ],
+      "orient": 1,
+      "count": 34,
+      "origin": [
+        0,
+        0.4,
+        0
+      ],
+      "origin_radius": 0.3,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "cone_deg": 15,
+      "speed_min": 1,
+      "speed_max": 2.2,
+      "gravity": -0.5,
+      "drag": 0.3,
+      "life_min": 0.7,
+      "size": 0.12,
+      "size_jitter": 0.4,
+      "stretch": 1,
+      "delay_jitter": 1,
+      "heat_min": 0.7,
+      "heat_max": 1,
+      "cells": [
+        4,
+        4
+      ],
+      "cell_rate": 16,
+      "turbulence": 2,
+      "start": 0,
+      "life": 2.4,
+      "toon": true,
+      "outline": 0.08
+    },
+    {
+      "type": "smoke",
+      "count": 14,
+      "emit": "point",
+      "offset": [
+        0,
+        1.3,
+        0
+      ],
+      "radius": 0.15,
+      "emit_time": 2.2,
+      "spread": 10,
+      "speed_min": 0.4,
+      "speed_max": 0.8,
+      "drag": 0.5,
+      "rise": 0.6,
+      "puff_life": 1.4,
+      "size_from": 0.35,
+      "size_to": 1.1,
+      "color_at": 0.6,
+      "smoke_sat": 0.2,
+      "toon_steps": 4,
+      "toon_outline": 0,
+      "start": 0,
+      "life": 2.4,
+      "opacity": 0.5,
+      "toon": true,
+      "outline": 0.08
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "lib_shape_rock_toon"
+      ],
+      "orient": 1,
+      "count": 9,
+      "origin": [
+        0,
+        0.05,
+        0
+      ],
+      "origin_radius": 0.7,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "cone_deg": 1,
+      "flat": 1,
+      "speed_min": 0,
+      "speed_max": 0,
+      "gravity": 0,
+      "drag": 0,
+      "life_min": 2.4,
+      "size": 0.3,
+      "size_jitter": 0.3,
+      "stretch": 1,
+      "spin_speed": 0,
+      "heat_min": 0.05,
+      "heat_max": 0.15,
+      "shrink": 0,
+      "cells": [
+        4,
+        4
+      ],
+      "start": 0,
+      "life": 2.4,
+      "toon": true,
+      "outline": 0.08
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_brush_dab"
+      ],
+      "count": 5,
+      "spread": 0.9,
+      "outward": 1.6,
+      "rise": 1.2,
+      "size_from": 0.35,
+      "size_to": 0.7,
+      "size_jitter": 0.4,
+      "heat_jitter": 0.3,
+      "fade_out": 0.5,
+      "random_spin": true,
+      "delay_jitter": 0.15,
+      "start": 0.0,
+      "life": 2.4,
+      "ramp_lo": 0.5,
+      "ramp_hi": 0.95,
+      "opacity": 0.85,
+      "anchor": "root"
+    },
+    {
+      "type": "grade",
+      "lift": [
+        0.03,
+        0.02,
+        0
+      ],
+      "gamma": [
+        1,
+        1,
+        1
+      ],
+      "gain": [
+        1.02,
+        1,
+        0.96
+      ],
+      "saturation": 0.9,
+      "contrast": 0.95,
+      "amount": 1,
+      "fade_in": 0,
+      "fade_out": 0.15,
+      "start": 0,
+      "life": 2.4
+    },
+    {
+      "type": "stylize",
+      "amount": 1,
+      "fade_in": 0,
+      "fade_out": 0.15,
+      "paint": 4,
+      "edges": 0,
+      "grain": 0.12,
+      "boil": 3,
+      "start": 0,
+      "life": 2.4
+    }
+  ]
+}

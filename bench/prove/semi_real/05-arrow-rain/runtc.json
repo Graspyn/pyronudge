@@ -1,0 +1,27 @@
+{
+ "effectId": "01a2748d-1bf8-7096-b647-1daf62cbb4e4",
+ "rounds": 5,
+ "forced": false,
+ "eye": "at",
+ "note": "Thirty-nine arrows with red and white feathers land in two waves and stay stuck round the target with dust and grit. No scorch splat this time. The arrows leave a little abruptly.",
+ "exemplar": "realistic__projectile",
+ "recipesReturned": [],
+ "recipesUsed": [],
+ "calls": {
+  "total": 26,
+  "plan_parts": 1,
+  "get_effect_catalogue": 1,
+  "compose_effect": 1,
+  "use_exemplar": 1,
+  "edits": 5,
+  "make_mesh": 2,
+  "get_effect": 5,
+  "update_effect_layers": 3,
+  "set_stage": 1,
+  "render_clip": 3,
+  "check_bar": 3,
+  "auto_sound": 2,
+  "finish_effect": 2,
+  "look_check": 1
+ }
+}

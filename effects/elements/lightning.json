@@ -1,0 +1,366 @@
+{
+  "format": "fxelementkit",
+  "version": 1,
+  "element": "lightning",
+  "palette": "lightning",
+  "title": "Lightning: arcs, a bolt, sizzling sparks and a burnt crack",
+  "words": [
+    "lightning",
+    "electric*",
+    "thunder*",
+    "volt*",
+    "storm*",
+    "zap*",
+    "static",
+    "blitz*",
+    "elektr*",
+    "donner*",
+    "strom"
+  ],
+  "signature": [
+    "(^|_)arc(_|$)",
+    "bolt",
+    "lightning",
+    "zap"
+  ],
+  "signature_types": [],
+  "replace": {
+    "shape": {
+      "realistic": "lib_shape_arc",
+      "stylized": "lib_shape_arc_toon"
+    },
+    "puff": {
+      "realistic": "lib_sim_smoke_puff",
+      "stylized": "lib_sim_smoke_puff_toon"
+    },
+    "single": {
+      "realistic": "lib_pt_lightning_branch",
+      "stylized": "lib_pt_lightning_branch"
+    }
+  },
+  "mark": {
+    "ground_mark": {
+      "texture": "lib_crack_radial",
+      "glow": 1.3,
+      "glow_end": 0,
+      "cool_time": 0.5,
+      "glow_ramp_lo": 0.6
+    },
+    "sprite": {
+      "realistic": {
+        "textures": [
+          "lib_crack_radial"
+        ],
+        "ramp_lo": 0.4,
+        "ramp_hi": 1.0
+      },
+      "stylized": {
+        "textures": [
+          "crack_glow"
+        ],
+        "ramp_lo": 0.4,
+        "ramp_hi": 1.0
+      }
+    }
+  },
+  "swaps": [
+    {
+      "label": "dust thinned to ozone haze",
+      "textures": [
+        "^lib_sim_dust",
+        "^lib_lit_dust",
+        "^lib_fb_dust",
+        "^lib_pt_dust_cloud$",
+        "^fb_dust_sty"
+      ],
+      "set": {
+        "opacity": 0.35,
+        "ramp_lo": 0.3,
+        "ramp_hi": 0.6
+      }
+    },
+    {
+      "label": "sparks hotter and faster",
+      "types": [
+        "spark_field"
+      ],
+      "set": {
+        "heat_from": 1,
+        "heat_to": 0.8,
+        "stretch": 8
+      }
+    }
+  ],
+  "parts": {
+    "arcs": {
+      "label": "crawling arcs",
+      "tag": "arcs",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "textures": [
+            "lib_shape_arc"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "orient": 1,
+          "count": 12,
+          "origin": [
+            0,
+            0.3,
+            0
+          ],
+          "origin_radius": 1.0,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 90,
+          "speed_min": 0,
+          "speed_max": 0.4,
+          "gravity": 0,
+          "drag": 0,
+          "life_min": 0.06,
+          "size": 0.55,
+          "size_jitter": 0.4,
+          "stretch": 1,
+          "spin_speed": 0,
+          "delay_jitter": 0.5,
+          "cell_rate": 30,
+          "heat_min": 0.85,
+          "heat_max": 1.0,
+          "shrink": 0,
+          "start": 0.02,
+          "life": 0.18,
+          "additive": true
+        },
+        "stylized": {
+          "type": "sparks",
+          "textures": [
+            "lib_shape_arc_toon"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "orient": 1,
+          "count": 8,
+          "origin": [
+            0,
+            0.3,
+            0
+          ],
+          "origin_radius": 1.0,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 90,
+          "speed_min": 0,
+          "speed_max": 0.4,
+          "gravity": 0,
+          "drag": 0,
+          "life_min": 0.06,
+          "size": 0.8,
+          "size_jitter": 0.4,
+          "stretch": 1,
+          "spin_speed": 0,
+          "delay_jitter": 0.5,
+          "cell_rate": 30,
+          "heat_min": 0.85,
+          "heat_max": 1.0,
+          "shrink": 0,
+          "start": 0.02,
+          "life": 0.18,
+          "additive": true
+        }
+      }
+    },
+    "floor_arcs": {
+      "label": "arcs racing over the floor",
+      "tag": "bolt",
+      "place": "ground",
+      "layer": {
+        "type": "lightning2",
+        "mode": "floor",
+        "count": 5,
+        "branches": 2,
+        "jag": 0.3,
+        "thickness": 0.04,
+        "radius": 2.0,
+        "grow": 0.3,
+        "fade_out": 0.5,
+        "hot": 0.2,
+        "glow": 1.2,
+        "glow_opacity": 0.35,
+        "start": 0.03,
+        "life": 0.6,
+        "intensity": 2.2
+      }
+    },
+    "bolt": {
+      "label": "a bolt from above",
+      "tag": "bolt",
+      "place": "ground",
+      "layer": {
+        "type": "lightning2",
+        "mode": "path",
+        "from": [
+          0.4,
+          7,
+          -0.3
+        ],
+        "to": [
+          0,
+          0.02,
+          0
+        ],
+        "count": 1,
+        "branches": 3,
+        "jag": 0.22,
+        "detail": 6,
+        "flicker": 0.05,
+        "thickness": 0.09,
+        "halo": 4.5,
+        "halo_opacity": 0.35,
+        "fade_out": 0.3,
+        "hot": 0.3,
+        "glow": 1.8,
+        "glow_opacity": 0.5,
+        "start": -0.04,
+        "life": 0.3,
+        "intensity": 2.8
+      }
+    },
+    "sizzle": {
+      "label": "sizzling sparks",
+      "tag": "glints",
+      "place": "hit",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "textures": [
+            "lib_shape_spark"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "orient": 0,
+          "count": 18,
+          "origin": [
+            0,
+            0.4,
+            0
+          ],
+          "origin_radius": 0.3,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 80,
+          "speed_min": 3,
+          "speed_max": 8,
+          "gravity": 6,
+          "drag": 2,
+          "life_min": 0.15,
+          "size": 0.08,
+          "size_jitter": 0.4,
+          "stretch": 4,
+          "heat_min": 0.8,
+          "heat_max": 1.0,
+          "shrink": 0.6,
+          "life": 0.45,
+          "additive": true
+        },
+        "stylized": {
+          "type": "sparks",
+          "textures": [
+            "spark_ck"
+          ],
+          "count": 14,
+          "origin": [
+            0,
+            0.4,
+            0
+          ],
+          "origin_radius": 0.3,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 80,
+          "speed_min": 3,
+          "speed_max": 8,
+          "gravity": 6,
+          "drag": 2,
+          "life_min": 0.15,
+          "size": 0.12,
+          "stretch": 4,
+          "heat_min": 0.8,
+          "heat_max": 1.0,
+          "shrink": 0.6,
+          "life": 0.45,
+          "additive": true
+        }
+      }
+    },
+    "flash": {
+      "label": "an electric flash",
+      "tag": "flares",
+      "place": "hit",
+      "layer": {
+        "type": "flare",
+        "offset": [
+          0,
+          0.5,
+          0
+        ],
+        "size": 1.8,
+        "streak": 5,
+        "pop": 0.02,
+        "decay": 0.1,
+        "life": 0.18,
+        "intensity": 3.2
+      }
+    }
+  },
+  "light": {
+    "color_at": 0.9,
+    "flicker": 0.8
+  },
+  "sound": {
+    "cues": [
+      "zap",
+      "sizzle"
+    ],
+    "words": "electric, crackling, thunder snap"
+  },
+  "directions": {
+    "close": [
+      "arcs",
+      "sizzle"
+    ],
+    "bold": [
+      "bolt",
+      "arcs",
+      "floor_arcs",
+      "sizzle",
+      "flash"
+    ],
+    "other": {
+      "label": "storm",
+      "parts": [
+        "bolt",
+        "floor_arcs"
+      ]
+    }
+  }
+}

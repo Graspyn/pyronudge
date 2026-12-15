@@ -1,0 +1,304 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "stylized__shield_block",
+ "name": "Bubble trap",
+ "style_pack": "stylized-mobile",
+ "target": "mobile",
+ "class": "light",
+ "role": "area",
+ "palette": "team_blue",
+ "seed": 7,
+ "scale": 1,
+ "tier": 2,
+ "length": 2.65,
+ "impact": 0.35,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [
+  "shield_block",
+  "stylized"
+ ],
+ "stage": {
+  "ground": "meadow",
+  "target": {
+   "motions": [
+    {
+     "bob": 0.08,
+     "end": 1.9,
+     "back": 0.3,
+     "tilt": 8,
+     "type": "lift",
+     "start": 0.55,
+     "height": 1
+    }
+   ],
+   "animation": "hit_light",
+   "character": "default:target"
+  },
+  "backdrop": "meadow",
+  "performer": {
+   "animation": "cast",
+   "character": "default:fighter"
+  }
+ },
+ "layers": [
+  {
+   "type": "sparks",
+   "textures": [
+    "bubble"
+   ],
+   "count": 14,
+   "origin": [
+    0,
+    0.2,
+    0
+   ],
+   "origin_radius": 0.7,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 25,
+   "speed_min": 0.6,
+   "speed_max": 1.4,
+   "gravity": -0.3,
+   "drag": 0.5,
+   "life_min": 0.5,
+   "size": 0.18,
+   "size_jitter": 0.5,
+   "delay_jitter": 0.2,
+   "heat_min": 0.7,
+   "heat_max": 0.9,
+   "start": 0.1,
+   "life": 0.6,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "mesh",
+   "shape": "sphere",
+   "offset": [
+    0,
+    0.15,
+    0
+   ],
+   "size": [
+    1.5,
+    1.8,
+    1.5
+   ],
+   "spin": [
+    0,
+    30,
+    0
+   ],
+   "fade_in": 0.05,
+   "fade_out": 0.04,
+   "material": {
+    "base": {
+     "tex": "noise_fbm",
+     "scale": [
+      2,
+      2
+     ],
+     "scroll": [
+      0.15,
+      0.1
+     ],
+     "r_alpha": 0.25
+    },
+    "fresnel": {
+     "glow": 0.7,
+     "power": 2.2,
+     "amount": 1
+    }
+   },
+   "start": 0.35,
+   "life": 1.65,
+   "additive": true,
+   "ramp_lo": 0.45,
+   "ramp_hi": 1,
+   "opacity": 0.85,
+   "anchor": "target:hips",
+   "anchor_follow": "continuous",
+   "pop_in": 0.22,
+   "pop_ease": "back",
+   "pop_amount": 0.5,
+   "squash": 0.12,
+   "squash_speed": 1.4
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "glint_ck"
+   ],
+   "offset": [
+    -0.35,
+    0.55,
+    0.3
+   ],
+   "size_from": 0.35,
+   "size_to": 0.45,
+   "fade_in": 0.1,
+   "fade_out": 0.1,
+   "spin_speed": 0.5,
+   "start": 0.5,
+   "life": 1.5,
+   "ramp_lo": 0.85,
+   "on_top": true,
+   "anchor": "target:hips",
+   "anchor_follow": "continuous"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "sparkle"
+   ],
+   "count": 10,
+   "origin": [
+    0,
+    0.2,
+    0
+   ],
+   "origin_radius": 0.6,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 180,
+   "speed_min": 0.1,
+   "speed_max": 0.4,
+   "gravity": 0,
+   "drag": 1,
+   "life_min": 0.5,
+   "size": 0.14,
+   "delay_jitter": 0.8,
+   "heat_min": 0.8,
+   "heat_max": 1,
+   "start": 0.6,
+   "life": 1.8,
+   "additive": true,
+   "anchor": "target:hips",
+   "anchor_follow": "continuous"
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "ring_ck_thin"
+   ],
+   "mode": 1,
+   "offset": [
+    0,
+    0.04,
+    0
+   ],
+   "size_from": 0.5,
+   "size_to": 2.2,
+   "size_ease": 3,
+   "fade_out": 0.5,
+   "start": 0.35,
+   "life": 0.35,
+   "ramp_lo": 0.55,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "darken"
+   ],
+   "mode": 1,
+   "offset": [
+    0,
+    0.01,
+    0
+   ],
+   "size_from": 1.4,
+   "size_to": 0.9,
+   "fade_in": 0.2,
+   "fade_out": 0.3,
+   "start": 0.4,
+   "life": 1.6,
+   "opacity": 0.4,
+   "priority": -2,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "ring_ck_thin"
+   ],
+   "offset": [
+    0,
+    0.15,
+    0
+   ],
+   "size_from": 1.4,
+   "size_to": 2.8,
+   "size_ease": 4,
+   "fade_out": 0.7,
+   "start": 2,
+   "life": 0.3,
+   "additive": true,
+   "ramp_lo": 0.6,
+   "on_top": true,
+   "anchor": "target:hips",
+   "pop_in": 0.05,
+   "pop_ease": "back"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "bubble"
+   ],
+   "count": 18,
+   "origin": [
+    0,
+    0.15,
+    0
+   ],
+   "origin_radius": 0.7,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 180,
+   "speed_min": 2,
+   "speed_max": 4,
+   "gravity": 6,
+   "drag": 1,
+   "life_min": 0.45,
+   "size": 0.12,
+   "size_jitter": 0.5,
+   "heat_min": 0.8,
+   "heat_max": 1,
+   "shrink": 0.8,
+   "start": 2,
+   "life": 0.6,
+   "anchor": "target:hips"
+  },
+  {
+   "type": "puff",
+   "count": 4,
+   "spread": 0.5,
+   "outward": 0.6,
+   "rise": 0.2,
+   "size": 0.35,
+   "stagger": 0.02,
+   "puff_pop": 0.06,
+   "puff_overshoot": 0.3,
+   "shrink": 0.6,
+   "flash": 0.6,
+   "start": 2,
+   "life": 0.5,
+   "ramp_lo": 0.6,
+   "ramp_hi": 1,
+   "anchor": "target:hips"
+  }
+ ]
+}

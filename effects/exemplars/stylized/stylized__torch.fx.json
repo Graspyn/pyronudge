@@ -1,0 +1,339 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "stylized__torch",
+  "name": "Torch",
+  "style_pack": "stylized-mobile",
+  "target": "mobile",
+  "class": "light",
+  "role": "area",
+  "palette": "fire",
+  "seed": 7,
+  "scale": 1.35,
+  "tier": 2,
+  "length": 2.4,
+  "impact": 0,
+  "focus": [
+    0,
+    2.1,
+    0
+  ],
+  "tags": [
+    "torch",
+    "stylized"
+  ],
+  "stage": {
+    "ground": "calm",
+    "target": {
+      "character": "none"
+    },
+    "backdrop": "calm",
+    "performer": {
+      "character": "none"
+    }
+  },
+  "layers": [
+    {
+      "type": "mesh",
+      "shape": "cylinder",
+      "segments": 10,
+      "rings": 2,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "rotate_deg": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.08,
+        1.6,
+        0.08
+      ],
+      "material": {},
+      "start": 0,
+      "life": 2.4,
+      "ramp_lo": 0,
+      "ramp_hi": 0.06,
+      "toon": true,
+      "outline": 0.2
+    },
+    {
+      "type": "mesh",
+      "shape": "cylinder",
+      "segments": 10,
+      "rings": 2,
+      "offset": [
+        0,
+        1.5,
+        0
+      ],
+      "rotate_deg": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.15,
+        0.2,
+        0.15
+      ],
+      "material": {},
+      "start": 0,
+      "life": 2.4,
+      "ramp_lo": 0,
+      "ramp_hi": 0.1,
+      "toon": true,
+      "outline": 0.2
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "mode": 1,
+      "offset": [
+        0,
+        0.02,
+        0
+      ],
+      "size_from": 2.4,
+      "size_to": 2.4,
+      "life": 2.4,
+      "ramp_lo": 0.5,
+      "ramp_hi": 0.8,
+      "opacity": 0.25
+    },
+    {
+      "type": "smoke",
+      "count": 44,
+      "emit": "point",
+      "offset": [
+        0,
+        1.68,
+        0
+      ],
+      "radius": 0.1,
+      "emit_time": 2.4,
+      "spread": 12,
+      "speed_min": 0.9,
+      "speed_max": 1.6,
+      "drag": 1,
+      "rise": 1.2,
+      "puff_life": 0.45,
+      "life_jitter": 0.3,
+      "size_from": 0.55,
+      "size_to": 0.16,
+      "grow": 1,
+      "spin": 1,
+      "color_at": 0.5,
+      "smoke_sat": 0.8,
+      "heat_from": 0.95,
+      "heat_to": 0.6,
+      "heat": 2,
+      "heat_decay": 1.2,
+      "toon_steps": 3,
+      "start": 0,
+      "life": 2.4,
+      "toon": true
+    },
+    {
+      "type": "smoke",
+      "texture": "lib_sim_smoke_puff_toon",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "count": 8,
+      "emit": "point",
+      "offset": [
+        0,
+        2.3,
+        0
+      ],
+      "radius": 0.08,
+      "speed_min": 0.3,
+      "speed_max": 0.6,
+      "outward": 0,
+      "drag": 0.5,
+      "rise": 0.9,
+      "puff_life": 1.5,
+      "life_jitter": 0.3,
+      "size_from": 0.2,
+      "size_to": 0.7,
+      "spin": 0.3,
+      "fade_in": 0.03,
+      "fade_out": 0.5,
+      "color_at": 0.06,
+      "smoke_sat": 0.3,
+      "motion": 1,
+      "toon_steps": 3,
+      "dissolve": 0.5,
+      "start": 0,
+      "life": 2.4,
+      "pop_in": 0.1,
+      "pop_ease": "back",
+      "pop_amount": 0.3,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "spread": 12,
+      "emit_time": 2.4,
+      "opacity": 0.6
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_cel_fire_loop"
+      ],
+      "grid": [
+        6,
+        6
+      ],
+      "frames": 36,
+      "offset": [
+        0,
+        2.04,
+        0
+      ],
+      "size_from": 0.9,
+      "size_to": 0.95,
+      "fade_in": 0.1,
+      "fade_out": 0.1,
+      "random_spin": false,
+      "fb_rate": 16,
+      "start": 0,
+      "life": 2.4,
+      "ramp_lo": 0.42,
+      "ramp_hi": 0.98,
+      "toon": true,
+      "outline": 0.2,
+      "squash": 0.08,
+      "squash_speed": 0.6
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "offset": [
+        0,
+        1.7,
+        0
+      ],
+      "size_from": 1.3,
+      "size_to": 1.3,
+      "random_spin": false,
+      "bob": 0.05,
+      "life": 2.4,
+      "ramp_lo": 0.6,
+      "ramp_hi": 0.95,
+      "opacity": 0.55,
+      "on_top": false
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "lib_shape_ember_toon"
+      ],
+      "orient": 1,
+      "count": 26,
+      "origin": [
+        0,
+        1.7,
+        0
+      ],
+      "origin_radius": 0.12,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "cone_deg": 15,
+      "speed_min": 0.8,
+      "speed_max": 1.6,
+      "gravity": -0.5,
+      "drag": 0.3,
+      "life_min": 0.6,
+      "size": 0.1,
+      "size_jitter": 0.4,
+      "stretch": 1,
+      "delay_jitter": 1,
+      "heat_min": 0.7,
+      "heat_max": 1,
+      "cells": [
+        4,
+        4
+      ],
+      "cell_rate": 16,
+      "turbulence": 2,
+      "start": 0,
+      "life": 2.4,
+      "toon": true,
+      "outline": 0.2
+    },
+    {
+      "type": "embers",
+      "count": 40,
+      "emit": "volume",
+      "offset": [
+        0,
+        2.1,
+        0
+      ],
+      "extents": [
+        0.12,
+        0.2,
+        0.12
+      ],
+      "emit_time": 2.4,
+      "speed_min": 0.4,
+      "speed_max": 1.0,
+      "gravity": -1.4,
+      "turbulence": 1.2,
+      "size": 0.03,
+      "heat_from": 0.95,
+      "heat_to": 0.55,
+      "start": 0,
+      "life": 2.4
+    },
+    {
+      "type": "light",
+      "offset": [
+        0,
+        1.9,
+        0.2
+      ],
+      "energy": 2.0,
+      "light_range": 3,
+      "color_at": 0.55,
+      "pop": 0.05,
+      "hold": 2.4,
+      "decay": 0.0,
+      "start": 0,
+      "life": 2.4,
+      "follow": true,
+      "flicker": 0.35
+    },
+    {
+      "type": "distort",
+      "shape": "heat",
+      "offset": [
+        0,
+        2.4,
+        0
+      ],
+      "size": 0.4,
+      "height": 0.9,
+      "strength": 0.3,
+      "start": 0,
+      "life": 2.4
+    }
+  ]
+}

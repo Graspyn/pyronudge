@@ -1,0 +1,4 @@
+{
+  "note": "Picture models whose output may be shared in the global library: the licence allows commercial reuse of what they make, including handing copies to other users. A model that is not listed here is never shared (the asset stays the owner's). Check a model's terms before you add it; LIBRARY_MODELS (comma separated ids) replaces this list on one server. Assets made without a model (3D bakes, procedural) are not affected.",
+  "models": ["fal-ai/flux/schnell"]
+}

@@ -1,0 +1,27 @@
+{
+ "effectId": "01a2748c-fe26-7029-866c-54b54a968933",
+ "rounds": 5,
+ "forced": false,
+ "eye": "at",
+ "note": "Streaks of light and petals fall on the hero over a healing glyph, glints where they land. plan_parts names no recipe for it, as before.",
+ "exemplar": "anime__heal_aura",
+ "recipesReturned": [],
+ "recipesUsed": [],
+ "calls": {
+  "total": 26,
+  "plan_parts": 1,
+  "get_effect_catalogue": 1,
+  "compose_effect": 1,
+  "use_exemplar": 1,
+  "edits": 5,
+  "get_effect": 5,
+  "update_effect_layers": 2,
+  "set_stage": 2,
+  "render_clip": 3,
+  "check_bar": 3,
+  "auto_sound": 3,
+  "finish_effect": 3,
+  "look_check": 1,
+  "refused": 1
+ }
+}

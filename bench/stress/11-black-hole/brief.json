@@ -1,0 +1,8 @@
+{
+  "brief": "A black hole opens beside the target, stretches it and swallows it",
+  "verdict": "pass",
+  "note": "A black core with a bright rim and a tilted accretion ring opens beside the target; the target stretches thin, is dragged into the spiral and shrinks to nothing. The hole reads against the dark stage from both views.",
+  "weak": [
+    "The lensing of the distort layer is subtle on the dark stage."
+  ]
+}

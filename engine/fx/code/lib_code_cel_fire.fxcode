@@ -1,0 +1,17 @@
+// Cel-shaded flame tongues: scrolling noise shaped into a flame that is wide at the bottom and licks up, cut into three
+// hard tone steps (dark rim, body, white-hot core) like a polished cel-shaded fire. On a quad facing the camera.
+// p.x rise speed (0 = 1.4), p.y tone steps (0 = 3), p.z width (0 = 0.8).
+vec4 fx_code(vec2 uv, float time, float life, vec4 color, vec4 p) {
+	float speed = p.x == 0.0 ? 1.4 : p.x;
+	float steps = p.y == 0.0 ? 3.0 : p.y;
+	float width = p.z == 0.0 ? 0.8 : p.z;
+	float y = 1.0 - uv.y;
+	vec2 s = vec2(uv.x * 2.0, y * 1.2 - time * speed * 0.5);
+	float n = fx_noise(s) * 0.6 + fx_noise(s * 2.1 + vec2(0.3, -time * speed * 0.4)) * 0.4;
+	float x = abs(uv.x - 0.5) * 2.0 / max(width, 0.05);
+	float body = (1.0 - y) * 1.15 - x * x * 0.9 - (1.0 - n) * 0.55 * y - y * y * 0.35;
+	float shape = smoothstep(0.0, 0.02, body);
+	float tone = floor(clamp(body * 1.7, 0.0, 0.999) * steps) / max(steps - 1.0, 1.0);
+	float a = shape * color.a * (1.0 - smoothstep(0.8, 1.0, life));
+	return vec4(fx_ramp(mix(0.3, 0.98, tone)), a);
+}

@@ -1,0 +1,205 @@
+{
+  "format": "fxelementkit",
+  "version": 1,
+  "element": "team_red",
+  "palette": "team_red",
+  "title": "Team red: clean red-orange energy, sparks, a ring and a flash",
+  "words": [
+    "red",
+    "team red",
+    "rot",
+    "rote*"
+  ],
+  "signature": [],
+  "signature_types": [],
+  "replace": {
+    "shape": {
+      "realistic": "lib_shape_spark",
+      "stylized": "lib_shape_spark_toon"
+    },
+    "puff": {
+      "realistic": "lib_sim_smoke_puff",
+      "stylized": "lib_sim_smoke_puff_toon"
+    },
+    "single": {
+      "realistic": "lib_spark_dot",
+      "stylized": "spark"
+    }
+  },
+  "mark": {
+    "ground_mark": {
+      "texture": "lib_crack_radial",
+      "glow": 0.9,
+      "glow_end": 0,
+      "cool_time": 0.5
+    },
+    "sprite": {
+      "realistic": {
+        "textures": [
+          "lib_crack_radial"
+        ],
+        "ramp_lo": 0.4,
+        "ramp_hi": 1.0
+      },
+      "stylized": {
+        "textures": [
+          "crack_glow"
+        ],
+        "ramp_lo": 0.4,
+        "ramp_hi": 1.0
+      }
+    }
+  },
+  "swaps": [],
+  "parts": {
+    "sparks": {
+      "label": "energy sparks",
+      "tag": "glints",
+      "place": "hit",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "textures": [
+            "lib_shape_spark"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "orient": 0,
+          "count": 16,
+          "origin": [
+            0,
+            0.4,
+            0
+          ],
+          "origin_radius": 0.3,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 80,
+          "speed_min": 3,
+          "speed_max": 7,
+          "gravity": 6,
+          "drag": 2,
+          "life_min": 0.15,
+          "size": 0.08,
+          "size_jitter": 0.4,
+          "stretch": 4,
+          "heat_min": 0.8,
+          "heat_max": 1.0,
+          "shrink": 0.6,
+          "life": 0.45,
+          "additive": true
+        },
+        "stylized": {
+          "type": "sparks",
+          "textures": [
+            "spark_ck"
+          ],
+          "count": 12,
+          "origin": [
+            0,
+            0.4,
+            0
+          ],
+          "origin_radius": 0.3,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 80,
+          "speed_min": 3,
+          "speed_max": 7,
+          "gravity": 6,
+          "drag": 2,
+          "life_min": 0.15,
+          "size": 0.12,
+          "stretch": 4,
+          "heat_min": 0.8,
+          "heat_max": 1.0,
+          "shrink": 0.6,
+          "life": 0.45,
+          "additive": true
+        }
+      }
+    },
+    "ring": {
+      "label": "an energy ring",
+      "tag": "ring",
+      "place": "ground",
+      "layer": {
+        "type": "sprite",
+        "textures": [
+          {
+            "realistic": "lib_ring_shock_thick",
+            "stylized": "ring_ck"
+          }
+        ],
+        "mode": 1,
+        "offset": [
+          0,
+          0.04,
+          0
+        ],
+        "size_from": 0.4,
+        "size_to": 3.6,
+        "size_ease": 3.5,
+        "fade_out": 0.8,
+        "life": 0.32,
+        "additive": true,
+        "ramp_lo": 0.55,
+        "opacity": 0.9
+      }
+    },
+    "flash": {
+      "label": "a clean flash",
+      "tag": "flares",
+      "place": "hit",
+      "layer": {
+        "type": "flare",
+        "offset": [
+          0,
+          0.5,
+          0
+        ],
+        "size": 1.6,
+        "streak": 3,
+        "pop": 0.02,
+        "decay": 0.1,
+        "life": 0.18,
+        "intensity": 3
+      }
+    }
+  },
+  "light": {
+    "color_at": 0.85
+  },
+  "sound": {
+    "cues": [
+      "hit",
+      "zap"
+    ],
+    "words": "clean energy impact"
+  },
+  "directions": {
+    "close": [
+      "sparks"
+    ],
+    "bold": [
+      "ring",
+      "sparks",
+      "flash"
+    ],
+    "other": {
+      "label": "pulse",
+      "parts": [
+        "ring",
+        "flash"
+      ]
+    }
+  }
+}

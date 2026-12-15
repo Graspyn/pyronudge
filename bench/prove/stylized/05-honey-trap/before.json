@@ -1,0 +1,16 @@
+{
+ "rounds": 3,
+ "score": 8.1,
+ "verdict": "at the bar",
+ "criteria": {
+  "shape": 10,
+  "palette": 10,
+  "timing": 5.4,
+  "density": 10,
+  "readability": 5.8,
+  "perf": 10
+ },
+ "eye": "near",
+ "note": "a glossy honey pool with drops reads; the target barely shows the slow; a full-screen yellow/black inverted frame fires at the start, before the honey lands",
+ "sheet": "before/stylized_05-honey-trap.jpg"
+}

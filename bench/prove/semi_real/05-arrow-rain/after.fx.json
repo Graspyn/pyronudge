@@ -1,0 +1,320 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "realistic__projectile",
+ "name": "Arrow rain",
+ "style_pack": "realistic",
+ "target": "desktop",
+ "class": "medium",
+ "role": "area",
+ "palette": "gold",
+ "seed": 7,
+ "scale": 1,
+ "tier": 2,
+ "length": 2.4,
+ "impact": 0.45,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [
+  "projectile",
+  "realistic"
+ ],
+ "stage": {
+  "ground": "grit",
+  "target": {
+   "animation": "hit_light",
+   "character": "default:target"
+  },
+  "backdrop": "grit",
+  "performer": {
+   "animation": "cast",
+   "character": "default:fighter"
+  }
+ },
+ "layers": [
+  {
+   "type": "sprite",
+   "textures": [
+    "darken"
+   ],
+   "mode": 1,
+   "offset": [
+    0,
+    0.01,
+    0
+   ],
+   "size_from": 3,
+   "size_to": 3.3,
+   "fade_in": 0.2,
+   "fade_out": 0.5,
+   "start": 0.2,
+   "life": 1.9,
+   "opacity": 0.45,
+   "priority": -2,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "spark"
+   ],
+   "orient": 0,
+   "count": 30,
+   "origin": [
+    -0.9,
+    3.2,
+    0.5
+   ],
+   "origin_radius": 1.5,
+   "direction": [
+    0.3,
+    -1,
+    0.12
+   ],
+   "cone_deg": 4,
+   "speed_min": 10,
+   "speed_max": 12,
+   "gravity": 6,
+   "drag": 0,
+   "life_min": 0.6,
+   "size": 0.09,
+   "stretch": 8,
+   "delay_jitter": 0.9,
+   "heat_min": 0.15,
+   "heat_max": 0.3,
+   "shrink": 0,
+   "gpu": "on",
+   "start": 0.15,
+   "life": 1.3,
+   "ramp_lo": 0.03,
+   "ramp_hi": 0.25,
+   "anchor": "target:ground",
+   "id": "arrows"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_spark_dot"
+   ],
+   "orient": 0,
+   "count": 30,
+   "origin": [
+    -0.9,
+    3.2,
+    0.5
+   ],
+   "origin_radius": 1.5,
+   "direction": [
+    0.3,
+    -1,
+    0.12
+   ],
+   "cone_deg": 4,
+   "speed_min": 10,
+   "speed_max": 12,
+   "gravity": 6,
+   "drag": 0,
+   "life_min": 0.6,
+   "size": 0.07,
+   "stretch": 14,
+   "delay_jitter": 0.9,
+   "heat_min": 0.8,
+   "heat_max": 1,
+   "gpu": "on",
+   "start": 0.15,
+   "life": 1.3,
+   "opacity": 0.8,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "mesh",
+   "shape": "cylinder",
+   "offset": [
+    -0.06,
+    0.18,
+    0.03
+   ],
+   "rotate_deg": [
+    14,
+    0,
+    10
+   ],
+   "size": [
+    0.03,
+    0.5,
+    0.03
+   ],
+   "fade_out": 0.6,
+   "life": 1.7,
+   "ramp_lo": 0.02,
+   "ramp_hi": 0.12,
+   "intensity": 0.35,
+   "spawn_from": "arrows",
+   "spawn_on": "floor",
+   "spawn_max": 12
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_dust_burst",
+   "count": 1,
+   "emit": "point",
+   "offset": [
+    0,
+    0.03,
+    0
+   ],
+   "radius": 0.05,
+   "speed_min": 0,
+   "speed_max": 0.2,
+   "rise": 0.1,
+   "puff_life": 1,
+   "size_from": 0.3,
+   "size_to": 0.75,
+   "color_at": 0.15,
+   "smoke_sat": 0.2,
+   "depth_fade": 0.5,
+   "motion": 1,
+   "six_way": 1,
+   "upright": true,
+   "life": 1,
+   "opacity": 0.75,
+   "spawn_from": "arrows",
+   "spawn_on": "floor",
+   "spawn_max": 8
+  },
+  {
+   "type": "spark_field",
+   "count": 240,
+   "offset": [
+    0,
+    0.05,
+    0
+   ],
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "spread": 70,
+   "speed_min": 1.5,
+   "speed_max": 4,
+   "gravity": 9,
+   "drag": 1.5,
+   "size": 0.012,
+   "stretch": 4,
+   "heat_from": 1,
+   "heat_to": 0.5,
+   "start": 0,
+   "life": 0.45,
+   "spawn_from": "arrows",
+   "spawn_on": "floor",
+   "spawn_max": 8
+  },
+  {
+   "type": "ground_mark",
+   "mark": "crack",
+   "size": 2.6,
+   "grow": 0.5,
+   "fade_out": 0.8,
+   "start": 0.45,
+   "life": 1.7,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "light",
+   "offset": [
+    0,
+    0.5,
+    0.3
+   ],
+   "energy": 2.2,
+   "light_range": 3.5,
+   "color_at": 0.75,
+   "pop": 0.02,
+   "hold": 0.6,
+   "decay": 0.5,
+   "flicker": 0.4,
+   "start": 0.45,
+   "life": 1.3,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "shake",
+   "amplitude": 0.05,
+   "frequency": 26,
+   "start": 0.45,
+   "life": 0.9
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_dust_burst",
+   "count": 5,
+   "emit": "ring",
+   "offset": [
+    0,
+    0.1,
+    0
+   ],
+   "radius": 1,
+   "speed_min": 0.2,
+   "speed_max": 0.6,
+   "outward": 0.6,
+   "drag": 2,
+   "rise": 0.15,
+   "puff_life": 1.6,
+   "size_from": 0.9,
+   "size_to": 1.8,
+   "fade_out": 0.8,
+   "color_at": 0.15,
+   "smoke_sat": 0.2,
+   "motion": 1,
+   "six_way": 1,
+   "start": 0.7,
+   "life": 1.7,
+   "opacity": 0.7,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_shape_ember"
+   ],
+   "orient": 1,
+   "count": 18,
+   "origin": [
+    0,
+    0.2,
+    0
+   ],
+   "origin_radius": 1.2,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 40,
+   "speed_min": 0.3,
+   "speed_max": 1,
+   "gravity": -0.4,
+   "drag": 0.8,
+   "life_min": 0.9,
+   "size": 0.12,
+   "delay_jitter": 0.6,
+   "heat_min": 0.8,
+   "heat_max": 1,
+   "shrink": 0.5,
+   "cells": [
+    4,
+    4
+   ],
+   "cell_rate": 14,
+   "gpu": "on",
+   "start": 0.6,
+   "life": 1.6,
+   "anchor": "target:ground"
+  }
+ ]
+}

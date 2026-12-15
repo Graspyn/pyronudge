@@ -1,0 +1,4 @@
+{
+  "about": "Public keys whose signature makes a knowledge pack trusted (spec 94c). Empty: installs download no pack. Add a key with npm run knowledge:keygen; never put a private key here.",
+  "keys": []
+}

@@ -1,0 +1,462 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "stylized__pickup",
+ "name": "Treasure chest",
+ "style_pack": "stylized-mobile",
+ "target": "mobile",
+ "class": "light",
+ "role": "buff",
+ "palette": "gold",
+ "seed": 7,
+ "scale": 1,
+ "tier": 2,
+ "length": 2.7,
+ "impact": 0.62,
+ "focus": [
+  0.5,
+  0.8,
+  0.2
+ ],
+ "tags": [
+  "pickup",
+  "stylized"
+ ],
+ "stage": {
+  "ground": "calm",
+  "target": {
+   "character": "none"
+  },
+  "backdrop": "calm",
+  "performer": {
+   "position": [
+    -1.3,
+    0,
+    -0.35
+   ],
+   "animation": "idle",
+   "character": "default:fighter"
+  }
+ },
+ "sounds": [
+  {
+   "bus": "sfx",
+   "gain": -0.7,
+   "asset": "lib:coins",
+   "start": 0.72
+  },
+  {
+   "bus": "sfx",
+   "gain": -4.3,
+   "asset": "lib:shards",
+   "start": 0.78
+  },
+  {
+   "bus": "sfx",
+   "gain": -2.9,
+   "asset": "lib:coins",
+   "pitch": -0.73,
+   "start": 0.95
+  },
+  {
+   "bus": "sfx",
+   "gain": -5.7,
+   "asset": "lib:shards",
+   "pitch": 0.81,
+   "start": 0.95
+  },
+  {
+   "bus": "sfx",
+   "gain": -7.1,
+   "asset": "lib:shards",
+   "pitch": 0.82,
+   "start": 1.1
+  }
+ ],
+ "finish": true,
+ "layers": [
+  {
+   "type": "sprite",
+   "textures": [
+    "darken"
+   ],
+   "mode": 1,
+   "offset": [
+    0,
+    0.01,
+    0
+   ],
+   "size_from": 1.5,
+   "size_to": 1.6,
+   "fade_in": 0.05,
+   "fade_out": 0.2,
+   "life": 2.6,
+   "opacity": 0.55,
+   "priority": -2
+  },
+  {
+   "type": "mesh",
+   "glb": "asset:01a274b4-981b-7141-b9a6-5e4bde67e947",
+   "offset": [
+    0,
+    0.47,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    -0.3
+   ],
+   "rotate_keys": [
+    [
+     0,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     0.1,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     0.13,
+     [
+      -10,
+      0,
+      0
+     ]
+    ],
+    [
+     0.16,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     0.185,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     0.235,
+     [
+      -112,
+      0,
+      0
+     ],
+     "back",
+     0.4
+    ]
+   ],
+   "fade_out": 0.28,
+   "material": {
+    "tint": {
+     "shade": 0.9,
+     "amount": 1,
+     "vertex": 1
+    }
+   },
+   "start": 0.02,
+   "life": 2.6,
+   "brightness": 0.62,
+   "toon": true,
+   "outline": 0.2,
+   "pop_in": 0.16,
+   "pop_ease": "back",
+   "pop_amount": 0.35,
+   "pop_out": 0,
+   "pop_pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "type": "debris",
+   "shape": 2,
+   "count": 12,
+   "origin": [
+    0,
+    0.5,
+    0.05
+   ],
+   "speed_min": 3.2,
+   "speed_max": 4.800000000000001,
+   "cone_deg": 22,
+   "gravity": 10,
+   "bounce": 0.45,
+   "size": 0.17,
+   "size_jitter": 0.2,
+   "tumble": 10,
+   "tint": [
+    1,
+    0.78,
+    0.16,
+    1
+   ],
+   "color_jitter": 0.04,
+   "shine": 0.9,
+   "outline_width": 0.02,
+   "spawn_pop": 0.08,
+   "land_squash": 0.45,
+   "start": 0.72,
+   "life": 1.6,
+   "toon": true
+  },
+  {
+   "type": "debris",
+   "shape": 2,
+   "count": 10,
+   "origin": [
+    0,
+    0.5,
+    0.05
+   ],
+   "speed_min": 3.6,
+   "speed_max": 5.2,
+   "cone_deg": 28,
+   "gravity": 10,
+   "bounce": 0.45,
+   "size": 0.17,
+   "size_jitter": 0.2,
+   "tumble": 10,
+   "tint": [
+    1,
+    0.78,
+    0.16,
+    1
+   ],
+   "color_jitter": 0.04,
+   "shine": 0.9,
+   "outline_width": 0.02,
+   "spawn_pop": 0.08,
+   "land_squash": 0.45,
+   "start": 0.95,
+   "life": 1.6,
+   "toon": true
+  },
+  {
+   "type": "debris",
+   "shape": 1,
+   "count": 4,
+   "origin": [
+    0,
+    0.5,
+    0.05
+   ],
+   "speed_min": 3.2,
+   "speed_max": 4.8,
+   "cone_deg": 30,
+   "gravity": 10,
+   "bounce": 0.4,
+   "size": 0.2,
+   "size_jitter": 0.2,
+   "tumble": 10,
+   "tint": [
+    0.2,
+    0.55,
+    1,
+    1
+   ],
+   "color_jitter": 0.04,
+   "shine": 0.8,
+   "outline_width": 0.02,
+   "spawn_pop": 0.08,
+   "land_squash": 0.45,
+   "start": 0.78,
+   "life": 1.5,
+   "toon": true
+  },
+  {
+   "type": "debris",
+   "shape": 1,
+   "count": 4,
+   "origin": [
+    0,
+    0.5,
+    0.05
+   ],
+   "speed_min": 3.2,
+   "speed_max": 4.8,
+   "cone_deg": 30,
+   "gravity": 10,
+   "bounce": 0.4,
+   "size": 0.2,
+   "size_jitter": 0.2,
+   "tumble": 10,
+   "tint": [
+    1,
+    0.2,
+    0.3,
+    1
+   ],
+   "color_jitter": 0.04,
+   "shine": 0.8,
+   "outline_width": 0.02,
+   "spawn_pop": 0.08,
+   "land_squash": 0.45,
+   "start": 0.95,
+   "life": 1.5,
+   "toon": true
+  },
+  {
+   "type": "debris",
+   "shape": 1,
+   "count": 4,
+   "origin": [
+    0,
+    0.5,
+    0.05
+   ],
+   "speed_min": 3.2,
+   "speed_max": 4.8,
+   "cone_deg": 30,
+   "gravity": 10,
+   "bounce": 0.4,
+   "size": 0.2,
+   "size_jitter": 0.2,
+   "tumble": 10,
+   "tint": [
+    0.2,
+    0.9,
+    0.4,
+    1
+   ],
+   "color_jitter": 0.04,
+   "shine": 0.8,
+   "outline_width": 0.02,
+   "spawn_pop": 0.08,
+   "land_squash": 0.45,
+   "start": 1.1,
+   "life": 1.5,
+   "toon": true
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "rays_ck"
+   ],
+   "offset": [
+    0,
+    0.85,
+    -0.05
+   ],
+   "size_from": 0.8,
+   "size_to": 1.9,
+   "size_ease": 3,
+   "fade_in": 0.1,
+   "fade_out": 0.5,
+   "random_spin": false,
+   "spin_speed": 0.6,
+   "start": 0.62,
+   "life": 1.2,
+   "additive": true,
+   "ramp_lo": 0.5,
+   "ramp_hi": 0.95,
+   "opacity": 0.35
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "glint_ck"
+   ],
+   "count": 2,
+   "offset": [
+    0,
+    0.75,
+    0.3
+   ],
+   "spread": 0.55,
+   "size_from": 0,
+   "size_to": 0.42,
+   "pop": 0.6,
+   "fade_out": 0.5,
+   "delay_jitter": 0.9,
+   "start": 0.8,
+   "life": 0.35,
+   "ramp_lo": 0.75,
+   "on_top": true
+  },
+  {
+   "type": "light",
+   "offset": [
+    0,
+    0.8,
+    0.4
+   ],
+   "energy": 1.8,
+   "light_range": 2.4,
+   "color_at": 0.7,
+   "pop": 0.05,
+   "hold": 0.7,
+   "decay": 0.5,
+   "start": 0.62,
+   "life": 1.3
+  },
+  {
+   "type": "instances",
+   "curves": [
+    {
+     "to": [
+      0,
+      0.1,
+      0
+     ],
+     "from": [
+      0,
+      -0.1,
+      0
+     ],
+     "source": "line"
+    }
+   ],
+   "count": 1,
+   "glb": "asset:01a274b4-9435-7317-880e-9e63e2745e36",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "size_jitter": 0,
+   "orient": "up",
+   "appear": 0,
+   "shading": "lit",
+   "roughness": 0.6,
+   "specular": 0.3,
+   "rim": 0,
+   "fade_out": 0.28,
+   "material": {
+    "tint": {
+     "shade": 0.9,
+     "amount": 1,
+     "vertex": 1
+    }
+   },
+   "start": 0.02,
+   "life": 2.6,
+   "brightness": 0.66,
+   "toon": true,
+   "outline": 0.2,
+   "pop_in": 0.16,
+   "pop_ease": "back",
+   "pop_amount": 0.35,
+   "pop_out": 0,
+   "pop_pivot": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "effectId": "01a2748d-183f-774f-a88d-5b2765b28823",
+ "rounds": 5,
+ "forced": false,
+ "eye": "at",
+ "note": "A dark lens with a violet rim swallows the target while boulders and dust spiral in; it implodes in a flash that throws the rocks out. The dark core that 96c lacked now reads. The floor turns violet at the hit.",
+ "exemplar": "realistic__heavy_slam",
+ "recipesReturned": [
+  "vortex_lift"
+ ],
+ "recipesUsed": [
+  "vortex_lift (its inward spiral of instances)"
+ ],
+ "calls": {
+  "total": 27,
+  "plan_parts": 1,
+  "get_effect_catalogue": 1,
+  "compose_effect": 1,
+  "use_exemplar": 1,
+  "edits": 5,
+  "get_effect": 6,
+  "make_mesh": 2,
+  "update_effect_layers": 3,
+  "set_stage": 1,
+  "render_clip": 3,
+  "check_bar": 3,
+  "auto_sound": 2,
+  "finish_effect": 2,
+  "look_check": 1
+ }
+}

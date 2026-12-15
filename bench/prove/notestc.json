@@ -1,0 +1,27 @@
+{
+ "result": "Quality held: two prompts went up (earth spikes and gravity well, near to at), one went down (treasure chest, at to near), fifteen kept their verdict. No verdict dropped because a recipe's layers were out of the prompt.",
+ "worse": [
+  "**stylized/01-treasure-chest, at → near, bar 8.7 → 7.3.** The opening and the fountain are as good as in 96c. The fault is in the ending: the eighth and last round gave the chest a slower fade, and the body now disappears before the lid, which hangs in the air for a moment. It is also 4 draw calls (36 %) over the light budget. Both are tuning faults of this run: no recipe exists for a chest, so the change had no part in it.",
+  "Lower on the rubric but still at the bar by eye: cartoon bomb (9.3 → 8.7, the smoke drops off late and there are 14 visual layers), honey trap (8.5 → 8.1, six frames to full size and a short fade) and firework (8.8 → 8.4, low contrast on the calm stage). None of them has a recipe that fits.",
+  "Semi-real holy fire pillar stays at near: from the iso camera the column is still seen almost end-on."
+ ],
+ "recipes": [
+  "**One recipe was not offered where it fits: vortex_lift for the wind tornado.** The part \"tornado or whirlwind\" in app/api/src/agent/parts.ts names no recipe, so plan_parts answered the brief without one. 96c built its tornado on vortex_lift, whose layers were then in the prompt. In this rerun the recipe was still found, because its one line stayed in the playbook, and fetched with plan_parts and its name; the result is at the bar. An agent that only follows plan_parts' answer would miss it. Suggested fix: add recipe 'vortex_lift' to that part.",
+  "Every other recipe that fits a brief came back from plan_parts by itself, with its layers and stage: fiery_landing (meteor shower), liquid_stream (blood siphon), lava_fissure, fire_column (holy fire pillar), vortex_lift (gravity well), ice_shell_shatter (frost prison). The semi-real ones were used nearly whole, so the three materials of 96a arrived intact.",
+  "plan_parts also returned recipes that do not fit (fiery_landing for the firework, because of the word fire; chain_binding for the bubble and the whip). They were ignored; each costs its layers in tokens.",
+  "Eight briefs got no recipe. For seven of them none exists (healing rain, earth spikes, arrow rain, chest, bomb, glove, honey); the eighth is the tornado.",
+  "Variety: the exemplars are those of 96c for 16 of 18 prompts (water whip started from anime__beam instead of stylized__beam, blood siphon from realistic__beam instead of realistic__area_fire), so the change did not narrow the choice of base."
+ ],
+ "callsIntro": "Counted from a log between the agent and the server. Edit calls are the rounds. Refused calls are those the server answered with an error; they changed nothing and are not rounds.",
+ "calls": [
+  "get_layer_schema was called twice for the whole run, not per prompt: once with 13 and once with 24 comma-separated types, read once and used for all eighteen. The column is therefore 0 for every prompt. An agent that starts cold on each prompt would need one such call per prompt, perhaps two.",
+  "plan_parts was called once per prompt, plus once by name for vortex_lift, chain_binding and ice_shell_shatter, shared. The playbook was read twice and one project was created; these six shared calls are not in the table.",
+  "Not a cost of the change: two renders of the first two prompts failed and some of the anime ones were repeated, because the engine of the fresh checkout had not imported its textures yet. Four finish_effect calls were refused for a note that was too short, the remaining refusals were invalid edits."
+ ],
+ "limits": [
+  "One agent built all eighteen in one go and judged them itself, as in 96c. It had read the 96c report and could see the old recipes in the diff of this branch, so it knew what to aim for. A blind second judge would be a stronger test.",
+  "The agent worked over MCP, which reads the playbook. The agent inside the app uses the system prompt built from the same text, but was not run here, and no tokens were measured.",
+  "The stylized prompts of this rerun stand on the calm stage, those of 96c on the meadow, so contrast and colour scores of that look do not compare exactly.",
+  "One run per prompt: a difference of a few tenths on the bar is within what another run would give."
+ ]
+}

@@ -1,0 +1,47 @@
+# npm run setup on Windows and macOS (Linux runs it in every CI run). Runs when the setup code changes, every Monday,
+# and by hand. macOS and Windows minutes are free on a public repository. On a private one they count 10x and 2x
+# against the plan's minutes, so there it runs only by hand (Actions > Setup on Windows and macOS > Run workflow).
+name: Setup on Windows and macOS
+
+on:
+  pull_request:
+    paths:
+      - 'scripts/setup.mjs'
+      - 'scripts/export-web.mjs'
+      - 'scripts/lib/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'scripts/ci-graph-check.mjs'
+      - '.github/workflows/setup.yml'
+  schedule:
+    - cron: '17 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  setup:
+    name: npm run setup on ${{ matrix.os }}
+    if: ${{ !github.event.repository.private || github.event_name == 'workflow_dispatch' }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: npm run setup
+        run: npm run setup -- --yes
+      - name: npm run doctor
+        run: npm run doctor
+      - name: The downloaded engine runs the graph check
+        run: node scripts/ci-graph-check.mjs

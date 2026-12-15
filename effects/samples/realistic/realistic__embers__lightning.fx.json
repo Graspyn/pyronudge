@@ -1,0 +1,116 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "realistic__embers__lightning",
+  "name": "Embers and haze",
+  "style_pack": "realistic",
+  "target": "desktop",
+  "class": "hero",
+  "role": "strike",
+  "palette": "lightning",
+  "seed": 7,
+  "scale": 1.0,
+  "tier": 2,
+  "length": 4.0,
+  "impact": 0.6,
+  "focus": [
+    0.0,
+    0.9,
+    0.0
+  ],
+  "tags": [
+    "embers",
+    "realistic"
+  ],
+  "stage": {
+    "performer": {
+      "character": "default:fighter",
+      "animation": "strike_heavy"
+    },
+    "target": {
+      "character": "default:target",
+      "animation": "hit_heavy"
+    },
+    "backdrop": "dark",
+    "ground": "dark"
+  },
+  "layers": [
+    {
+      "type": "flare",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": 2.2,
+      "streak": 8.0,
+      "life": 0.4,
+      "intensity": 4.0,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "spark_field",
+      "count": 3000,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "direction": [
+        -0.3,
+        0.7,
+        0.2
+      ],
+      "spread": 80.0,
+      "speed_min": 1.5,
+      "speed_max": 5.0,
+      "gravity": 9.0,
+      "drag": 2.5,
+      "life": 1.8,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "embers",
+      "count": 900,
+      "offset": [
+        -0.4,
+        0.4,
+        0.0
+      ],
+      "extents": [
+        2.2,
+        1.0,
+        1.4
+      ],
+      "life": 3.2,
+      "anchor": "target:ground",
+      "start": 0.1,
+      "start_at": "contact"
+    },
+    {
+      "type": "embers",
+      "count": 400,
+      "offset": [
+        -0.4,
+        0.9,
+        0.0
+      ],
+      "extents": [
+        3.0,
+        1.3,
+        2.0
+      ],
+      "size": 0.06,
+      "intensity": 0.8,
+      "soft": 2.0,
+      "heat_from": 0.6,
+      "heat_to": 0.4,
+      "speed_max": 0.2,
+      "life": 3.6,
+      "anchor": "target:ground",
+      "start_at": "contact"
+    }
+  ]
+}

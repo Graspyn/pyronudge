@@ -1,0 +1,6 @@
+{
+  "brief": "Tentacles burst from the ground, wrap the target and drag it under",
+  "verdict": "pass",
+  "note": "Tentacles rise in a ring, coil round the target's waist and pull it under the floor; reads from every view. The skin now takes the dark flesh ramp by default (deep red to pink), so they read as tentacles and not as ribbons. The critic passes the timing.",
+  "weak": []
+}

@@ -1,0 +1,32 @@
+{
+ "effectId": "01a2748d-01f2-7153-a14b-448a0ca6c53a",
+ "rounds": 3,
+ "forced": false,
+ "eye": "at",
+ "note": "Tall cel crystals close round the target, hold it frozen and shatter into shards.",
+ "exemplar": "anime__area_ice",
+ "recipesReturned": [
+  "vines_grow_up",
+  "ice_shell_shatter"
+ ],
+ "recipesUsed": [
+  "ice_shell_shatter (its shatter deform, freeze and knockback)"
+ ],
+ "calls": {
+  "total": 22,
+  "plan_parts": 1,
+  "get_effect_catalogue": 1,
+  "compose_effect": 1,
+  "use_exemplar": 1,
+  "edits": 3,
+  "get_effect": 5,
+  "update_effect_layers": 1,
+  "set_stage": 1,
+  "render_clip": 2,
+  "check_bar": 2,
+  "auto_sound": 3,
+  "finish_effect": 3,
+  "look_check": 1,
+  "refused": 1
+ }
+}

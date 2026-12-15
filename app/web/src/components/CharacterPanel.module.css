@@ -1,0 +1,76 @@
+.panel {
+  padding: calc(var(--u) * 3) calc(var(--u) * 4);
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--u) * 2);
+}
+.facts {
+  margin: 0;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: calc(var(--u) * 1.5) calc(var(--u) * 4);
+}
+.facts dt {
+  color: var(--text-2);
+}
+.facts dd {
+  margin: 0;
+}
+.mono {
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+.dim {
+  color: var(--text-2);
+  font-size: 12px;
+}
+.note {
+  margin: 0;
+  color: var(--text-2);
+}
+.warnings {
+  margin: 0;
+  padding-left: calc(var(--u) * 4);
+  color: var(--text-2);
+}
+.mapping {
+  border-collapse: collapse;
+  width: 100%;
+}
+.mapping th {
+  text-align: left;
+  font-weight: normal;
+  color: var(--text-2);
+  padding: calc(var(--u) * 0.5) calc(var(--u) * 2) calc(var(--u) * 0.5) 0;
+  white-space: nowrap;
+}
+.mapping td {
+  padding: calc(var(--u) * 0.5) 0;
+  width: 100%;
+}
+.mapping select {
+  width: 100%;
+}
+.anims {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--u) * 1.5);
+}
+.loop {
+  margin-left: calc(var(--u) * 2);
+  font-size: 12px;
+}
+.events {
+  display: block;
+  color: var(--text-2);
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+.actions {
+  display: flex;
+  gap: calc(var(--u) * 2);
+  align-items: center;
+}

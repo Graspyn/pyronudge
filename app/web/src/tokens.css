@@ -1,0 +1,67 @@
+/* Design tokens, shared with the studio screen (package 5). */
+:root {
+  --bg: #141517;
+  --panel: #1b1d20;
+  --raised: #23262a;
+  --line: #2b2e33;
+  --line-strong: #33373d;
+  --text: #e7e5e0;
+  --text-2: #a3a6ab;
+  --text-off: #4a4f57;
+  --accent: #e9a23b;
+  --accent-hover: #f4bc6a;
+  --on-accent: #17130a;
+  --info: #3e8fc4;
+  --danger: #e0685a;
+
+  /* studio (package 5), from design/studio-mock.dc.html */
+  --stage: #0c0d0f;
+  --sunken: #17191b;
+  --lane: #1f2225;
+  --line-soft: #25282c;
+  --selected: #2a2d32;
+  --bar: #4d7fa3;
+  --good: #8fd3a8;
+  --good-line: #3a6b4f;
+  --warn: #e9c46a;
+
+  --font-sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --size: 13px;
+  --size-label: 11px;
+  --u: 4px; /* spacing grid */
+  --radius: 3px;
+  --hairline: 1px;
+
+  --bar-h: 40px;
+  --control-h: 28px;
+  --shadow-pop: 0 8px 24px rgba(0, 0, 0, 0.45), 0 0 0 1px var(--line-strong);
+}
+
+/* One scroll bar everywhere (spec 21): 8 px, transparent track, no arrows. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+  border-radius: 3px;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--text-2);
+}
+*::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+*::-webkit-scrollbar-corner {
+  background: transparent;
+}

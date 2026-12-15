@@ -1,0 +1,474 @@
+{
+  "about": "The starter sound library: one sound per cue type, synthesised by engine/tools/gen_starter_sfx.py. CC0 (LICENSE-ASSETS.md).",
+  "sampleRate": 44100,
+  "sounds": [
+    {
+      "name": "charge",
+      "file": "charge.wav",
+      "seconds": 1.0,
+      "loop": false,
+      "description": "rising magical swell that ends on a sharp snap",
+      "tags": [
+        "charge",
+        "swell",
+        "magic",
+        "rising"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3100,
+        "sha256": "d11a7f4b0e533768bb0b2fe7e80e9a5b51d997006e693ec77d3111bceaeace5a"
+      }
+    },
+    {
+      "name": "swing",
+      "file": "swing.wav",
+      "seconds": 0.308,
+      "loop": false,
+      "description": "fast airy weapon swing whoosh, short swish tail",
+      "tags": [
+        "swing",
+        "whoosh",
+        "air",
+        "fast"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3101,
+        "sha256": "7f6c6663bc5e2db577df653bac9554ae7c63a920130ad9c30a2f5acf28c68e8c"
+      }
+    },
+    {
+      "name": "launch",
+      "file": "launch.wav",
+      "seconds": 0.535,
+      "loop": false,
+      "description": "projectile launch, punchy thump with an airy release",
+      "tags": [
+        "launch",
+        "whoosh",
+        "thump",
+        "release"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3102,
+        "sha256": "47da91ec23329d4af5837839f972c5b7e90d95c4b36acab0a9fe3996aca357b6"
+      }
+    },
+    {
+      "name": "fly",
+      "file": "fly.wav",
+      "seconds": 0.997,
+      "loop": false,
+      "description": "projectile flying past, swelling and fading whoosh",
+      "tags": [
+        "fly",
+        "whoosh",
+        "pass-by",
+        "swell"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3103,
+        "sha256": "10d1868c3dab059e0e9ab29e13e571b2fb6d8acc3904287ffe13e4fa7fb38909"
+      }
+    },
+    {
+      "name": "hit",
+      "file": "hit.wav",
+      "seconds": 0.457,
+      "loop": false,
+      "description": "heavy impact hit, hard click and punchy low body",
+      "tags": [
+        "hit",
+        "impact",
+        "punchy",
+        "heavy"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3104,
+        "sha256": "c8199b512f5e9980a837dd333faabc44b1e5662adfabd8252a2303a7d688d4aa"
+      }
+    },
+    {
+      "name": "boom",
+      "file": "boom.wav",
+      "seconds": 1.0,
+      "loop": false,
+      "description": "deep low boom, sub thump and rumble tail",
+      "tags": [
+        "boom",
+        "impact",
+        "sub",
+        "low"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3105,
+        "sha256": "60de221476f7b0cc052475649cab16923385f659062d89451f7e53fdc75e2b51"
+      }
+    },
+    {
+      "name": "explosion",
+      "file": "explosion.wav",
+      "seconds": 1.5,
+      "loop": false,
+      "description": "explosion burst, sharp attack and crackling debris tail",
+      "tags": [
+        "explosion",
+        "impact",
+        "burst",
+        "debris"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3106,
+        "sha256": "75336a496f8f850436118c72502d27f86b1e71019d6873a1aebce01fe77f5941"
+      }
+    },
+    {
+      "name": "shock",
+      "file": "shock.wav",
+      "seconds": 0.797,
+      "loop": false,
+      "description": "ground shockwave, low whump with a dusty tail",
+      "tags": [
+        "shock",
+        "whump",
+        "ground",
+        "low"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3107,
+        "sha256": "1eafe94d1d045fb88ab087b4d298111cbe546a84cf09b3c4a3538fb5f1f6571b"
+      }
+    },
+    {
+      "name": "zap",
+      "file": "zap.wav",
+      "seconds": 0.5,
+      "loop": false,
+      "description": "electric zap, buzzing arc with crackles",
+      "tags": [
+        "zap",
+        "electric",
+        "buzz",
+        "crackle"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3108,
+        "sha256": "0799b8ea18470aa17d28a047ab4a71d1b6d8ceee00afb97c2b2cf678f1a10814"
+      }
+    },
+    {
+      "name": "beam",
+      "file": "beam.wav",
+      "seconds": 2.0,
+      "loop": true,
+      "description": "steady magical energy hum, loops",
+      "tags": [
+        "beam",
+        "hum",
+        "energy",
+        "loop"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3109,
+        "sha256": "8ec1b87eebae3c7be7e57fb4a55b12c0735fac5201327f9586b9037bfea339d6"
+      }
+    },
+    {
+      "name": "rumble",
+      "file": "rumble.wav",
+      "seconds": 2.0,
+      "loop": true,
+      "description": "low earth rumble bed, loops",
+      "tags": [
+        "rumble",
+        "low",
+        "earth",
+        "loop"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3110,
+        "sha256": "0cc44806184ad82aa3b8d3971a4bbbd064181b3fc94e2b567916024523095081"
+      }
+    },
+    {
+      "name": "crystal",
+      "file": "crystal.wav",
+      "seconds": 0.8,
+      "loop": false,
+      "description": "crystals growing, glassy chimes with a ringing tail",
+      "tags": [
+        "crystal",
+        "chime",
+        "glassy",
+        "ring"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3111,
+        "sha256": "bd4fc5764ee93b187c5d3b2f6c706132861b149d0c9d096cb232a47e834f4a07"
+      }
+    },
+    {
+      "name": "shatter",
+      "file": "shatter.wav",
+      "seconds": 1.0,
+      "loop": false,
+      "description": "glassy shatter, sharp crack and tinkling shards",
+      "tags": [
+        "shatter",
+        "glass",
+        "crack",
+        "shards"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3112,
+        "sha256": "19cfbfffb997915b4ad79798581f362f5b60254f4948d5931bf47db22aec710f"
+      }
+    },
+    {
+      "name": "rubble",
+      "file": "rubble.wav",
+      "seconds": 0.573,
+      "loop": false,
+      "description": "rocks and rubble clattering down and settling",
+      "tags": [
+        "rubble",
+        "rocks",
+        "clatter",
+        "debris"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3113,
+        "sha256": "97a956601c4249d5e2307a1618e13454f10d8cd19e54fc458bd837d9ef31f9aa"
+      }
+    },
+    {
+      "name": "shards",
+      "file": "shards.wav",
+      "seconds": 0.71,
+      "loop": false,
+      "description": "small glass shards scattering, bright clinks",
+      "tags": [
+        "shards",
+        "glass",
+        "clink",
+        "bright"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3114,
+        "sha256": "14e7e4ea03f1a8fb72f8121650199eecb6bb3ff2d3b6e865fd7a9d117812bcd0"
+      }
+    },
+    {
+      "name": "coins",
+      "file": "coins.wav",
+      "seconds": 0.731,
+      "loop": false,
+      "description": "metal coins scattering and bouncing",
+      "tags": [
+        "coins",
+        "metal",
+        "jingle",
+        "bounce"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3115,
+        "sha256": "c9f21b06738d348f158a39482d49e611cc54523fb09436c0e1fdf38f52072287"
+      }
+    },
+    {
+      "name": "crack",
+      "file": "crack.wav",
+      "seconds": 0.528,
+      "loop": false,
+      "description": "dry stone crack with a gritty tail",
+      "tags": [
+        "crack",
+        "stone",
+        "dry",
+        "gritty"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3116,
+        "sha256": "84613fdfb34f87c3aaee22e9aee9d47e2b426f4b5f064d5c11d6f56d2b519bf7"
+      }
+    },
+    {
+      "name": "poof",
+      "file": "poof.wav",
+      "seconds": 0.587,
+      "loop": false,
+      "description": "soft smoke puff, airy poof and quick fade",
+      "tags": [
+        "poof",
+        "smoke",
+        "soft",
+        "puff"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3117,
+        "sha256": "7e8ef16b5bcd2df9ee67e9c910b754b1f550a6a25cfac15ed0dea46120fe0c4d"
+      }
+    },
+    {
+      "name": "dust",
+      "file": "dust.wav",
+      "seconds": 0.471,
+      "loop": false,
+      "description": "dust puff, soft thud and sandy tail",
+      "tags": [
+        "dust",
+        "thud",
+        "sand",
+        "soft"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3118,
+        "sha256": "8b1e05f3968f946a8a9269aa53317480956171c6f2fd4e9e09f7ae0d3bf67965"
+      }
+    },
+    {
+      "name": "twinkle",
+      "file": "twinkle.wav",
+      "seconds": 0.6,
+      "loop": false,
+      "description": "magic sparkle, rising bell run and shimmer",
+      "tags": [
+        "twinkle",
+        "sparkle",
+        "bell",
+        "magic"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3119,
+        "sha256": "249a7f22c6d0ec76ab99d3f0bb200ab9f84030deaedcca8e0d06f2ec214594b2"
+      }
+    },
+    {
+      "name": "embers",
+      "file": "embers.wav",
+      "seconds": 1.5,
+      "loop": true,
+      "description": "crackling embers bed, soft pops, loops",
+      "tags": [
+        "embers",
+        "crackle",
+        "fire",
+        "loop"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3120,
+        "sha256": "373aae9c4681ecd8219ddb3593e1f60cb15f7dab5d28c78e130ab550e7f2e5ea"
+      }
+    },
+    {
+      "name": "sizzle",
+      "file": "sizzle.wav",
+      "seconds": 1.0,
+      "loop": false,
+      "description": "sizzling sparks, hiss and crackle fading out",
+      "tags": [
+        "sizzle",
+        "hiss",
+        "sparks",
+        "crackle"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3121,
+        "sha256": "d67b83f0aaa469c5a84319a51b84ccc52193b1f851c24ad34b2dd7563a667434"
+      }
+    },
+    {
+      "name": "bubbles",
+      "file": "bubbles.wav",
+      "seconds": 1.498,
+      "loop": false,
+      "description": "bubbling liquid, soft rising blips",
+      "tags": [
+        "bubbles",
+        "liquid",
+        "blip",
+        "wet"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3122,
+        "sha256": "3a1cb4c40112796d5d2df17018a3e901a907939eeec0d4b6c7471cd09f43b4c6"
+      }
+    },
+    {
+      "name": "drips",
+      "file": "drips.wav",
+      "seconds": 1.5,
+      "loop": false,
+      "description": "a few liquid drips in a small space",
+      "tags": [
+        "drips",
+        "liquid",
+        "drop",
+        "wet"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3123,
+        "sha256": "a3bb0c6cfd75f1809f8634dea696fc3199b19213b3c2236866683a8b01fc8099"
+      }
+    },
+    {
+      "name": "leaves",
+      "file": "leaves.wav",
+      "seconds": 1.49,
+      "loop": false,
+      "description": "rustling leaves swirling past",
+      "tags": [
+        "leaves",
+        "rustle",
+        "nature",
+        "swirl"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3124,
+        "sha256": "b7b547149bbab763da7a422275564786445655d939d11b05a0839cde0b98e867"
+      }
+    },
+    {
+      "name": "wind",
+      "file": "wind.wav",
+      "seconds": 2.0,
+      "loop": true,
+      "description": "gusting magical wind, swelling and easing, loops",
+      "tags": [
+        "wind",
+        "gust",
+        "air",
+        "loop"
+      ],
+      "source": {
+        "tool": "engine/tools/gen_starter_sfx.py",
+        "seed": 3125,
+        "sha256": "9999c1aa83af360348e7853aca72fcd77525c65c588ba8018ba7639ebce2b83f"
+      }
+    }
+  ]
+}

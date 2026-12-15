@@ -1,0 +1,393 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "stylized__projectile",
+ "name": "Firework",
+ "style_pack": "stylized-mobile",
+ "target": "mobile",
+ "class": "medium",
+ "role": "cast",
+ "palette": "gold",
+ "seed": 7,
+ "scale": 1,
+ "tier": 2,
+ "length": 2.6,
+ "impact": 0.85,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [
+  "projectile",
+  "stylized"
+ ],
+ "stage": {
+  "ground": "meadow",
+  "target": {
+   "animation": "hit_light",
+   "character": "none"
+  },
+  "backdrop": "meadow",
+  "performer": {
+   "start": 0,
+   "animation": "cast",
+   "character": "default:fighter"
+  }
+ },
+ "sounds": [
+  {
+   "bus": "sfx",
+   "gain": -3.6,
+   "asset": "lib:poof",
+   "start": 0.4
+  },
+  {
+   "bus": "sfx",
+   "gain": -2.8,
+   "asset": "lib:coins",
+   "start": 0.85
+  },
+  {
+   "bus": "sfx",
+   "gain": -3.5,
+   "asset": "lib:twinkle",
+   "start": 0.9
+  }
+ ],
+ "finish": true,
+ "layers": [
+  {
+   "type": "instances",
+   "curves": [
+    {
+     "points": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       1,
+       2.01,
+       0
+      ]
+     ],
+     "smooth": false,
+     "source": "points"
+    }
+   ],
+   "count": 1,
+   "glb": "asset:01a23e88-2246-7780-8444-ad396e2d06e4",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "size_jitter": 0,
+   "orient": "up",
+   "spin": [
+    0,
+    360,
+    0
+   ],
+   "appear": 0,
+   "assemble": 0.6,
+   "assemble_start": 0.25,
+   "assemble_stagger": 0,
+   "scatter_radius": 0.01,
+   "scatter_center": [
+    1,
+    0.35,
+    0
+   ],
+   "fade_out": 0.02,
+   "material": {
+    "tint": {
+     "vertex": 1
+    }
+   },
+   "start": 0,
+   "life": 0.9,
+   "toon": true,
+   "outline": 0.3
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "glint_ck"
+   ],
+   "offset": [
+    1,
+    0.05,
+    0
+   ],
+   "move_to": [
+    1,
+    1.65,
+    0
+   ],
+   "move_ease": 2,
+   "size_from": 0.4,
+   "size_to": 0.5,
+   "fade_out": 0.05,
+   "spin_speed": 15,
+   "start": 0.25,
+   "life": 0.62,
+   "additive": true,
+   "ramp_lo": 0.75,
+   "on_top": true
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "spark_ck"
+   ],
+   "count": 26,
+   "origin": [
+    1,
+    1,
+    0
+   ],
+   "origin_radius": 0.05,
+   "direction": [
+    0,
+    -1,
+    0
+   ],
+   "cone_deg": 15,
+   "speed_min": 0.5,
+   "speed_max": 1.5,
+   "gravity": 3,
+   "drag": 1,
+   "life_min": 0.3,
+   "size": 0.14,
+   "delay_jitter": 0.5,
+   "start": 0.35,
+   "life": 0.9,
+   "ramp_lo": 0.6,
+   "ramp_hi": 1
+  },
+  {
+   "type": "puff",
+   "count": 7,
+   "offset": [
+    1,
+    0.9,
+    0
+   ],
+   "spread": 0.8,
+   "outward": 0.1,
+   "rise": 0.2,
+   "size": 0.35,
+   "stagger": 0.08,
+   "shrink": 0.5,
+   "light": [
+    0.95,
+    0.95,
+    0.97,
+    1
+   ],
+   "mid": [
+    0.78,
+    0.78,
+    0.85,
+    1
+   ],
+   "shadow": [
+    0.55,
+    0.55,
+    0.66,
+    1
+   ],
+   "start": 0.4,
+   "life": 0.9
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "star_ck"
+   ],
+   "offset": [
+    1,
+    2,
+    0
+   ],
+   "size_from": 0.5,
+   "size_to": 1.6,
+   "pop": 0.5,
+   "fade_out": 0.4,
+   "start": 0.85,
+   "life": 0.22,
+   "ramp_lo": 0.7,
+   "toon": true,
+   "outline": 0.2,
+   "on_top": true
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "glow_hard"
+   ],
+   "offset": [
+    1,
+    2,
+    0
+   ],
+   "size_from": 1,
+   "size_to": 2.4,
+   "size_ease": 5,
+   "fade_out": 0.6,
+   "start": 0.85,
+   "life": 0.2,
+   "additive": true,
+   "ramp_lo": 0.7
+  },
+  {
+   "type": "debris",
+   "shape": 4,
+   "count": 7,
+   "origin": [
+    1,
+    2,
+    0
+   ],
+   "speed_min": 2.5,
+   "speed_max": 4.2,
+   "cone_deg": 180,
+   "gravity": 2.5,
+   "bounce": 0.3,
+   "size": 0.2,
+   "size_jitter": 0.3,
+   "tumble": 8,
+   "tint": [
+    1,
+    0.35,
+    0.7,
+    1
+   ],
+   "shine": 0.7,
+   "spawn_pop": 0.06,
+   "start": 0.85,
+   "life": 1.5,
+   "toon": true
+  },
+  {
+   "type": "debris",
+   "shape": 4,
+   "count": 7,
+   "origin": [
+    1,
+    2,
+    0
+   ],
+   "speed_min": 2.5,
+   "speed_max": 4.2,
+   "cone_deg": 180,
+   "gravity": 2.5,
+   "bounce": 0.3,
+   "size": 0.2,
+   "size_jitter": 0.3,
+   "tumble": 8,
+   "tint": [
+    0.3,
+    0.6,
+    1,
+    1
+   ],
+   "shine": 0.7,
+   "spawn_pop": 0.06,
+   "start": 0.85,
+   "life": 1.5,
+   "toon": true
+  },
+  {
+   "type": "debris",
+   "shape": 4,
+   "count": 7,
+   "origin": [
+    1,
+    2,
+    0
+   ],
+   "speed_min": 2.5,
+   "speed_max": 4.2,
+   "cone_deg": 180,
+   "gravity": 2.5,
+   "bounce": 0.3,
+   "size": 0.2,
+   "size_jitter": 0.3,
+   "tumble": 8,
+   "tint": [
+    1,
+    0.85,
+    0.2,
+    1
+   ],
+   "shine": 0.7,
+   "spawn_pop": 0.06,
+   "start": 0.85,
+   "life": 1.5,
+   "toon": true
+  },
+  {
+   "type": "debris",
+   "shape": 4,
+   "count": 7,
+   "origin": [
+    1,
+    2,
+    0
+   ],
+   "speed_min": 2.5,
+   "speed_max": 4.2,
+   "cone_deg": 180,
+   "gravity": 2.5,
+   "bounce": 0.3,
+   "size": 0.2,
+   "size_jitter": 0.3,
+   "tumble": 8,
+   "tint": [
+    0.4,
+    0.95,
+    0.5,
+    1
+   ],
+   "shine": 0.7,
+   "spawn_pop": 0.06,
+   "start": 0.85,
+   "life": 1.5,
+   "toon": true
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "sparkle"
+   ],
+   "count": 30,
+   "origin": [
+    1,
+    2,
+    0
+   ],
+   "origin_radius": 0.3,
+   "direction": [
+    0,
+    0,
+    0
+   ],
+   "cone_deg": 180,
+   "speed_min": 1.5,
+   "speed_max": 3.5,
+   "gravity": 1.5,
+   "drag": 1.5,
+   "life_min": 0.6,
+   "size": 0.16,
+   "delay_jitter": 0.5,
+   "start": 0.9,
+   "life": 1.4,
+   "ramp_lo": 0.7,
+   "ramp_hi": 1
+  }
+ ]
+}

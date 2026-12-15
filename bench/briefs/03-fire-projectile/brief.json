@@ -1,0 +1,12 @@
+{
+  "description": "A fire projectile that flies in a line with a glowing head and a flame trail, then explodes in a fire impact on arrival.",
+  "role": "style",
+  "target": "mobile",
+  "references": [
+    {
+      "file": "key.png",
+      "role": "style",
+      "note": "the colours and shapes"
+    }
+  ]
+}

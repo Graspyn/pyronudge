@@ -1,0 +1,79 @@
+{
+	"format": "fxcomposer",
+	"style_pack": "stylized-mobile",
+	"archetypes": {
+		"melee_hit": "One quick weapon hit on a target: a slash arc or blunt impact with a few sparks. Very short (about 0.5 s). The weapon field picks blade, blunt or claw marks.",
+		"projectile": "A small bolt, arrow or orb that flies to the target and bursts on arrival.",
+		"aoe_blast": "A round explosion on the ground: flash, expanding ring, body of the element, debris or sparks, ground mark.",
+		"heavy_slam": "A heavy ground slam: shockwave ring, cracks, dust and debris thrown up. Reads as weight.",
+		"lightning_strike": "A single bolt from the sky hitting the ground, with flash, branches and a scorch mark.",
+		"death_poof": "A small puff when a unit disappears or dies. Very short and light.",
+		"buff_aura": "A looping-feel aura around a character: rising motes and a soft ground ring. Calm, no impact.",
+		"shield_dome": "A protective dome or bubble forming around a character.",
+		"heal_pulse": "A soft healing wave: ring spreading on the ground, rising plus-like motes, gentle glow.",
+		"level_up": "A celebratory pillar of light with rising sparkles around a character.",
+		"stun_stars": "A halo ring with small motes circling over a head. Status marker, not an impact.",
+		"summon": "A magic circle on the ground with light rising from it as something appears.",
+		"coin_burst": "A burst of coins or small rewards popping up from a point.",
+		"hero_blast3d": "A chunky stylized 3D explosion with volume blobs. Bigger and rounder than aoe_blast.",
+		"hero_slam3d": "A heavy slam with 3D dust blobs and a strong shockwave.",
+		"hero_poof3d": "A soft 3D smoke puff. Small.",
+		"hero_meteor_shower": "Several meteors fall from the sky onto an area, each with an impact burst. Long, many layers.",
+		"hero_inferno_nova": "A large nova bursting outward from the caster in all directions, with a lingering burning ring.",
+		"hero_lava_fissure": "The ground splits along a line and erupts along the crack.",
+		"hero_tornado": "A spinning column of wind or element that stands for a while.",
+		"hero_frost_prison": "Crystals grow up around a target and trap it, then shatter.",
+		"hero_blizzard": "A storm over an area: falling shards, ground frost, wind streaks. Stylized.",
+		"hero_real_blizzard": "A storm over an area with denser, more natural snow and mist.",
+		"hero_chain_lightning": "Lightning that jumps from one target to the next in a chain.",
+		"hero_thunderstorm": "A dark cloud over an area with repeated lightning strikes.",
+		"hero_divine_judgment": "A great beam of light from above onto one spot, with a ground sigil.",
+		"hero_void_rift": "A dark tear in space that pulls inward, then collapses.",
+		"hero_plague_cloud": "A lingering cloud of poison or gas over an area with bubbles and drifting wisps.",
+		"hero_arcane_barrage": "Many magic missiles fired in quick succession at a target.",
+		"hero_thorn_eruption": "Spikes or thorns burst out of the ground in a patch.",
+		"hero_treasure_fountain": "A fountain of coins and sparkles shooting upward for a while."
+	},
+	"elements": {
+		"fire": "orange and yellow flames, embers, smoke",
+		"frost": "pale blue ice, crystals, cold mist",
+		"lightning": "white-blue electric arcs and sparks",
+		"arcane": "violet and magenta magic, runes",
+		"holy": "warm white and gold light, rays",
+		"nature": "greens, leaves, vines",
+		"toxic": "acid green poison, bubbles",
+		"shadow": "dark purple and black, smoke",
+		"blood": "deep red",
+		"gold": "gold and yellow, coins, sparkle",
+    "sakura": "pink cherry blossom petals, rose and white",
+		"team_blue": "clean saturated blue, neutral energy",
+		"team_red": "clean saturated red-orange, neutral energy"
+	},
+	"profile": {
+		"weight": {
+			"min": 0,
+			"max": 2,
+			"what": "0 light and fast, 1 normal, 2 heavy and slower"
+		},
+		"power": {
+			"min": 0,
+			"max": 4,
+			"what": "how strong it reads: more and bigger pieces"
+		},
+		"weapon": {
+			"choices": [
+				"blade",
+				"blunt",
+				"claw",
+				"magic",
+				"ranged"
+			],
+			"what": "what causes the hit; matters most for melee_hit"
+		},
+		"size": {
+			"min": 0.6,
+			"max": 1.6,
+			"what": "overall scale, 1.0 is one character wide for small effects"
+		}
+	}
+}

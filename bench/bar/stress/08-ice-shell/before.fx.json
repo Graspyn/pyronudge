@@ -1,0 +1,164 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "08-ice-shell",
+ "name": "ice shell",
+ "style_pack": "realistic",
+ "target": "desktop",
+ "class": "hero",
+ "role": "area",
+ "palette": "frost",
+ "seed": 7,
+ "scale": 1,
+ "tier": 2,
+ "length": 3.0,
+ "impact": 1.65,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [],
+ "layers": [
+  {
+   "type": "light",
+   "life": 3.0
+  },
+  {
+   "type": "mesh",
+   "start": 0.2,
+   "life": 2.6,
+   "shape": "sphere",
+   "segments": 24,
+   "rings": 16,
+   "offset": [
+    0,
+    0.95,
+    0
+   ],
+   "size": [
+    1.0,
+    1.25,
+    1.0
+   ],
+   "grow_from": 0.0,
+   "grow_to": 1.0,
+   "grow_ease": 3.0,
+   "fade_out": 0.05,
+   "ramp_lo": 0.35,
+   "ramp_hi": 0.95,
+   "opacity": 0.75,
+   "material": {
+    "fresnel": {
+     "amount": 1.0,
+     "power": 1.6,
+     "glow": 0.6
+    }
+   },
+   "deform": [
+    {
+     "type": "noise",
+     "amount": 0.07,
+     "freq": 5,
+     "speed": 0
+    },
+    {
+     "type": "shatter",
+     "at": 0.55,
+     "cells": 36,
+     "force": 2.0,
+     "gravity": 7,
+     "vanish": 0.5
+    }
+   ]
+  },
+  {
+   "type": "sparks",
+   "start": 1.65,
+   "life": 0.8,
+   "count": 40,
+   "speed_min": 2,
+   "speed_max": 6,
+   "cone_deg": 180,
+   "gravity": 6,
+   "ramp_lo": 0.7,
+   "ramp_hi": 1.0,
+   "origin": [
+    0,
+    1.0,
+    0
+   ],
+   "origin_radius": 0.5
+  },
+  {
+   "type": "ground_mark",
+   "start": 0.2,
+   "life": 2.8,
+   "mark": "frost",
+   "size": 2.6,
+   "offset": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "type": "flare",
+   "start": 1.65,
+   "life": 0.4,
+   "offset": [
+    0,
+    1.0,
+    0
+   ],
+   "size": 2.0
+  },
+  {
+   "type": "shake",
+   "start": 1.65,
+   "life": 0.35,
+   "amplitude": 0.09
+  },
+  {
+   "type": "light",
+   "start": 1.65,
+   "life": 1.2,
+   "offset": [
+    0,
+    1.0,
+    0
+   ],
+   "energy": 4.0,
+   "pop": 0.02,
+   "decay": 0.5,
+   "light_range": 4.5
+  },
+  {
+   "type": "debris",
+   "start": 1.65,
+   "life": 1.2,
+   "count": 14,
+   "ramp_lo": 0.6,
+   "ramp_hi": 1.0
+  }
+ ],
+ "stage": {
+  "target": {
+   "animation": "hit_heavy",
+   "motions": [
+    {
+     "type": "freeze",
+     "start": 0.6,
+     "end": 1.65
+    },
+    {
+     "type": "knockback",
+     "start": 1.65,
+     "end": 2.2,
+     "distance": 0.8,
+     "height": 0.2
+    }
+   ]
+  }
+ }
+}

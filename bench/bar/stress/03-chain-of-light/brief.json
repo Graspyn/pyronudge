@@ -1,0 +1,11 @@
+{
+ "brief": "A chain of light binds the target and pulls it down",
+ "look": "semi_real",
+ "changes": [
+  "Grit: GPU sparks where the links lock on, a lit dust burst, rock chunks and a darkened ground where the chain pulls the target down, holy embers that drift after it, and heat shimmer round the bound body.",
+  "Density: from 5 layers and 50 pieces to 12 layers and about 1,100 cheap GPU pieces.",
+  "Timing: the chain and the rune fade out at the end."
+ ],
+ "verdict": "better",
+ "note": "The stress set is all semi-real (realistic pack): the first builds had the hard shapes but little of the look (few layers, no grit, tails that stopped at the last frame). The after builds keep the shapes and add the grit the look asks for."
+}

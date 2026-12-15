@@ -1,0 +1,10 @@
+{
+ "brief": "A frost explosion on the target: ice shards, cold mist and a frozen patch on the ground",
+ "look": "semi_real",
+ "changes": [
+  "Readability: the frozen patch covered 70 % of the high camera; it is a little smaller now.",
+  "Timing: the cold mist and a few frost motes now ease out over the tail instead of fading evenly."
+ ],
+ "verdict": "even",
+ "note": "At the bar before and after; small tweaks only."
+}

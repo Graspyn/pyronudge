@@ -1,0 +1,341 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "11-black-hole",
+ "name": "black hole",
+ "style_pack": "realistic",
+ "target": "desktop",
+ "class": "hero",
+ "role": "area",
+ "palette": "shadow",
+ "seed": 11,
+ "scale": 1,
+ "tier": 2,
+ "length": 3.0,
+ "impact": 0.6,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [],
+ "stage": {
+  "target": {
+   "animation": "hit_heavy",
+   "motions": [
+    {
+     "type": "freeze",
+     "start": 0.8,
+     "end": 3.0,
+     "rate": 0.15
+    },
+    {
+     "type": "scale",
+     "start": 0.7,
+     "end": 2.4,
+     "to": [
+      0.55,
+      1.6,
+      0.55
+     ],
+     "ease": 0.7
+    },
+    {
+     "type": "drag",
+     "start": 0.8,
+     "end": 2.6,
+     "ease": 0.5,
+     "face": false,
+     "relative": false,
+     "curve": {
+      "source": "path",
+      "from": [
+       0,
+       0,
+       0
+      ],
+      "to": [
+       1.2,
+       0.7,
+       -0.3
+      ],
+      "arc": 0.3
+     }
+    },
+    {
+     "type": "scale",
+     "start": 2.4,
+     "end": 2.7,
+     "to": 0.05,
+     "ease": 0.5
+    }
+   ]
+  }
+ },
+ "layers": [
+  {
+   "type": "light",
+   "life": 3.0,
+   "energy": 2.0
+  },
+  {
+   "type": "mesh",
+   "start": 0.2,
+   "life": 2.8,
+   "shape": "sphere",
+   "segments": 32,
+   "rings": 20,
+   "offset": [
+    1.4,
+    1.5,
+    -0.4
+   ],
+   "size": [
+    0.62,
+    0.62,
+    0.62
+   ],
+   "grow_from": 0.0,
+   "grow_to": 1.0,
+   "grow_ease": 3,
+   "ramp_lo": 0.0,
+   "ramp_hi": 0.02,
+   "fade_out": 0.1,
+   "priority": 3
+  },
+  {
+   "type": "mesh",
+   "start": 0.2,
+   "life": 2.8,
+   "shape": "sphere",
+   "segments": 32,
+   "rings": 20,
+   "offset": [
+    1.4,
+    1.5,
+    -0.4
+   ],
+   "size": [
+    0.68,
+    0.68,
+    0.68
+   ],
+   "grow_from": 0.0,
+   "grow_to": 1.0,
+   "grow_ease": 3,
+   "fade_out": 0.1,
+   "additive": true,
+   "ramp_lo": 0.6,
+   "ramp_hi": 1.0,
+   "material": {
+    "fresnel": {
+     "amount": 1.0,
+     "power": 4.0,
+     "glow": 1.0
+    }
+   },
+   "priority": 4
+  },
+  {
+   "type": "mesh",
+   "start": 0.25,
+   "life": 2.75,
+   "shape": "torus",
+   "inner": 0.12,
+   "segments": 48,
+   "rings": 12,
+   "offset": [
+    1.4,
+    1.5,
+    -0.4
+   ],
+   "size": [
+    1.15,
+    0.3,
+    1.15
+   ],
+   "rotate_deg": [
+    70,
+    0,
+    0
+   ],
+   "spin": [
+    0,
+    160,
+    0
+   ],
+   "grow_from": 0.2,
+   "grow_to": 1.0,
+   "grow_ease": 3,
+   "fade_out": 0.1,
+   "additive": true,
+   "ramp_lo": 0.5,
+   "ramp_hi": 0.92,
+   "material": {
+    "base": {
+     "tex": "noise_fbm",
+     "scale": [
+      3,
+      1
+     ],
+     "scroll": [
+      -0.8,
+      0
+     ]
+    },
+    "fresnel": {
+     "amount": 0.4,
+     "power": 1.5,
+     "glow": 0.4
+    }
+   },
+   "opacity": 0.85
+  },
+  {
+   "type": "sprite",
+   "start": 0.25,
+   "life": 2.7,
+   "textures": [
+    "glow"
+   ],
+   "offset": [
+    1.4,
+    1.5,
+    -0.4
+   ],
+   "size_from": 1.9,
+   "size_to": 2.3,
+   "fade_out": 0.1,
+   "additive": true,
+   "opacity": 0.75,
+   "ramp_lo": 0.45,
+   "ramp_hi": 0.85
+  },
+  {
+   "type": "sweep",
+   "start": 0.2,
+   "life": 2.8,
+   "shading": "unshaded",
+   "additive": true,
+   "ramp_lo": 0.45,
+   "ramp_hi": 0.9,
+   "width": 0.08,
+   "tip": 0.0,
+   "fade_out": 0.1,
+   "width_keys": [
+    [
+     0,
+     0.2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "curves": [
+    {
+     "source": "spiral",
+     "center": [
+      1.4,
+      1.5,
+      -0.4
+     ],
+     "radius_from": 1.6,
+     "radius_to": 0.35,
+     "turns": 2.5,
+     "spin": 260,
+     "count": 3,
+     "place": "same",
+     "vary": 0.2,
+     "mods": [
+      {
+       "type": "move",
+       "rotate": [
+        70,
+        0,
+        0
+       ],
+       "about": [
+        1.4,
+        1.5,
+        -0.4
+       ]
+      },
+      {
+       "type": "grow",
+       "in": 0.3,
+       "from": "tip"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "spark_field",
+   "start": 0.3,
+   "life": 2.7,
+   "count": 1500,
+   "emit": "volume",
+   "offset": [
+    0.4,
+    1.1,
+    0
+   ],
+   "extents": [
+    2.0,
+    1.2,
+    1.4
+   ],
+   "attract": 6.0,
+   "attract_point": [
+    1.4,
+    1.5,
+    -0.4
+   ],
+   "attract_radius": 5.0,
+   "gravity": 0,
+   "speed_min": 0.1,
+   "speed_max": 0.5,
+   "size": 0.015,
+   "ramp_lo": 0.5,
+   "ramp_hi": 1.0
+  },
+  {
+   "type": "light",
+   "start": 0.6,
+   "life": 1.2,
+   "offset": [
+    1.4,
+    1.5,
+    -0.4
+   ],
+   "energy": 3.0,
+   "pop": 0.02,
+   "decay": 2.0,
+   "light_range": 4.5
+  },
+  {
+   "type": "shake",
+   "start": 2.5,
+   "life": 0.4,
+   "amplitude": 0.06
+  },
+  {
+   "type": "distort",
+   "start": 0.3,
+   "life": 2.6,
+   "offset": [
+    1.4,
+    1.5,
+    -0.4
+   ],
+   "size": 2.2,
+   "size_from": 0.5,
+   "strength": 0.8,
+   "rim": 0.25,
+   "chroma": 0.2,
+   "color_at": 0.85,
+   "decay": 0.4
+  }
+ ]
+}

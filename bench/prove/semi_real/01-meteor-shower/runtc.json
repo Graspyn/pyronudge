@@ -1,0 +1,30 @@
+{
+ "effectId": "01a2748d-0d46-766c-9557-7e76fd7aa355",
+ "rounds": 6,
+ "forced": false,
+ "eye": "at",
+ "note": "Four burning meteors and smaller rocks come down; the ground burns with upright flames on a molten, charred mark. The small rocks look like plain tan stones in the air.",
+ "exemplar": "realistic__projectile",
+ "recipesReturned": [
+  "fiery_landing"
+ ],
+ "recipesUsed": [
+  "fiery_landing"
+ ],
+ "calls": {
+  "total": 28,
+  "plan_parts": 1,
+  "get_effect_catalogue": 1,
+  "compose_effect": 1,
+  "use_exemplar": 1,
+  "edits": 6,
+  "get_effect": 6,
+  "update_effect_layers": 4,
+  "set_stage": 1,
+  "render_clip": 4,
+  "check_bar": 4,
+  "auto_sound": 2,
+  "finish_effect": 2,
+  "look_check": 1
+ }
+}

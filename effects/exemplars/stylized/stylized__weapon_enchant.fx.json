@@ -1,0 +1,476 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "stylized__weapon_enchant",
+  "name": "Fire weapon enchant",
+  "style_pack": "stylized-mobile",
+  "target": "mobile",
+  "class": "medium",
+  "role": "strike",
+  "palette": "fire",
+  "seed": 7,
+  "scale": 1,
+  "tier": 2,
+  "length": 1.9,
+  "impact": 1,
+  "focus": [
+    0,
+    0.9,
+    0
+  ],
+  "tags": [
+    "weapon_enchant",
+    "stylized"
+  ],
+  "stage": {
+    "ground": "calm",
+    "target": {
+      "animation": "hit_light",
+      "character": "default:target"
+    },
+    "backdrop": "calm",
+    "performer": {
+      "position": [
+        -1.5,
+        0,
+        0
+      ],
+      "animation": "strike_light",
+      "character": "default:fighter"
+    }
+  },
+  "layers": [
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "size_from": 0.2,
+      "size_to": 0.9,
+      "size_ease": 0.6,
+      "fade_out": 0.3,
+      "start": 0.05,
+      "life": 0.4,
+      "ramp_lo": 0.55,
+      "ramp_hi": 0.95,
+      "on_top": true,
+      "anchor": "hand_l",
+      "anchor_follow": "continuous"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_cel_fire_pop"
+      ],
+      "grid": [
+        6,
+        6
+      ],
+      "frames": 36,
+      "size_from": 0.5,
+      "size_to": 0.9,
+      "fade_out": 0.3,
+      "random_spin": false,
+      "fb_rate": 24,
+      "start": 0.3,
+      "life": 0.35,
+      "ramp_lo": 0.45,
+      "ramp_hi": 0.98,
+      "toon": true,
+      "outline": 0.2,
+      "anchor": "weapon_grip",
+      "anchor_follow": "continuous",
+      "pop_in": 0.06,
+      "pop_ease": "back",
+      "pop_amount": 0.35
+    },
+    {
+      "type": "mesh",
+      "shape": "beam",
+      "segments": 24,
+      "rings": 12,
+      "size": [
+        0.16,
+        0.16,
+        1
+      ],
+      "stretch_from": [
+        0.2,
+        0.2,
+        0.1
+      ],
+      "stretch_to": [
+        1,
+        1,
+        1
+      ],
+      "stretch_ease": 3,
+      "aim": "weapon_tip",
+      "fade_in": 0.05,
+      "fade_out": 0.15,
+      "material": {
+        "base": {
+          "tex": "lib_noise_streaks",
+          "scale": [
+            2,
+            2
+          ],
+          "rotate": 1.5708,
+          "scroll": [
+            0,
+            -3
+          ],
+          "r_alpha": 0.6
+        },
+        "keys": {
+          "erode.amount": [
+            [
+              0,
+              0.2
+            ],
+            [
+              0.8,
+              0.25
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        "edges": {
+          "v0": 0.05,
+          "v1": 0.15
+        },
+        "erode": {
+          "tex": "noise_fbm",
+          "edge": 0.06,
+          "glow": 1.3,
+          "soft": 0.05,
+          "scale": [
+            2,
+            3
+          ],
+          "scroll": [
+            0,
+            -4
+          ]
+        },
+        "vertex": {
+          "scale": [
+            1,
+            3
+          ],
+          "amount": 0.12,
+          "scroll": [
+            0,
+            -5
+          ]
+        },
+        "fresnel": {
+          "power": 1.5,
+          "amount": 0.6,
+          "invert": true
+        }
+      },
+      "start": 0.3,
+      "life": 1.5,
+      "ramp_lo": 0.4,
+      "ramp_hi": 0.97,
+      "toon": true,
+      "outline": 0.22,
+      "anchor": "weapon_grip",
+      "anchor_follow": "continuous",
+      "opacity": 0.75
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "pt_flame_a",
+        "pt_flame_b",
+        "flame"
+      ],
+      "orient": 1,
+      "count": 34,
+      "origin": [
+        0.5,
+        0,
+        0
+      ],
+      "origin_radius": 0.32,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "cone_deg": 12,
+      "speed_min": 0.25,
+      "speed_max": 0.6,
+      "gravity": -0.8,
+      "drag": 0.6,
+      "life_min": 0.12,
+      "size": 0.3,
+      "size_jitter": 0.4,
+      "stretch": 1,
+      "spin_speed": 0,
+      "delay_jitter": 1,
+      "heat_min": 0.45,
+      "heat_max": 0.95,
+      "shrink": 0.9,
+      "start": 0.35,
+      "life": 1.4,
+      "toon": true,
+      "outline": 0.2,
+      "anchor": "weapon_grip",
+      "anchor_follow": "continuous",
+      "anchor_orient": "full"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_cel_fire_loop"
+      ],
+      "grid": [
+        6,
+        6
+      ],
+      "frames": 36,
+      "offset": [
+        0.32,
+        0,
+        0
+      ],
+      "size_from": 0.5,
+      "size_to": 0.55,
+      "fade_in": 0.12,
+      "fade_out": 0.2,
+      "random_spin": false,
+      "fb_rate": 18,
+      "start": 0.36,
+      "life": 1.3,
+      "ramp_lo": 0.42,
+      "ramp_hi": 0.97,
+      "toon": true,
+      "outline": 0.18,
+      "anchor": "weapon_grip",
+      "anchor_follow": "continuous",
+      "anchor_orient": "full",
+      "pop_in": 0.1,
+      "pop_ease": "back",
+      "pop_amount": 0.3
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_cel_fire_loop"
+      ],
+      "grid": [
+        6,
+        6
+      ],
+      "frames": 36,
+      "offset": [
+        0.7,
+        0,
+        0
+      ],
+      "size_from": 0.42,
+      "size_to": 0.462,
+      "fade_in": 0.12,
+      "fade_out": 0.2,
+      "random_spin": false,
+      "fb_rate": 18,
+      "start": 0.41,
+      "life": 1.25,
+      "ramp_lo": 0.42,
+      "ramp_hi": 0.97,
+      "toon": true,
+      "outline": 0.18,
+      "anchor": "weapon_grip",
+      "anchor_follow": "continuous",
+      "anchor_orient": "full",
+      "pop_in": 0.1,
+      "pop_ease": "back",
+      "pop_amount": 0.3
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "size_from": 0.32,
+      "size_to": 0.5,
+      "fade_in": 0.15,
+      "fade_out": 0.2,
+      "start": 0.35,
+      "life": 1.4,
+      "ramp_lo": 0.5,
+      "ramp_hi": 0.9,
+      "opacity": 0.45,
+      "anchor": "weapon_tip",
+      "anchor_follow": "continuous",
+      "squash": 0.2,
+      "squash_speed": 0.7
+    },
+    {
+      "type": "trail",
+      "window": 0.22,
+      "width": 0.2,
+      "texture": "slash_paint",
+      "span_to": "weapon_grip",
+      "span": 0.85,
+      "fill": "sheet",
+      "start": 0,
+      "life": 0.3,
+      "ramp_lo": 0.45,
+      "intensity": 2,
+      "toon": true,
+      "anchor": "weapon_tip",
+      "anchor_follow": "continuous",
+      "start_at": "windup"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_cel_fire_burst"
+      ],
+      "grid": [
+        6,
+        6
+      ],
+      "frames": 36,
+      "offset": [
+        0.1,
+        0,
+        0
+      ],
+      "size_from": 1.1,
+      "size_to": 1.6,
+      "fade_out": 0.2,
+      "random_spin": false,
+      "fb_rate": 26,
+      "start": 0,
+      "life": 0.5,
+      "ramp_lo": 0.4,
+      "ramp_hi": 0.98,
+      "toon": true,
+      "outline": 0.2,
+      "on_top": true,
+      "anchor": "target:chest",
+      "start_at": "contact",
+      "pop_in": 0.05,
+      "pop_ease": "back",
+      "pop_amount": 0.4,
+      "squash": 0.2
+    },
+    {
+      "type": "spark_field",
+      "count": 200,
+      "emit": "point",
+      "offset": [
+        0.1,
+        0,
+        0
+      ],
+      "radius": 0.15,
+      "direction": [
+        1,
+        0.3,
+        0
+      ],
+      "spread": 60,
+      "speed_min": 3,
+      "speed_max": 7,
+      "gravity": 4,
+      "drag": 1.6,
+      "size": 0.025,
+      "stretch": 9,
+      "core": 0.5,
+      "core_width": 0.3,
+      "tail_fade": 1,
+      "heat_from": 0.86,
+      "heat_to": 0.5,
+      "collide": true,
+      "start": 0,
+      "life": 0.7,
+      "intensity": 1.8,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "smoke",
+      "texture": "lib_sim_smoke_puff_toon",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "count": 5,
+      "emit": "point",
+      "offset": [
+        0.1,
+        0.1,
+        0
+      ],
+      "radius": 0.25,
+      "speed_min": 1.0,
+      "speed_max": 2.0,
+      "outward": 0.7,
+      "drag": 2.5,
+      "rise": 0.6,
+      "puff_life": 0.7,
+      "life_jitter": 0.3,
+      "size_from": 0.4,
+      "size_to": 0.9,
+      "spin": 0.3,
+      "fade_in": 0.03,
+      "fade_out": 0.5,
+      "color_at": 0.08,
+      "smoke_sat": 0.4,
+      "motion": 1,
+      "toon_steps": 3,
+      "dissolve": 0.5,
+      "start": 0.08,
+      "life": 0.8,
+      "pop_in": 0.1,
+      "pop_ease": "back",
+      "pop_amount": 0.3,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "impact_frame",
+      "style": "none",
+      "hitstop": 0.1,
+      "start": 0,
+      "life": 0.12,
+      "start_at": "contact"
+    },
+    {
+      "type": "shake",
+      "amplitude": 0.12,
+      "frequency": 26,
+      "life": 0.22,
+      "start_at": "contact"
+    },
+    {
+      "type": "light",
+      "offset": [
+        0,
+        0.2,
+        0.3
+      ],
+      "energy": 2.5,
+      "light_range": 2.4,
+      "color_at": 0.6,
+      "pop": 0.03,
+      "hold": 0.1,
+      "decay": 0.5,
+      "start": 0,
+      "life": 0.6,
+      "follow": true,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    }
+  ]
+}

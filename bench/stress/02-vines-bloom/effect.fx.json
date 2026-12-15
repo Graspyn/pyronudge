@@ -1,0 +1,555 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "02-vines-bloom",
+ "name": "vines bloom",
+ "style_pack": "realistic",
+ "target": "desktop",
+ "class": "hero",
+ "role": "area",
+ "palette": "nature",
+ "seed": 7,
+ "scale": 1,
+ "tier": 2,
+ "length": 3.0,
+ "impact": 1.6,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [],
+ "layers": [
+  {
+   "type": "light",
+   "life": 3.0
+  },
+  {
+   "type": "sweep",
+   "start": 0.0,
+   "life": 3.0,
+   "ramp_lo": 0.36,
+   "ramp_hi": 0.58,
+   "width": 0.065,
+   "tip": 0.012,
+   "curves": [
+    {
+     "source": "helix",
+     "from": "target:ground",
+     "to": {
+      "anchor": "target:head",
+      "offset": [
+       0,
+       0.15,
+       0
+      ]
+     },
+     "radius": 0.34,
+     "radius_to": 0.272,
+     "turns": 1.8,
+     "count": 3,
+     "place": "same",
+     "vary": 0.5,
+     "mods": [
+      {
+       "type": "noise",
+       "amount": 0.14,
+       "scale": 2.2,
+       "speed": 0.15,
+       "root": 0.4
+      },
+      {
+       "type": "grow",
+       "in": 0.55,
+       "stagger": 0.2
+      },
+      {
+       "type": "wiggle",
+       "amount": 0.03
+      }
+     ]
+    }
+   ],
+   "taper": 0.7,
+   "pulse": 0.25,
+   "pulse_freq": 9,
+   "pulse_speed": 0,
+   "material": {
+    "base": {
+     "tex": "noise_fbm",
+     "scale": [
+      2,
+      8
+     ]
+    }
+   }
+  },
+  {
+   "type": "sweep",
+   "start": 0.0,
+   "life": 3.0,
+   "ramp_lo": 0.36,
+   "ramp_hi": 0.55,
+   "width": 0.035,
+   "tip": 0.004,
+   "curves": [
+    {
+     "source": "wander",
+     "from": {
+      "anchor": "target:hips",
+      "offset": [
+       0.25,
+       -0.1,
+       0.15
+      ]
+     },
+     "dir": [
+      1,
+      0.4,
+      0.5
+     ],
+     "length": 0.55,
+     "amount": 0.12,
+     "scale": 2.0,
+     "speed": 0.1,
+     "mods": [
+      {
+       "type": "grow",
+       "start": 0.12,
+       "in": 0.25
+      }
+     ]
+    },
+    {
+     "source": "wander",
+     "from": {
+      "anchor": "target:hips",
+      "offset": [
+       -0.3,
+       0.05,
+       -0.1
+      ]
+     },
+     "dir": [
+      -1,
+      0.5,
+      -0.3
+     ],
+     "length": 0.5,
+     "amount": 0.12,
+     "scale": 2.0,
+     "speed": 0.1,
+     "mods": [
+      {
+       "type": "grow",
+       "start": 0.19,
+       "in": 0.25
+      }
+     ]
+    },
+    {
+     "source": "wander",
+     "from": {
+      "anchor": "target:chest",
+      "offset": [
+       0.28,
+       -0.05,
+       -0.15
+      ]
+     },
+     "dir": [
+      0.8,
+      0.6,
+      -0.6
+     ],
+     "length": 0.6,
+     "amount": 0.12,
+     "scale": 2.0,
+     "speed": 0.1,
+     "mods": [
+      {
+       "type": "grow",
+       "start": 0.26,
+       "in": 0.25
+      }
+     ]
+    },
+    {
+     "source": "wander",
+     "from": {
+      "anchor": "target:chest",
+      "offset": [
+       -0.25,
+       0.1,
+       0.2
+      ]
+     },
+     "dir": [
+      -0.7,
+      0.7,
+      0.6
+     ],
+     "length": 0.5,
+     "amount": 0.12,
+     "scale": 2.0,
+     "speed": 0.1,
+     "mods": [
+      {
+       "type": "grow",
+       "start": 0.33,
+       "in": 0.25
+      }
+     ]
+    },
+    {
+     "source": "wander",
+     "from": {
+      "anchor": "target:head",
+      "offset": [
+       0.22,
+       -0.15,
+       0.1
+      ]
+     },
+     "dir": [
+      0.6,
+      1,
+      0.3
+     ],
+     "length": 0.45,
+     "amount": 0.12,
+     "scale": 2.0,
+     "speed": 0.1,
+     "mods": [
+      {
+       "type": "grow",
+       "start": 0.4,
+       "in": 0.25
+      }
+     ]
+    },
+    {
+     "source": "wander",
+     "from": {
+      "anchor": "target:hips",
+      "offset": [
+       0.05,
+       -0.45,
+       0.3
+      ]
+     },
+     "dir": [
+      0.3,
+      0.3,
+      1
+     ],
+     "length": 0.45,
+     "amount": 0.12,
+     "scale": 2.0,
+     "speed": 0.1,
+     "mods": [
+      {
+       "type": "grow",
+       "start": 0.47000000000000003,
+       "in": 0.25
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "instances",
+   "start": 0.0,
+   "life": 3.0,
+   "ramp_lo": 0.45,
+   "ramp_hi": 0.72,
+   "shape": "crescent",
+   "count": 11,
+   "size": [
+    0.24,
+    0.07,
+    0.15
+   ],
+   "size_jitter": 0.35,
+   "orient": "random",
+   "appear": 0.15,
+   "curves": [
+    {
+     "source": "helix",
+     "from": "target:ground",
+     "to": {
+      "anchor": "target:head",
+      "offset": [
+       0,
+       0.15,
+       0
+      ]
+     },
+     "radius": 0.36,
+     "radius_to": 0.288,
+     "turns": 1.8,
+     "count": 3,
+     "place": "same",
+     "vary": 0.5,
+     "mods": [
+      {
+       "type": "noise",
+       "amount": 0.14,
+       "scale": 2.2,
+       "speed": 0.15,
+       "root": 0.4
+      },
+      {
+       "type": "grow",
+       "in": 0.55,
+       "stagger": 0.2
+      }
+     ]
+    }
+   ],
+   "rotate_deg": [
+    0,
+    0,
+    25
+   ]
+  },
+  {
+   "type": "instances",
+   "start": 1.5,
+   "life": 1.5,
+   "ramp_lo": 0.38,
+   "ramp_hi": 0.5,
+   "shape": "sphere",
+   "count": 6,
+   "size": [
+    0.12,
+    0.035,
+    0.2
+   ],
+   "size_keys": [
+    [
+     0,
+     0
+    ],
+    [
+     0.25,
+     1.25
+    ],
+    [
+     0.4,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "orient": "outward",
+   "curves": [
+    {
+     "source": "orbit",
+     "center": {
+      "anchor": "target:head",
+      "offset": [
+       0.18,
+       0.12,
+       0.12
+      ]
+     },
+     "radius": 0.13,
+     "rise": 0.0,
+     "tilt": [
+      -20,
+      0,
+      0
+     ]
+    },
+    {
+     "source": "orbit",
+     "center": {
+      "anchor": "target:head",
+      "offset": [
+       -0.2,
+       0.05,
+       0.1
+      ]
+     },
+     "radius": 0.13,
+     "rise": 0.0,
+     "tilt": [
+      0,
+      40,
+      0
+     ]
+    },
+    {
+     "source": "orbit",
+     "center": {
+      "anchor": "target:head",
+      "offset": [
+       0.02,
+       0.2,
+       -0.18
+      ]
+     },
+     "radius": 0.13,
+     "rise": 0.0,
+     "tilt": [
+      20,
+      80,
+      0
+     ]
+    }
+   ],
+   "size_jitter": 0.15,
+   "material": {
+    "gradient": {
+     "tex": "palette:sunburst"
+    }
+   }
+  },
+  {
+   "type": "instances",
+   "start": 1.5,
+   "life": 1.5,
+   "shape": "sphere",
+   "count": 1,
+   "size": [
+    0.08,
+    0.08,
+    0.08
+   ],
+   "orient": "up",
+   "ramp_lo": 0.8,
+   "ramp_hi": 0.92,
+   "size_keys": [
+    [
+     0,
+     0
+    ],
+    [
+     0.3,
+     1.2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "shading": "unshaded",
+   "curves": [
+    {
+     "source": "points",
+     "points": [
+      {
+       "anchor": "target:head",
+       "offset": [
+        0.18,
+        0.12,
+        0.12
+       ]
+      },
+      {
+       "anchor": "target:head",
+       "offset": [
+        0.18,
+        0.121,
+        0.12
+       ]
+      }
+     ]
+    },
+    {
+     "source": "points",
+     "points": [
+      {
+       "anchor": "target:head",
+       "offset": [
+        -0.2,
+        0.05,
+        0.1
+       ]
+      },
+      {
+       "anchor": "target:head",
+       "offset": [
+        -0.2,
+        0.051000000000000004,
+        0.1
+       ]
+      }
+     ]
+    },
+    {
+     "source": "points",
+     "points": [
+      {
+       "anchor": "target:head",
+       "offset": [
+        0.02,
+        0.2,
+        -0.18
+       ]
+      },
+      {
+       "anchor": "target:head",
+       "offset": [
+        0.02,
+        0.201,
+        -0.18
+       ]
+      }
+     ]
+    }
+   ],
+   "material": {
+    "gradient": {
+     "tex": "palette:sunburst"
+    }
+   }
+  },
+  {
+   "type": "ground_mark",
+   "start": 0.0,
+   "life": 3.0,
+   "mark": "rune",
+   "size": 1.6,
+   "offset": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "type": "flare",
+   "start": 1.6,
+   "life": 0.4,
+   "offset": [
+    0,
+    1.9,
+    0
+   ],
+   "size": 1.0
+  },
+  {
+   "type": "embers",
+   "start": 1.6,
+   "life": 1.4,
+   "ramp_lo": 0.7,
+   "ramp_hi": 1.0
+  }
+ ],
+ "stage": {
+  "target": {
+   "animation": "hit_light",
+   "motions": [
+    {
+     "type": "freeze",
+     "start": 0.8,
+     "end": 3.0,
+     "rate": 0.1
+    }
+   ]
+  }
+ }
+}

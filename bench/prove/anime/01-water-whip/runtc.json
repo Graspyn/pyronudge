@@ -1,0 +1,30 @@
+{
+ "effectId": "01a2748c-f706-7425-9bf8-213eed623639",
+ "rounds": 3,
+ "forced": false,
+ "eye": "at",
+ "note": "A thick blue cel water ribbon arcs from the hand, cracks on the target with a splash and a glint and coils round it. The coil was built from the sweep and helix blocks; the two recipes offered (tentacles_grab, chain_binding) did not fit a whip.",
+ "exemplar": "anime__beam",
+ "recipesReturned": [
+  "tentacles_grab",
+  "chain_binding"
+ ],
+ "recipesUsed": [],
+ "calls": {
+  "total": 22,
+  "plan_parts": 1,
+  "get_effect_catalogue": 1,
+  "compose_effect": 2,
+  "refused": 3,
+  "use_exemplar": 1,
+  "edits": 3,
+  "get_effect": 4,
+  "update_effect_layers": 1,
+  "set_stage": 1,
+  "render_clip": 2,
+  "check_bar": 2,
+  "auto_sound": 3,
+  "finish_effect": 3,
+  "look_check": 1
+ }
+}

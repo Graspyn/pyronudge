@@ -1,0 +1,6 @@
+{
+  "brief": "A whip of lightning lashes the target three times",
+  "verdict": "pass",
+  "note": "The whip lashes three times with a hit flash, spark burst and shake on each crack, then knocks the target away. Branching bolts ride the whip's curve and crackle every frame, so it reads as lightning and not as a rope.",
+  "weak": []
+}

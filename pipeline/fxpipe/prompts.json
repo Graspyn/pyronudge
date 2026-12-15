@@ -1,0 +1,112 @@
+{
+  "about": "Prompt texts for generated effect textures and flipbooks. {user} is the user's own description. Rules are lessons from the forge lab: image models turn an 'impact' into a rock or a sun, paint 'black' as dark grey and 'magenta' as hot pink (the converters measure the border, so that is fine), and draw objects or faces when not told otherwise. A 'sword slash' makes the model draw the sword: the strip and crescent kinds drop weapon words from the user's text (drop_words) and ask for a streak of light without naming any weapon (naming one, even as 'no blade', brings it back). Flux adds floor reflections and cast shadows unless told not to.",
+  "texture": {
+    "backgrounds": {
+      "black": "On a pure black #000000 background.",
+      "magenta": "On a flat pure magenta #FF00FF background, the element itself has no pink or purple in it."
+    },
+    "kinds": {
+      "glow": {
+        "label": "Glow (flash, impact, flare, rune)",
+        "rules": "An abstract energy effect made only of light: no rock, no planet, no sun, no object. Flat glowing shapes with a solid white-hot core.",
+        "example": "a cartoon hit flash: a solid white-hot star-shaped core with six sharp tapered spikes of different lengths"
+      },
+      "strip": {
+        "label": "Strip (slash, trail, beam)",
+        "rules": "Only a streak of pure light hanging in the air, nothing solid. One long horizontal stroke filling a wide 4:1 band across the picture: the tail thin and faint on the left, the head thick and white-hot on the right, the leading edge on top.",
+        "example": "a fast sword slash trail with a sharp bright leading edge and a soft fading tail",
+        "drop_words": [
+          "sword",
+          "swords",
+          "blade",
+          "blades",
+          "axe",
+          "dagger",
+          "katana",
+          "spear",
+          "hammer",
+          "weapon",
+          "weapons"
+        ]
+      },
+      "smoke": {
+        "label": "Smoke (puff, dust, cloud)",
+        "rules": "Toon smoke made of a few overlapping round billows, cel shaded with a lighter top and a darker underside, soft rounded shapes, simple shading.",
+        "example": "a round cartoon smoke puff made of three overlapping round cloud balls"
+      },
+      "opaque": {
+        "label": "Opaque (debris, drop, shard, coin)",
+        "rules": "A solid cel-shaded object with a light side, a dark side and a small bright highlight, thick bold shape.",
+        "example": "a single tall narrow ice crystal shard with sharp facets and bright highlight edges"
+      },
+      "decal": {
+        "label": "Ground decal (crack, scorch, puddle)",
+        "rules": "A mark on the ground seen from directly above, flat, filling most of the square, with ragged splashy edges. No perspective, no horizon.",
+        "example": "a burnt scorch mark with dark soot splatter and a darker centre"
+      },
+      "crescent": {
+        "label": "Crescent (curved slash)",
+        "rules": "Only a curved streak of pure light hanging in the air, nothing solid. One crescent-shaped arc, about a third of a circle, the outer edge sharp and white-hot, the inner edge soft and fading, both ends tapered to thin points.",
+        "example": "a wide sword swing arc",
+        "drop_words": [
+          "sword",
+          "swords",
+          "blade",
+          "blades",
+          "axe",
+          "dagger",
+          "katana",
+          "spear",
+          "hammer",
+          "weapon",
+          "weapons"
+        ]
+      }
+    },
+    "looks": {
+      "painted": "Stylized hand-painted mobile game effect texture: chunky cartoon shapes with clean bold silhouettes and a little soft painterly brush detail, like a polished casual mobile strategy game. Rendered in GREYSCALE ONLY (white = hottest and brightest, mid greys for the body, dark greys for shadows). A single element centred with a generous empty margin. No text, no frame, no checkerboard, no drop shadow, no ground, no floor reflection, no cast shadow, no face, no character.",
+      "realistic": "Realistic game VFX element texture as used in modern action games: soft volumetric light, fine wispy detail and natural falloff, photographic quality, no cartoon outlines. Rendered in GREYSCALE ONLY (white = hottest and brightest, mid greys for the body, dark greys for shadows). A single element centred with a generous empty margin. No text, no frame, no checkerboard, no drop shadow, no ground, no floor reflection, no cast shadow, no face, no character, no scenery.",
+      "cel": "Anime cel-shaded game effect texture: crisp hard-edged shapes in two or three flat grey tones, no gradients, no brush texture, clean graphic silhouette. Rendered in GREYSCALE ONLY (white = hottest and brightest, mid greys for the body, dark greys for shadows). A single element centred with a generous empty margin. No text, no frame, no checkerboard, no drop shadow, no ground, no floor reflection, no cast shadow, no face, no character."
+    },
+    "fixes": {
+      "background": "The background must be one flat, perfectly even colour from edge to edge: no gradient, no vignette, no texture, no second colour.",
+      "edge": "Leave clear empty space on all four sides: nothing may touch or cross the edge of the picture.",
+      "colour": "Use no colour at all: only black, white and shades of grey.",
+      "empty": "Paint the element large and clearly visible.",
+      "full": "Keep the element smaller: at least a quarter of the picture must stay empty background."
+    }
+  },
+  "flipbook": {
+    "style": "Stylized hand-painted mobile game effect: bold simple cel-shaded shapes with a little painterly detail, like a polished casual mobile strategy game. GREYSCALE ONLY: white = hottest and brightest, mid greys for the body, dark greys for smoke.",
+    "sheet": "A sprite sheet for a game effect flipbook on a pure black background: a grid of exactly {cols} columns and {rows} rows of equal square cells, read left to right, top to bottom. All cells show the SAME single effect animating over time: {story} Every frame is centred on the SAME point in its cell and stays well inside the cell, never touching the cell borders; it never drifts sideways, also not in the last frames, which fade out in place. No grid lines, no boxes or panels behind the frames (just black), no numbers, no text, no ground, no characters. ",
+    "still": "A single {what}, centred with a generous empty margin, on a pure black background, no text, no frame, no ground. ",
+    "variation": " (variation {seed})",
+    "kinds": {
+      "burst": {
+        "label": "Fire burst",
+        "story": "cell 1 a small bright flash, the next cells a fast growing white-hot fire burst, then a big round billowing fire cloud, then the cloud cools to grey smoke, breaks up into wisps and fades to nothing in the last cell.",
+        "what": "round billowing fire explosion cloud with a white-hot core"
+      },
+      "puff": {
+        "label": "Smoke puff",
+        "story": "a small round puff of toon smoke appears, quickly grows into a soft lumpy cloud, then thins out from the edges into small blobs and fades to nothing.",
+        "what": "lumpy round cartoon smoke puff cloud"
+      },
+      "flame": {
+        "label": "Flame",
+        "story": "a tall flame flickers: tongues of fire lick upwards and change shape every frame, the base stays in place, the last frames shrink down to embers.",
+        "what": "tall licking cartoon flame with a white-hot base"
+      },
+      "magic": {
+        "label": "Magic flash",
+        "story": "a tiny bright point bursts into a star-shaped flash of light with rays, the rays grow and thin out, the light breaks into sparkles that fade.",
+        "what": "star-shaped burst of magic light with rays"
+      },
+      "splash": {
+        "label": "Splash",
+        "story": "a liquid energy splash: a crown of droplets shoots outwards from the centre, the droplets fly further and get smaller, then fade.",
+        "what": "crown-shaped liquid splash with droplets"
+      }
+    }
+  }
+}

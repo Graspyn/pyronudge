@@ -1,0 +1,16 @@
+{
+ "rounds": 3,
+ "score": 8.1,
+ "verdict": "at the bar",
+ "criteria": {
+  "shape": 10,
+  "palette": 10,
+  "timing": 6.2,
+  "density": 10,
+  "readability": 10,
+  "perf": 5.6
+ },
+ "eye": "below",
+ "note": "coin+gem fountain reads well; the chest is two flat orange slabs, the lid floats instead of hinging",
+ "sheet": "before/stylized_01-treasure-chest.jpg"
+}

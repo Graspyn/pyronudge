@@ -1,0 +1,11 @@
+{
+ "brief": "Roots burst from the ground in a line towards the target",
+ "look": "semi_real",
+ "changes": [
+  "Density: GPU dirt and grit kicked up along the line (from 12 pieces to about 650), pollen motes that drift on.",
+  "Grit: a darkened ground and a lit dust ring where the roots reach the target.",
+  "Timing: the cracks and the roots fade out over the end."
+ ],
+ "verdict": "better",
+ "note": "The stress set is all semi-real (realistic pack): the first builds had the hard shapes but little of the look (few layers, no grit, tails that stopped at the last frame). The after builds keep the shapes and add the grit the look asks for."
+}

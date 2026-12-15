@@ -1,0 +1,16 @@
+{
+ "rounds": 2,
+ "score": 8.9,
+ "verdict": "at the bar",
+ "criteria": {
+  "shape": 10,
+  "palette": 9.2,
+  "timing": 7.1,
+  "density": 10,
+  "readability": 7.8,
+  "perf": 10
+ },
+ "eye": "below",
+ "note": "from the side a fresnel bubble wraps the target, floats it up and pops; the GAME camera keeps the pickup exemplar's focus on the hero, so the target and the bubble are off frame",
+ "sheet": "before/stylized_03-bubble-trap.jpg"
+}

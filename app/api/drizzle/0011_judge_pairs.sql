@@ -1,0 +1,1 @@
+ALTER TABLE "users" ADD COLUMN "judge_pairs" boolean DEFAULT true NOT NULL;

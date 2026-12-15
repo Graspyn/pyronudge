@@ -1,0 +1,10 @@
+{
+ "brief": "A wind crescent slash that cuts the target twice",
+ "look": "anime",
+ "changes": [
+  "Brief: it cut once (three slashes on the same frame); now a second crescent cuts 0.2 s later with its own glint, hold frame and shake.",
+  "Timing: leaves, a few feathers and glints linger and drift out over about half a second (the dissipation was 0.1 s)."
+ ],
+ "verdict": "better",
+ "note": "It now cuts twice, as asked, and the leaves linger; it still reads small from the close camera (6 % of the view), like the spin-strike north star."
+}

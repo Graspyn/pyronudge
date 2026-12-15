@@ -1,0 +1,12 @@
+{
+  "description": "A poison cloud: a slowly billowing toxic green cloud on the ground with a few bubbles rising, lasting about 2 seconds.",
+  "role": "style",
+  "target": "mobile",
+  "references": [
+    {
+      "file": "key.png",
+      "role": "style",
+      "note": "the colours and shapes"
+    }
+  ]
+}

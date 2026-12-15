@@ -1,0 +1,109 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "realistic__lit_smoke__fire",
+  "name": "Lit smoke",
+  "style_pack": "realistic",
+  "target": "desktop",
+  "class": "hero",
+  "role": "strike",
+  "palette": "fire",
+  "seed": 7,
+  "scale": 1.0,
+  "tier": 2,
+  "length": 3.0,
+  "impact": 0.6,
+  "focus": [
+    0.0,
+    0.899999976158142,
+    0.0
+  ],
+  "tags": [
+    "lit_smoke",
+    "realistic"
+  ],
+  "stage": {
+    "performer": {
+      "character": "default:fighter",
+      "animation": "strike_heavy"
+    },
+    "target": {
+      "character": "default:target",
+      "animation": "hit_heavy"
+    },
+    "backdrop": "dark",
+    "ground": "dark"
+  },
+  "layers": [
+    {
+      "type": "smoke",
+      "count": 14,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "radius": 0.35,
+      "spread": 80.0,
+      "speed_min": 1.0,
+      "speed_max": 3.0,
+      "rise": 0.5,
+      "puff_life": 2.0,
+      "size_from": 0.5,
+      "size_to": 1.8,
+      "heat": 2.0,
+      "life": 2.2,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "smoke",
+      "emit": "ring",
+      "count": 16,
+      "offset": [
+        0,
+        0.15,
+        0
+      ],
+      "radius": 0.4,
+      "outward": 3.5,
+      "speed_min": 0.0,
+      "speed_max": 0.3,
+      "rise": 0.15,
+      "puff_life": 1.6,
+      "size_from": 0.3,
+      "size_to": 1.1,
+      "color_at": 0.2,
+      "life": 1.8,
+      "anchor": "target:ground",
+      "start_at": "contact"
+    },
+    {
+      "type": "flare",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "size": 1.4,
+      "life": 0.2,
+      "intensity": 3.0,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "light",
+      "offset": [
+        0.0,
+        0.4,
+        0.0
+      ],
+      "energy": 5.0,
+      "light_range": 6.0,
+      "color_at": 0.75,
+      "life": 0.9,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    }
+  ]
+}

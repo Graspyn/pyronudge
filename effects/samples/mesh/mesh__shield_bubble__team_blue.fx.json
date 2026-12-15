@@ -1,0 +1,429 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "mesh__shield_bubble__team_blue",
+  "name": "Shield bubble (mesh)",
+  "style_pack": "stylized-mobile",
+  "target": "mobile",
+  "class": "light",
+  "role": "buff",
+  "palette": "team_blue",
+  "seed": 7,
+  "scale": 1,
+  "tier": 2,
+  "length": 1.2,
+  "impact": 0.35,
+  "focus": [
+    0,
+    0.9,
+    0
+  ],
+  "tags": [
+    "mesh",
+    "shield",
+    "stylized"
+  ],
+  "stage": {
+    "ground": "meadow",
+    "target": {
+      "animation": "strike_light",
+      "character": "default:target"
+    },
+    "backdrop": "meadow",
+    "performer": {
+      "animation": "block",
+      "character": "default:fighter"
+    }
+  },
+  "layers": [
+    {
+      "type": "mesh",
+      "size": [
+        1.45,
+        1.7,
+        1.45
+      ],
+      "grow_from": 0.7,
+      "grow_to": 1.0,
+      "pop": 0.25,
+      "start": -0.08,
+      "life": 1.0,
+      "fade_out": 0.2,
+      "ramp_lo": 0.55,
+      "ramp_hi": 0.98,
+      "additive": true,
+      "material": {
+        "base": {
+          "tex": "hex",
+          "scale": [
+            8,
+            3
+          ],
+          "scroll": [
+            0.03,
+            0.05
+          ],
+          "r_alpha": 1
+        },
+        "distort": {
+          "amount": 0.015,
+          "scale": [
+            3,
+            2
+          ],
+          "scroll": [
+            0.2,
+            0.4
+          ]
+        },
+        "fresnel": {
+          "amount": 0.85,
+          "power": 2.2,
+          "glow": 0.25
+        },
+        "erode": {
+          "tex": "lib_noise_cells",
+          "scale": [
+            4,
+            2
+          ],
+          "soft": 0.04,
+          "edge": 0.06,
+          "glow": 2.0,
+          "by_v": -0.6
+        },
+        "keys": {
+          "erode.amount": [
+            [
+              0,
+              1
+            ],
+            [
+              0.22,
+              0
+            ],
+            [
+              0.72,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      },
+      "shape": "half_sphere",
+      "anchor": "root",
+      "start_at": "contact",
+      "segments": 64,
+      "rings": 24
+    },
+    {
+      "type": "mesh",
+      "size": [
+        1.42,
+        1.67,
+        1.42
+      ],
+      "grow_from": 0.7,
+      "grow_to": 1.0,
+      "pop": 0.25,
+      "start": -0.08,
+      "life": 1.0,
+      "fade_out": 0.25,
+      "ramp_lo": 0.35,
+      "ramp_hi": 0.85,
+      "opacity": 0.75,
+      "material": {
+        "base": {
+          "tex": "lib_noise_smoke",
+          "scale": [
+            3,
+            1.5
+          ],
+          "scroll": [
+            0.08,
+            0.15
+          ],
+          "r_alpha": 0.5
+        },
+        "fresnel": {
+          "amount": 1,
+          "power": 1.6
+        },
+        "erode": {
+          "tex": "lib_noise_cells",
+          "scale": [
+            4,
+            2
+          ],
+          "soft": 0.05,
+          "by_v": -0.6
+        },
+        "keys": {
+          "erode.amount": [
+            [
+              0,
+              1
+            ],
+            [
+              0.25,
+              0
+            ],
+            [
+              0.7,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      },
+      "shape": "half_sphere",
+      "anchor": "root",
+      "start_at": "contact",
+      "segments": 64,
+      "rings": 24
+    },
+    {
+      "type": "mesh",
+      "size": [
+        1.47,
+        1.72,
+        1.47
+      ],
+      "start": 0.0,
+      "life": 0.35,
+      "ramp_lo": 0.8,
+      "additive": true,
+      "material": {
+        "base": {
+          "tex": "lib_ring_shock",
+          "scale": [
+            1,
+            1
+          ],
+          "r_alpha": 1
+        },
+        "fresnel": {
+          "amount": 0.4
+        },
+        "edges": {
+          "v0": 0.1
+        }
+      },
+      "shape": "sphere",
+      "anchor": "root",
+      "start_at": "contact",
+      "segments": 64,
+      "rings": 24,
+      "rotate_deg": [
+        0,
+        0,
+        -90
+      ]
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "ring_ck"
+      ],
+      "mode": 1,
+      "offset": [
+        0,
+        0.04,
+        0
+      ],
+      "size_from": 3.6,
+      "size_to": 4.1,
+      "size_ease": 4,
+      "fade_out": 0.5,
+      "random_spin": false,
+      "start": -0.04,
+      "life": 1,
+      "ramp_lo": 0.15,
+      "ramp_hi": 0.6,
+      "anchor": "root",
+      "start_at": "contact"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "shock_ck"
+      ],
+      "mode": 1,
+      "offset": [
+        0,
+        0.04,
+        0
+      ],
+      "size_from": 1,
+      "size_to": 5,
+      "size_ease": 3,
+      "fade_out": 0.5,
+      "random_spin": true,
+      "start": 0,
+      "life": 0.36,
+      "ramp_lo": 0.5,
+      "anchor": "root",
+      "start_at": "contact"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "offset": [
+        0.55,
+        0.1,
+        0
+      ],
+      "size_from": 1.2,
+      "size_to": 2.6,
+      "size_ease": 5,
+      "fade_out": 0.6,
+      "random_spin": false,
+      "start": 0,
+      "life": 0.16,
+      "ramp_lo": 0.55,
+      "ramp_hi": 0.9,
+      "opacity": 0.9,
+      "on_top": true,
+      "anchor": "chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "impact0",
+        "impact1",
+        "impact2",
+        "impact3"
+      ],
+      "offset": [
+        0.55,
+        0.1,
+        0
+      ],
+      "size_from": 1.2,
+      "size_to": 3.6,
+      "pop": 0.35,
+      "fade_out": 0.3,
+      "erosion_to": 0.5,
+      "noise_amount": 0.4,
+      "noise_scale": 1.5,
+      "start": 0,
+      "life": 0.24,
+      "ramp_lo": 0.45,
+      "ramp_hi": 1,
+      "cool": 0.18,
+      "toon": true,
+      "outline": 0.22,
+      "on_top": true,
+      "anchor": "chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "glow_hard"
+      ],
+      "offset": [
+        0.55,
+        0.1,
+        0
+      ],
+      "size_from": 1,
+      "size_to": 1.5,
+      "size_ease": 5,
+      "fade_out": 0.7,
+      "random_spin": false,
+      "start": 0,
+      "life": 0.1,
+      "additive": true,
+      "ramp_lo": 0.8,
+      "on_top": true,
+      "priority": 1,
+      "anchor": "chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "ring_ck_thin"
+      ],
+      "offset": [
+        0.55,
+        0.1,
+        0
+      ],
+      "size_from": 0.4,
+      "size_to": 3,
+      "size_ease": 3,
+      "fade_out": 0.6,
+      "random_spin": false,
+      "life": 0.3,
+      "additive": true,
+      "ramp_lo": 0.55,
+      "anchor": "chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "spark_ck"
+      ],
+      "count": 16,
+      "origin": [
+        0.55,
+        0.1,
+        0
+      ],
+      "direction": [
+        0.6,
+        0.6,
+        0
+      ],
+      "cone_deg": 65,
+      "speed_min": 4.5,
+      "speed_max": 10,
+      "gravity": 11,
+      "drag": 2,
+      "bounce": 0.3,
+      "life_min": 0.25,
+      "size": 0.38,
+      "stretch": 2.6,
+      "heat_min": 0.55,
+      "start": 0,
+      "life": 0.75,
+      "additive": true,
+      "ramp_lo": 0.3,
+      "brightness": 1.1,
+      "on_top": true,
+      "anchor": "chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "impact_frame",
+      "style": "ink",
+      "frames": 2,
+      "color_at": 0.85,
+      "threshold": 0.6,
+      "ink_from_palette": true,
+      "hitstop": 0.08,
+      "start": 0,
+      "life": 0.12,
+      "start_at": "contact"
+    },
+    {
+      "type": "shake",
+      "amplitude": 0.08,
+      "frequency": 30,
+      "life": 0.14,
+      "start_at": "contact"
+    }
+  ]
+}

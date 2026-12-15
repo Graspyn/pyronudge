@@ -1,0 +1,607 @@
+{
+  "format": "fxelementkit",
+  "version": 1,
+  "element": "frost",
+  "palette": "frost",
+  "title": "Frost: ice shards, a frost mark, cold mist, crackling glints",
+  "words": [
+    "frost*",
+    "ice",
+    "icy",
+    "icier",
+    "iced",
+    "freez*",
+    "frozen",
+    "snow*",
+    "cold*",
+    "glacial",
+    "eis*",
+    "schnee*",
+    "kalt*",
+    "gefr*"
+  ],
+  "signature": [
+    "ice",
+    "crystal",
+    "shard",
+    "glass",
+    "frost",
+    "snowflake"
+  ],
+  "signature_types": [
+    "crystals"
+  ],
+  "replace": {
+    "shape": {
+      "realistic": "lib_shape_ice",
+      "stylized": "lib_shape_ice_toon"
+    },
+    "puff": {
+      "realistic": "lib_sim_smoke_puff",
+      "stylized": "lib_sim_smoke_puff_toon"
+    },
+    "single": {
+      "realistic": "lib_pt_ice_shard",
+      "stylized": "pt_shard"
+    }
+  },
+  "mark": {
+    "ground_mark": {
+      "texture": "lib_pt_frost_patch",
+      "glow": 0.7,
+      "glow_end": 0.15,
+      "cool_time": 0.9,
+      "ramp_lo": 0.55,
+      "ramp_hi": 1
+    },
+    "sprite": {
+      "realistic": {
+        "textures": [
+          "lib_pt_frost_patch"
+        ],
+        "ramp_lo": 0.5,
+        "ramp_hi": 1.0
+      },
+      "stylized": {
+        "textures": [
+          "frost_decal"
+        ],
+        "ramp_lo": 0.5,
+        "ramp_hi": 1.0
+      }
+    }
+  },
+  "swaps": [
+    {
+      "label": "dust to cold mist",
+      "textures": [
+        "^lib_sim_dust",
+        "^lib_lit_dust",
+        "^lib_fb_dust",
+        "^lib_pt_dust_cloud$",
+        "^fb_dust_sty"
+      ],
+      "to": {
+        "realistic": "lib_sim_smoke_puff",
+        "stylized": "lib_sim_smoke_puff_toon"
+      },
+      "set": {
+        "ramp_lo": 0.72,
+        "ramp_hi": 0.97,
+        "opacity": 0.4
+      }
+    },
+    {
+      "label": "rocks to ice chunks",
+      "textures": [
+        "^lib_shape_(rock|debris)",
+        "^lib_pt_rock_chunk$"
+      ],
+      "to": {
+        "realistic": "lib_shape_ice",
+        "stylized": "lib_shape_ice_toon"
+      },
+      "set": {
+        "cells": [
+          4,
+          4
+        ],
+        "orient": 1,
+        "heat_min": 0.55,
+        "heat_max": 0.9
+      }
+    },
+    {
+      "label": "3D debris to pale ice",
+      "types": [
+        "debris"
+      ],
+      "set": {
+        "color_at": 0.8,
+        "metallic": 0.3,
+        "chunk": "ice"
+      }
+    },
+    {
+      "label": "smoke to frost mist",
+      "types": [
+        "smoke"
+      ],
+      "set": {
+        "color_at": 0.85,
+        "smoke_sat": 0.15
+      }
+    },
+    {
+      "label": "hot sparks cooled",
+      "types": [
+        "spark_field"
+      ],
+      "set": {
+        "heat_from": 1,
+        "heat_to": 0.7
+      }
+    }
+  ],
+  "parts": {
+    "shards": {
+      "label": "ice shards",
+      "tag": "shards",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "textures": [
+            "lib_shape_crystal"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "orient": 1,
+          "count": 12,
+          "origin": [
+            0,
+            0.4,
+            0
+          ],
+          "origin_radius": 0.4,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 60,
+          "speed_min": 3,
+          "speed_max": 6.5,
+          "gravity": 11,
+          "drag": 0.8,
+          "bounce": 0.25,
+          "friction": 0.5,
+          "life_min": 0.65,
+          "size": 0.2,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 0,
+          "cell_rate": 20,
+          "heat_min": 0.6,
+          "heat_max": 0.95,
+          "shrink": 0.3,
+          "life": 1.3
+        },
+        "stylized": {
+          "type": "sparks",
+          "textures": [
+            "lib_shape_crystal_toon"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "orient": 1,
+          "count": 12,
+          "origin": [
+            0,
+            0.4,
+            0
+          ],
+          "origin_radius": 0.4,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 60,
+          "speed_min": 3,
+          "speed_max": 6.5,
+          "gravity": 11,
+          "drag": 0.8,
+          "bounce": 0.25,
+          "friction": 0.5,
+          "life_min": 0.65,
+          "size": 0.3,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 0,
+          "cell_rate": 20,
+          "heat_min": 0.6,
+          "heat_max": 0.95,
+          "shrink": 0.3,
+          "life": 1.3,
+          "toon": true,
+          "outline": 0.22
+        }
+      }
+    },
+    "crystals": {
+      "label": "ice crystals growing from the ground",
+      "tag": "shards",
+      "place": "ground",
+      "layer": {
+        "type": "crystals",
+        "count": 9,
+        "radius": 0.8,
+        "height": 1.3,
+        "height_jitter": 0.35,
+        "thickness": 0.3,
+        "lean_deg": 28,
+        "grow": 0.1,
+        "stagger": 0.025,
+        "shatter_at": 0.75,
+        "life": 1.4
+      }
+    },
+    "chunks": {
+      "label": "ice chunks",
+      "tag": "chunks",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "textures": [
+            "lib_shape_ice"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "orient": 1,
+          "count": 10,
+          "origin": [
+            0,
+            0.4,
+            0
+          ],
+          "origin_radius": 0.4,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 70,
+          "speed_min": 3,
+          "speed_max": 6.5,
+          "gravity": 12,
+          "drag": 0.8,
+          "bounce": 0.25,
+          "friction": 0.5,
+          "life_min": 0.55,
+          "size": 0.16,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 8,
+          "cell_rate": 0,
+          "heat_min": 0.6,
+          "heat_max": 0.95,
+          "shrink": 0.3,
+          "life": 1.1
+        },
+        "stylized": {
+          "type": "sparks",
+          "textures": [
+            "lib_shape_ice_toon"
+          ],
+          "cells": [
+            4,
+            4
+          ],
+          "orient": 1,
+          "count": 10,
+          "origin": [
+            0,
+            0.4,
+            0
+          ],
+          "origin_radius": 0.4,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 70,
+          "speed_min": 3,
+          "speed_max": 6.5,
+          "gravity": 12,
+          "drag": 0.8,
+          "bounce": 0.25,
+          "friction": 0.5,
+          "life_min": 0.55,
+          "size": 0.24,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 8,
+          "cell_rate": 0,
+          "heat_min": 0.6,
+          "heat_max": 0.95,
+          "shrink": 0.3,
+          "life": 1.1,
+          "toon": true,
+          "outline": 0.22
+        }
+      }
+    },
+    "mist": {
+      "label": "cold mist",
+      "tag": "mist",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sprite",
+          "grid": [
+            8,
+            8
+          ],
+          "frames": 64,
+          "count": 5,
+          "offset": [
+            0,
+            0.25,
+            0
+          ],
+          "spread": 0.9,
+          "on_ring": true,
+          "outward": 0.6,
+          "rise": 0.12,
+          "size_from": 0.9,
+          "size_to": 1.7,
+          "size_jitter": 0.3,
+          "fade_out": 0.4,
+          "delay_jitter": 0.08,
+          "fb_rate": 0,
+          "start": 0.03,
+          "life": 1.5,
+          "ramp_lo": 0.75,
+          "ramp_hi": 0.97,
+          "opacity": 0.32,
+          "textures": [
+            "lib_sim_smoke_puff"
+          ],
+          "motion": 1.0
+        },
+        "stylized": {
+          "type": "sprite",
+          "grid": [
+            8,
+            8
+          ],
+          "frames": 64,
+          "count": 5,
+          "offset": [
+            0,
+            0.25,
+            0
+          ],
+          "spread": 0.9,
+          "on_ring": true,
+          "outward": 0.6,
+          "rise": 0.12,
+          "size_from": 0.9,
+          "size_to": 1.7,
+          "size_jitter": 0.3,
+          "fade_out": 0.4,
+          "delay_jitter": 0.08,
+          "fb_rate": 0,
+          "start": 0.03,
+          "life": 1.5,
+          "ramp_lo": 0.75,
+          "ramp_hi": 0.97,
+          "opacity": 0.32,
+          "textures": [
+            "lib_sim_smoke_puff_toon"
+          ],
+          "toon": true,
+          "outline": 0.22
+        }
+      }
+    },
+    "glints": {
+      "label": "frost glints",
+      "tag": "glints",
+      "place": "hit",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 8,
+          "origin": [
+            0,
+            0.6,
+            0
+          ],
+          "origin_radius": 0.8,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 90,
+          "speed_min": 0.3,
+          "speed_max": 1.2,
+          "gravity": 0,
+          "drag": 1,
+          "life_min": 0.25,
+          "size": 0.18,
+          "size_jitter": 0.4,
+          "stretch": 1,
+          "spin_speed": 0,
+          "delay_jitter": 0.25,
+          "heat_min": 0.85,
+          "heat_max": 1.0,
+          "shrink": 0.8,
+          "start": 0.02,
+          "life": 0.5,
+          "additive": true,
+          "textures": [
+            "lib_spark_star4"
+          ]
+        },
+        "stylized": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 8,
+          "origin": [
+            0,
+            0.6,
+            0
+          ],
+          "origin_radius": 0.8,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 90,
+          "speed_min": 0.3,
+          "speed_max": 1.2,
+          "gravity": 0,
+          "drag": 1,
+          "life_min": 0.25,
+          "size": 0.24,
+          "size_jitter": 0.4,
+          "stretch": 1,
+          "spin_speed": 0,
+          "delay_jitter": 0.25,
+          "heat_min": 0.85,
+          "heat_max": 1.0,
+          "shrink": 0.8,
+          "start": 0.02,
+          "life": 0.5,
+          "additive": true,
+          "textures": [
+            "sparkle"
+          ]
+        }
+      }
+    },
+    "snow": {
+      "label": "snow flurry",
+      "tag": "embers",
+      "place": "ground",
+      "layer": {
+        "realistic": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 24,
+          "origin": [
+            0,
+            0.3,
+            0
+          ],
+          "origin_radius": 1.6,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 25,
+          "speed_min": 0.4,
+          "speed_max": 1.1,
+          "gravity": 0.35,
+          "drag": 0.6,
+          "life_min": 1.0,
+          "size": 0.05,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 1.2,
+          "delay_jitter": 0.8,
+          "heat_min": 0.85,
+          "heat_max": 1.0,
+          "shrink": 0.3,
+          "start": 0.05,
+          "life": 2.0,
+          "textures": [
+            "lib_spark_dot"
+          ]
+        },
+        "stylized": {
+          "type": "sparks",
+          "orient": 1,
+          "count": 24,
+          "origin": [
+            0,
+            0.3,
+            0
+          ],
+          "origin_radius": 1.6,
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "cone_deg": 25,
+          "speed_min": 0.4,
+          "speed_max": 1.1,
+          "gravity": 0.35,
+          "drag": 0.6,
+          "life_min": 1.0,
+          "size": 0.08,
+          "size_jitter": 0.35,
+          "stretch": 1,
+          "spin_speed": 1.2,
+          "delay_jitter": 0.8,
+          "heat_min": 0.85,
+          "heat_max": 1.0,
+          "shrink": 0.3,
+          "start": 0.05,
+          "life": 2.0,
+          "textures": [
+            "snowflake"
+          ],
+          "toon": true,
+          "outline": 0.22
+        }
+      }
+    }
+  },
+  "light": {
+    "color_at": 0.8
+  },
+  "sound": {
+    "cues": [
+      "shatter",
+      "crystal"
+    ],
+    "words": "icy, frosty, glassy crack"
+  },
+  "directions": {
+    "close": [
+      "shards",
+      "mist"
+    ],
+    "bold": [
+      "crystals",
+      "shards",
+      "chunks",
+      "mist",
+      "glints"
+    ],
+    "other": {
+      "label": "blizzard",
+      "parts": [
+        "snow",
+        "mist",
+        "chunks"
+      ]
+    }
+  }
+}

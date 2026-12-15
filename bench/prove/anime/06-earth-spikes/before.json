@@ -1,0 +1,16 @@
+{
+ "rounds": 6,
+ "score": 8.1,
+ "verdict": "near the bar",
+ "criteria": {
+  "shape": 10,
+  "palette": 10,
+  "timing": 3.4,
+  "density": 10,
+  "readability": 10,
+  "perf": 10
+ },
+ "eye": "near",
+ "note": "crystal-shaped sand spikes, line from behind the hero; first try flat orange cones = below",
+ "sheet": "before/anime_06-earth-spikes.jpg"
+}

@@ -1,0 +1,30 @@
+{
+ "effectId": "01a2748d-3654-774b-a04a-fd0c763ad2aa",
+ "rounds": 8,
+ "forced": false,
+ "eye": "at",
+ "note": "A striped rocket lifts off on sparks and bursts into a pop star and stars in four colours, all inside the frame now. From the steep game camera mostly its nose and fins show, as in 96c. plan_parts offered fiery_landing because of the word fire; it does not fit.",
+ "exemplar": "stylized__projectile",
+ "recipesReturned": [
+  "fiery_landing"
+ ],
+ "recipesUsed": [],
+ "calls": {
+  "total": 37,
+  "plan_parts": 1,
+  "get_effect_catalogue": 1,
+  "compose_effect": 1,
+  "use_exemplar": 1,
+  "edits": 8,
+  "get_effect": 9,
+  "make_mesh": 1,
+  "update_effect_layers": 5,
+  "refused": 1,
+  "set_stage": 3,
+  "render_clip": 4,
+  "check_bar": 4,
+  "auto_sound": 3,
+  "finish_effect": 3,
+  "look_check": 1
+ }
+}

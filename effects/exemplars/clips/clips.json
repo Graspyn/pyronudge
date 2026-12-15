@@ -1,0 +1,272 @@
+{
+  "anime__area_fire": {
+    "hash": "1bfaf8c595878e20"
+  },
+  "anime__area_ice": {
+    "hash": "10ed4ee79d55168b"
+  },
+  "anime__beam": {
+    "hash": "554425f777ac2bfb"
+  },
+  "anime__charge_release": {
+    "hash": "fdd1b034ea144ee4"
+  },
+  "anime__dash": {
+    "hash": "5e46295f95164d04"
+  },
+  "anime__heal_aura": {
+    "hash": "8ef762f30c1c15e0"
+  },
+  "anime__heavy_slam": {
+    "hash": "9a96174d6d9175b7"
+  },
+  "anime__light_hit": {
+    "hash": "74bc6211bdd3788d"
+  },
+  "anime__lightning_strike": {
+    "hash": "7179b9ec6d47b4a0"
+  },
+  "anime__projectile": {
+    "hash": "6b64036d493fca87"
+  },
+  "anime__shield_block": {
+    "hash": "dfac5f788d00597c"
+  },
+  "anime__spin_strike": {
+    "hash": "e535f4d332897fea"
+  },
+  "anime_manga__beam": {
+    "hash": "84d9d6ed5c1a0946"
+  },
+  "anime_manga__charge_release": {
+    "hash": "9325a882efc341d3"
+  },
+  "anime_manga__dash": {
+    "hash": "769474b5944e2d45"
+  },
+  "anime_manga__heavy_slam": {
+    "hash": "e2de72e2c66a78b7"
+  },
+  "anime_manga__light_hit": {
+    "hash": "9de14854d63a2ad4"
+  },
+  "anime_manga__lightning_strike": {
+    "hash": "22de89506bc19ee1"
+  },
+  "dark_fantasy__death_dissolve": {
+    "hash": "7c1a3ed04a5323ec"
+  },
+  "dark_fantasy__debuff": {
+    "hash": "e8019f14ca66d914"
+  },
+  "dark_fantasy__heavy_slam": {
+    "hash": "9d3f32dd2b6a6802"
+  },
+  "dark_fantasy__poison_cloud": {
+    "hash": "d9c5357c15de1964"
+  },
+  "dark_fantasy__summon": {
+    "hash": "58bf10a9082e921a"
+  },
+  "dark_fantasy__weapon_enchant": {
+    "hash": "5a9395f2f989ce56"
+  },
+  "painterly__area_fire": {
+    "hash": "d3982e276b4e2cbc"
+  },
+  "painterly__campfire": {
+    "hash": "55d1ee5228ff3725"
+  },
+  "painterly__heal_aura": {
+    "hash": "b29516e9167af042"
+  },
+  "painterly__projectile": {
+    "hash": "b56faad848e0d461"
+  },
+  "painterly__summon": {
+    "hash": "3695b48d508f4bbd"
+  },
+  "painterly__waterfall_mist": {
+    "hash": "92bb4a47264d2a90"
+  },
+  "pixel__area_ice": {
+    "hash": "e84a800d67c1a32a"
+  },
+  "pixel__death_dissolve": {
+    "hash": "8c84bdf5a1c8445b"
+  },
+  "pixel__light_hit": {
+    "hash": "897cdc7a8f978457"
+  },
+  "pixel__pickup": {
+    "hash": "c2f9f43d3c1aec51"
+  },
+  "pixel__projectile": {
+    "hash": "6d2bb618bd738636"
+  },
+  "pixel__torch": {
+    "hash": "8ad9157af0ce630f"
+  },
+  "realistic__area_fire": {
+    "hash": "513025a62f491673"
+  },
+  "realistic__area_ice": {
+    "hash": "ecbcef9496b26f01"
+  },
+  "realistic__beam": {
+    "hash": "222e7389f9470a14"
+  },
+  "realistic__buff": {
+    "hash": "a6a1874f34bfb90d"
+  },
+  "realistic__campfire": {
+    "hash": "16feed64f23c5fd8"
+  },
+  "realistic__charge_release": {
+    "hash": "6627d184513342b7"
+  },
+  "realistic__dash": {
+    "hash": "3f8c72e63673d0e4"
+  },
+  "realistic__death_dissolve": {
+    "hash": "def4cc455d20ac06"
+  },
+  "realistic__debuff": {
+    "hash": "8ef2ac6c14b2974a"
+  },
+  "realistic__heal_aura": {
+    "hash": "5bd8cf35b7873aa1"
+  },
+  "realistic__heavy_slam": {
+    "hash": "6a62a8aa0cb557b3"
+  },
+  "realistic__landing": {
+    "hash": "d867e2081ef2e937"
+  },
+  "realistic__light_hit": {
+    "hash": "fc7e736aa44cb6f4"
+  },
+  "realistic__lightning_strike": {
+    "hash": "ab8e66e5941a66db"
+  },
+  "realistic__pickup": {
+    "hash": "4fb1550f46e24945"
+  },
+  "realistic__poison_cloud": {
+    "hash": "f9443038d4b36afc"
+  },
+  "realistic__portal": {
+    "hash": "2ef9fe31e3187887"
+  },
+  "realistic__projectile": {
+    "hash": "d286f2cfd286d811"
+  },
+  "realistic__shield_block": {
+    "hash": "2d97b585a22ca628"
+  },
+  "realistic__spin_strike": {
+    "hash": "3414e6253df91125"
+  },
+  "realistic__summon": {
+    "hash": "31271a71b7af637a"
+  },
+  "realistic__torch": {
+    "hash": "7c892d55dcc6acdd"
+  },
+  "realistic__waterfall_mist": {
+    "hash": "2f24f118267dea44"
+  },
+  "realistic__weapon_enchant": {
+    "hash": "7eaa4cf2e873c284"
+  },
+  "scifi_hologram__beam": {
+    "hash": "723f9e5cf49e3e06"
+  },
+  "scifi_hologram__dash": {
+    "hash": "0c867876ad044620"
+  },
+  "scifi_hologram__pickup": {
+    "hash": "975eb52610ba0935"
+  },
+  "scifi_hologram__portal": {
+    "hash": "afc8867051c122fa"
+  },
+  "scifi_hologram__shield_block": {
+    "hash": "84c6c266bb951ffc"
+  },
+  "scifi_hologram__summon": {
+    "hash": "31ae2f5c798305c6"
+  },
+  "stylized__area_fire": {
+    "hash": "f03309c4dfcf3621"
+  },
+  "stylized__area_ice": {
+    "hash": "05756cbcb41543c4"
+  },
+  "stylized__beam": {
+    "hash": "8282262bf6c50d21"
+  },
+  "stylized__buff": {
+    "hash": "dfa3aef84a28a9a6"
+  },
+  "stylized__campfire": {
+    "hash": "56be42a2e993a426"
+  },
+  "stylized__charge_release": {
+    "hash": "7aeec6aea57b573b"
+  },
+  "stylized__dash": {
+    "hash": "befa349e9a1b59de"
+  },
+  "stylized__death_dissolve": {
+    "hash": "54aee4ba47c85773"
+  },
+  "stylized__debuff": {
+    "hash": "9b03e4a54da713d7"
+  },
+  "stylized__heal_aura": {
+    "hash": "2cf3be043902e0cc"
+  },
+  "stylized__heavy_slam": {
+    "hash": "7d8a7c37f308a0c7"
+  },
+  "stylized__landing": {
+    "hash": "1ce53e54e340fc28"
+  },
+  "stylized__light_hit": {
+    "hash": "5e885fda6c797e40"
+  },
+  "stylized__lightning_strike": {
+    "hash": "8353d27f60e51123"
+  },
+  "stylized__pickup": {
+    "hash": "2a6110c3d5b9b2ee"
+  },
+  "stylized__poison_cloud": {
+    "hash": "912163cb03649ef0"
+  },
+  "stylized__portal": {
+    "hash": "47b7f13d205137f2"
+  },
+  "stylized__projectile": {
+    "hash": "bb93a0616e3c7cbb"
+  },
+  "stylized__shield_block": {
+    "hash": "38fc52bc18843890"
+  },
+  "stylized__spin_strike": {
+    "hash": "12b9a9b6f345e6c9"
+  },
+  "stylized__summon": {
+    "hash": "e43ea9bbaf089f47"
+  },
+  "stylized__torch": {
+    "hash": "af40f349046f40c2"
+  },
+  "stylized__waterfall_mist": {
+    "hash": "23882a86bcbc8346"
+  },
+  "stylized__weapon_enchant": {
+    "hash": "56786f7b7b577bfd"
+  }
+}

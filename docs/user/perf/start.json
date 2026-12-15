@@ -1,0 +1,137 @@
+{
+  "at": "2026-12-03T04:04:38.334Z",
+  "url": "http://127.0.0.1:4173",
+  "runs": 5,
+  "median": {
+    "projectsCold": {
+      "firstPaintMs": null,
+      "usableMs": 143,
+      "playerReadyMs": null
+    },
+    "projectsWarm": {
+      "firstPaintMs": null,
+      "usableMs": 68,
+      "playerReadyMs": null
+    },
+    "studioCold": {
+      "firstPaintMs": 240,
+      "usableMs": 496,
+      "playerReadyMs": 12470
+    },
+    "studioWarm": {
+      "firstPaintMs": 444,
+      "usableMs": 1085,
+      "playerReadyMs": 12244
+    }
+  },
+  "rows": {
+    "projectsCold": [
+      {
+        "firstPaintMs": 120,
+        "usableMs": 154,
+        "playerReadyMs": null
+      },
+      {
+        "firstPaintMs": null,
+        "usableMs": 159,
+        "playerReadyMs": null
+      },
+      {
+        "firstPaintMs": null,
+        "usableMs": 143,
+        "playerReadyMs": null
+      },
+      {
+        "firstPaintMs": 96,
+        "usableMs": 132,
+        "playerReadyMs": null
+      },
+      {
+        "firstPaintMs": 96,
+        "usableMs": 127,
+        "playerReadyMs": null
+      }
+    ],
+    "projectsWarm": [
+      {
+        "firstPaintMs": 40,
+        "usableMs": 50,
+        "playerReadyMs": null
+      },
+      {
+        "firstPaintMs": null,
+        "usableMs": 68,
+        "playerReadyMs": null
+      },
+      {
+        "firstPaintMs": null,
+        "usableMs": 86,
+        "playerReadyMs": null
+      },
+      {
+        "firstPaintMs": 44,
+        "usableMs": 67,
+        "playerReadyMs": null
+      },
+      {
+        "firstPaintMs": 28,
+        "usableMs": 68,
+        "playerReadyMs": null
+      }
+    ],
+    "studioCold": [
+      {
+        "firstPaintMs": 252,
+        "usableMs": 496,
+        "playerReadyMs": 14564
+      },
+      {
+        "firstPaintMs": 232,
+        "usableMs": 972,
+        "playerReadyMs": 12470
+      },
+      {
+        "firstPaintMs": 240,
+        "usableMs": 896,
+        "playerReadyMs": 12291
+      },
+      {
+        "firstPaintMs": 236,
+        "usableMs": 470,
+        "playerReadyMs": 12387
+      },
+      {
+        "firstPaintMs": 244,
+        "usableMs": 468,
+        "playerReadyMs": 12650
+      }
+    ],
+    "studioWarm": [
+      {
+        "firstPaintMs": 576,
+        "usableMs": 1251,
+        "playerReadyMs": 12272
+      },
+      {
+        "firstPaintMs": 456,
+        "usableMs": 1156,
+        "playerReadyMs": 12059
+      },
+      {
+        "firstPaintMs": 436,
+        "usableMs": 1085,
+        "playerReadyMs": 12109
+      },
+      {
+        "firstPaintMs": 444,
+        "usableMs": 697,
+        "playerReadyMs": 12407
+      },
+      {
+        "firstPaintMs": 432,
+        "usableMs": 639,
+        "playerReadyMs": 12244
+      }
+    ]
+  }
+}

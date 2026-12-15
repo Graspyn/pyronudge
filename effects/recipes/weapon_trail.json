@@ -1,0 +1,8 @@
+{
+  "name": "weapon_trail",
+  "description": "A thick two-tone ribbon behind the weapon tip through the swing into the contact, with a soft outer pass. One slash shape, not several thin arcs.",
+  "use": "Sword hits, slams with a weapon, spins. Needs a performer with a weapon on the stage; for a long swing (a spin) start it at the windup with delay 0 and a longer life.",
+  "layers": [
+    {"type": "trail", "anchor": "weapon_tip", "start": -0.2, "start_at": "contact", "life": 0.4, "window": 0.22, "width": 0.34, "width_tail": 0.04, "erosion": 0.45, "soft_width": 2.2, "soft_opacity": 0.3, "fade_out": 0.25, "ramp_lo": 0.45, "ramp_hi": 0.95, "intensity": 1.2}
+  ]
+}

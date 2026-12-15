@@ -1,0 +1,107 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--u) * 3);
+  padding: calc(var(--u) * 4);
+  max-width: 960px;
+}
+.status {
+  padding: calc(var(--u) * 6) calc(var(--u) * 4);
+  color: var(--text-2);
+}
+.note {
+  color: var(--text-2);
+  margin: 0;
+}
+.filter {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--u) * 2);
+}
+.filter select {
+  width: auto;
+  min-width: 160px;
+}
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--u) * 3);
+}
+.entry {
+  display: flex;
+  gap: calc(var(--u) * 4);
+  padding: calc(var(--u) * 3);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+.entry[data-status='pending'] {
+  border-color: var(--warn);
+}
+.picture {
+  flex: 0 0 auto;
+  width: 160px;
+  height: 160px;
+  object-fit: contain;
+  background: var(--stage);
+  border: var(--hairline) solid var(--line-strong);
+  border-radius: var(--radius);
+}
+.body {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--u) * 2);
+}
+.head {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 3);
+}
+.badge {
+  font-family: var(--font-mono);
+  font-size: var(--size-label);
+  line-height: 18px;
+  padding: 0 calc(var(--u) * 1.5);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius);
+  color: var(--text-2);
+  white-space: nowrap;
+}
+.badge[data-status='approved'] {
+  color: var(--good);
+  border-color: var(--good-line);
+}
+.badge[data-status='pending'] {
+  color: var(--warn);
+}
+.badge[data-status='removed'] {
+  color: var(--danger);
+}
+.facts {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: calc(var(--u) * 1) calc(var(--u) * 4);
+  margin: 0;
+}
+.facts dt {
+  color: var(--text-2);
+}
+.facts dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.notes {
+  margin: calc(var(--u) * 1) 0 0;
+  padding-left: calc(var(--u) * 5);
+  color: var(--text-2);
+}
+.actions {
+  display: flex;
+  gap: calc(var(--u) * 2);
+}

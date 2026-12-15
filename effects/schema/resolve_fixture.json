@@ -1,0 +1,33 @@
+[
+  {
+    "name": "strike, automatic: contact lines up with impact",
+    "graph": { "format": "fxgraph", "version": "0.2", "length": 0.5, "impact": 0.06, "tags": ["melee_hit"],
+      "layers": [ { "type": "sprite", "start_at": "contact", "start": 0.05 }, { "type": "sprite", "start": 0.1 },
+        { "type": "sprite", "start_at": "windup" }, { "type": "sprite", "start_at": "target:recover", "start": -0.1 } ] },
+    "expect": { "role": "strike", "preroll": 0.26, "performer_start": -0.26, "target_start": 0.06,
+      "starts": [0.11, 0.1, 0.0, 0.36], "warnings": 1 }
+  },
+  {
+    "name": "shot: release at the projectile's launch, target contact at impact",
+    "graph": { "format": "fxgraph", "version": "0.2", "length": 0.8, "impact": 0.3, "tags": ["projectile"],
+      "layers": [ { "type": "projectile", "start": 0.02, "life": 0.28 }, { "type": "sprite", "start_at": "release" },
+        { "type": "sprite", "start_at": "impact", "start": 0.02 } ] },
+    "expect": { "role": "shot", "preroll": 0.43, "performer_start": -0.43, "target_start": 0.3,
+      "starts": [0.02, 0.02, 0.32], "warnings": 0 }
+  },
+  {
+    "name": "explicit stage: performer start and speed, heavy strike",
+    "graph": { "format": "fxgraph", "version": "0.2", "length": 1.0, "impact": 0.4, "role": "strike",
+      "stage": { "performer": { "animation": "strike_heavy", "start": 0.0, "speed": 2.0 }, "target": { "character": "none" } },
+      "layers": [ { "type": "sprite", "start_at": "contact" }, { "type": "sprite", "start_at": "recover", "start": 1.0 } ] },
+    "expect": { "role": "strike", "preroll": 0.0, "performer_start": 0.0, "target_start": 0.4,
+      "starts": [0.245, 1.425], "warnings": 1 }
+  },
+  {
+    "name": "no role, no tag: hit on one target",
+    "graph": { "format": "fxgraph", "version": "0.1", "length": 0.6, "impact": 0.1,
+      "layers": [ { "type": "sprite", "start_at": "target:contact" }, { "type": "sprite", "start_at": "contact", "start": 0.2 } ] },
+    "expect": { "role": "hit", "preroll": 0.0, "performer_start": -0.22, "target_start": 0.1,
+      "starts": [0.1, 0.3], "warnings": 0 }
+  }
+]

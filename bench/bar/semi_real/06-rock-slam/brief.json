@@ -1,0 +1,11 @@
+{
+ "brief": "A ground slam that throws rocks and a ring of dust",
+ "look": "semi_real",
+ "changes": [
+  "Shape: the ground mark was molten (from the heavy-slam exemplar); a rock slam leaves cracked ground.",
+  "Timing: a slower ring of lit dust rolls out after the hit, so the tail eases out instead of dropping.",
+  "Perf: over on draw calls (39 of 36); one blade trail instead of three copies (17 ms of script per frame), no fire burst (a rock slam has no fire), no card debris doubling the rock chunks."
+ ],
+ "verdict": "even",
+ "note": "Cracked ground instead of a molten crater and one trail copy; the bar is level (9.0 to 8.8): the dust tail did not soften the drop at the end."
+}

@@ -1,0 +1,378 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "stylized__pickup",
+ "name": "Treasure chest",
+ "style_pack": "stylized-mobile",
+ "target": "mobile",
+ "class": "medium",
+ "role": "area",
+ "palette": "gold",
+ "seed": 7,
+ "scale": 1.2,
+ "tier": 2,
+ "length": 2.4,
+ "impact": 0.55,
+ "focus": [
+  0.5,
+  0.8,
+  0.2
+ ],
+ "tags": [
+  "pickup",
+  "stylized"
+ ],
+ "stage": {
+  "ground": "meadow",
+  "target": {
+   "character": "none"
+  },
+  "backdrop": "meadow",
+  "performer": {
+   "animation": "cast",
+   "character": "default:fighter"
+  }
+ },
+ "sounds": [
+  {
+   "bus": "sfx",
+   "asset": "lib:coins",
+   "start": 0.55
+  },
+  {
+   "bus": "sfx",
+   "gain": -3.3,
+   "asset": "lib:shards",
+   "start": 0.55
+  },
+  {
+   "bus": "sfx",
+   "gain": -3.5,
+   "asset": "lib:twinkle",
+   "start": 0.55
+  }
+ ],
+ "finish": true,
+ "layers": [
+  {
+   "type": "sprite",
+   "textures": [
+    "darken"
+   ],
+   "mode": 1,
+   "offset": [
+    0,
+    0.01,
+    0
+   ],
+   "size_from": 1.5,
+   "size_to": 1.6,
+   "fade_out": 0.3,
+   "life": 2.4,
+   "opacity": 0.45,
+   "priority": -2
+  },
+  {
+   "type": "mesh",
+   "glb": "asset:01a25776-bc5c-7085-800a-6e10bde80d7f",
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "fade_out": 0.12,
+   "material": {
+    "tint": {
+     "amount": 1,
+     "vertex": 1
+    }
+   },
+   "life": 2.4,
+   "toon": true,
+   "outline": 0.25,
+   "pop_in": 0.22,
+   "pop_ease": "back",
+   "pop_amount": 0.4,
+   "squash_impact": 0.2
+  },
+  {
+   "type": "mesh",
+   "glb": "asset:01a25776-bef9-7450-909f-0e33bfa0c885",
+   "offset": [
+    0,
+    0.48,
+    0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "pivot": [
+    0,
+    0,
+    -0.31
+   ],
+   "rotate_keys": [
+    [
+     0,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     0.125,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     0.2,
+     [
+      -118,
+      0,
+      0
+     ],
+     "back",
+     0.5
+    ]
+   ],
+   "fade_out": 0.12,
+   "material": {
+    "tint": {
+     "amount": 1,
+     "vertex": 1
+    }
+   },
+   "life": 2.4,
+   "toon": true,
+   "outline": 0.25,
+   "pop_in": 0.22,
+   "pop_ease": "back",
+   "pop_amount": 0.4
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "glow_hard"
+   ],
+   "offset": [
+    0,
+    0.6,
+    0.05
+   ],
+   "size_from": 0.5,
+   "size_to": 1.3,
+   "size_ease": 4,
+   "fade_out": 0.6,
+   "start": 0.42,
+   "life": 0.7,
+   "additive": true,
+   "ramp_lo": 0.7,
+   "opacity": 0.8
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "star_ck"
+   ],
+   "offset": [
+    0,
+    0.8,
+    0.1
+   ],
+   "size_from": 0.4,
+   "size_to": 1.3,
+   "pop": 0.5,
+   "fade_out": 0.4,
+   "start": 0.55,
+   "life": 0.22,
+   "ramp_lo": 0.55,
+   "ramp_hi": 1,
+   "toon": true,
+   "outline": 0.22,
+   "on_top": true,
+   "pop_in": 0.06,
+   "pop_amount": 0.45,
+   "squash": 0.25
+  },
+  {
+   "type": "debris",
+   "shape": 2,
+   "count": 24,
+   "origin": [
+    0,
+    0.5,
+    0.06
+   ],
+   "speed_min": 4,
+   "speed_max": 5.8,
+   "cone_deg": 24,
+   "gravity": 10,
+   "bounce": 0.5,
+   "size": 0.24,
+   "size_jitter": 0.2,
+   "tumble": 12,
+   "tint": [
+    1,
+    0.8,
+    0.18,
+    1
+   ],
+   "shine": 0.9,
+   "spawn_pop": 0.08,
+   "land_squash": 0.4,
+   "start": 0.55,
+   "life": 1.75,
+   "toon": true
+  },
+  {
+   "type": "debris",
+   "shape": 1,
+   "count": 6,
+   "origin": [
+    0,
+    0.5,
+    0.06
+   ],
+   "speed_min": 3.6,
+   "speed_max": 5.4,
+   "cone_deg": 24,
+   "gravity": 10,
+   "bounce": 0.5,
+   "size": 0.2,
+   "size_jitter": 0.2,
+   "tumble": 12,
+   "tint": [
+    0.95,
+    0.15,
+    0.25,
+    1
+   ],
+   "shine": 0.9,
+   "spawn_pop": 0.08,
+   "land_squash": 0.4,
+   "start": 0.55,
+   "life": 1.75,
+   "toon": true
+  },
+  {
+   "type": "debris",
+   "shape": 1,
+   "count": 6,
+   "origin": [
+    0,
+    0.5,
+    0.06
+   ],
+   "speed_min": 3.6,
+   "speed_max": 5.4,
+   "cone_deg": 24,
+   "gravity": 10,
+   "bounce": 0.5,
+   "size": 0.2,
+   "size_jitter": 0.2,
+   "tumble": 12,
+   "tint": [
+    0.2,
+    0.5,
+    1,
+    1
+   ],
+   "shine": 0.9,
+   "spawn_pop": 0.08,
+   "land_squash": 0.4,
+   "start": 0.55,
+   "life": 1.75,
+   "toon": true
+  },
+  {
+   "type": "debris",
+   "shape": 1,
+   "count": 5,
+   "origin": [
+    0,
+    0.5,
+    0.06
+   ],
+   "speed_min": 3.6,
+   "speed_max": 5.4,
+   "cone_deg": 24,
+   "gravity": 10,
+   "bounce": 0.5,
+   "size": 0.2,
+   "size_jitter": 0.2,
+   "tumble": 12,
+   "tint": [
+    0.2,
+    0.85,
+    0.35,
+    1
+   ],
+   "shine": 0.9,
+   "spawn_pop": 0.08,
+   "land_squash": 0.4,
+   "start": 0.55,
+   "life": 1.75,
+   "toon": true
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "sparkle"
+   ],
+   "count": 10,
+   "origin": [
+    0,
+    0.7,
+    0
+   ],
+   "origin_radius": 0.3,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 180,
+   "speed_min": 1,
+   "speed_max": 2.4,
+   "gravity": 0,
+   "drag": 2,
+   "life_min": 0.3,
+   "size": 0.22,
+   "stretch": 1,
+   "heat_min": 0.8,
+   "start": 0.55,
+   "life": 0.6,
+   "additive": true
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "ring_ck_thin"
+   ],
+   "mode": 1,
+   "offset": [
+    0,
+    0.04,
+    0
+   ],
+   "size_from": 0.4,
+   "size_to": 2.4,
+   "size_ease": 3,
+   "fade_out": 0.5,
+   "start": 0.55,
+   "life": 0.3,
+   "ramp_lo": 0.55
+  }
+ ]
+}

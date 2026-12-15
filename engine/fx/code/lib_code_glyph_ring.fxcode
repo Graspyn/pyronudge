@@ -1,0 +1,23 @@
+// A magic circle: two thin rings, a band of glyph ticks between them that turns, and a soft inner glow. It draws in from
+// the start of the life (the rings close around the circle) and fades out at the end.
+// p.x turns per second of the glyph band (default 0 = 0.15), p.y glyph count (0 = 24), p.z ring width (0 = 0.02).
+vec4 fx_code(vec2 uv, float time, float life, vec4 color, vec4 p) {
+	vec2 q = fx_polar(uv);
+	float turn = p.x == 0.0 ? 0.15 : p.x;
+	float n = p.y == 0.0 ? 24.0 : p.y;
+	float w = p.z == 0.0 ? 0.02 : p.z;
+	float grow = smoothstep(0.0, 0.35, life);
+	float ang = fract(q.x + time * turn);
+	float drawn = step(fract(q.x - 0.25), grow);
+	float r1 = 1.0 - smoothstep(0.0, w, abs(q.y - 0.92));
+	float r2 = 1.0 - smoothstep(0.0, w, abs(q.y - 0.70));
+	float cell = fract(ang * n);
+	float id = floor(ang * n);
+	float tall = 0.35 + 0.65 * fx_hash(vec2(id, 7.0));
+	float tick = step(0.3, cell) * step(cell, 0.7) * step(0.74, q.y) * step(q.y, 0.74 + 0.14 * tall);
+	float glow = exp(-q.y * q.y * 6.0) * 0.25;
+	float shape = max(max(r1, r2) * drawn, tick * grow) + glow * grow;
+	float a = clamp(shape, 0.0, 1.0) * color.a * (1.0 - smoothstep(0.85, 1.0, life));
+	vec3 c = fx_ramp(mix(0.55, 0.95, clamp(shape, 0.0, 1.0)));
+	return vec4(c, a);
+}

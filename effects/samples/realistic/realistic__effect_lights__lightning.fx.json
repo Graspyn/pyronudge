@@ -1,0 +1,131 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "realistic__effect_lights__lightning",
+  "name": "Effect lights",
+  "style_pack": "realistic",
+  "target": "desktop",
+  "class": "hero",
+  "role": "strike",
+  "palette": "lightning",
+  "seed": 7,
+  "scale": 1.0,
+  "tier": 2,
+  "length": 2.6,
+  "impact": 0.6,
+  "focus": [
+    0.0,
+    0.9,
+    0.0
+  ],
+  "tags": [
+    "effect_lights",
+    "realistic"
+  ],
+  "stage": {
+    "performer": {
+      "character": "default:fighter",
+      "animation": "strike_heavy"
+    },
+    "target": {
+      "character": "default:target",
+      "animation": "hit_heavy"
+    },
+    "backdrop": "dark",
+    "ground": "dark"
+  },
+  "layers": [
+    {
+      "type": "light",
+      "kind": "spot",
+      "offset": [
+        0.0,
+        3.0,
+        0.6
+      ],
+      "aim": [
+        0.0,
+        -1.0,
+        -0.25
+      ],
+      "spot_angle": 30.0,
+      "energy": 6.0,
+      "light_range": 6.0,
+      "color_at": 0.6,
+      "pop": 0.3,
+      "hold": 0.3,
+      "decay": 2.0,
+      "life": 0.9,
+      "anchor": "root",
+      "start_at": "windup"
+    },
+    {
+      "type": "light",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "energy": 8.0,
+      "light_range": 7.0,
+      "color_at": 0.75,
+      "life": 1.4,
+      "flicker": 0.5,
+      "shadows": true,
+      "anchor": "weapon_tip",
+      "anchor_follow": "continuous",
+      "start_at": "contact"
+    },
+    {
+      "type": "light",
+      "offset": [
+        0.0,
+        0.6,
+        0.0
+      ],
+      "energy": 5.0,
+      "light_range": 5.0,
+      "color": "ffbf73",
+      "hold": 0.1,
+      "life": 0.8,
+      "anchor": "target:ground",
+      "start": 0.05,
+      "start_at": "contact"
+    },
+    {
+      "type": "flare",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": 2.2,
+      "streak": 8.0,
+      "life": 0.4,
+      "intensity": 4.0,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    },
+    {
+      "type": "spark_field",
+      "count": 3000,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "direction": [
+        -0.3,
+        0.7,
+        0.2
+      ],
+      "speed_min": 1.5,
+      "speed_max": 5.0,
+      "gravity": 9.0,
+      "drag": 2.5,
+      "life": 1.6,
+      "anchor": "target:chest",
+      "start_at": "contact"
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "stylized__area_fire",
+  "name": "Fire area burst",
+  "style_pack": "stylized-mobile",
+  "target": "mobile",
+  "class": "medium",
+  "role": "area",
+  "palette": "fire",
+  "seed": 7,
+  "scale": 1,
+  "tier": 2,
+  "length": 1.8,
+  "impact": 0.5,
+  "focus": [
+    0,
+    0.9,
+    0
+  ],
+  "tags": [
+    "area_fire",
+    "stylized"
+  ],
+  "stage": {
+    "ground": "calm",
+    "target": {
+      "animation": "hit_heavy",
+      "character": "default:target"
+    },
+    "backdrop": "calm",
+    "performer": {
+      "animation": "cast",
+      "character": "default:fighter"
+    }
+  },
+  "layers": [
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_cel_fire_pop"
+      ],
+      "grid": [
+        6,
+        6
+      ],
+      "frames": 36,
+      "offset": [
+        0,
+        0.05,
+        0
+      ],
+      "size_from": 0.3,
+      "size_to": 0.6,
+      "fade_in": 0.08,
+      "fade_out": 0.3,
+      "random_spin": false,
+      "fb_rate": 24,
+      "start": -0.35,
+      "life": 0.38,
+      "ramp_lo": 0.45,
+      "ramp_hi": 1.0,
+      "toon": true,
+      "outline": 0.2,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous",
+      "start_at": "release"
+    },
+    {
+      "type": "ground_mark",
+      "mark": "burn",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "size": 2.8,
+      "grow": 0.25,
+      "fade_out": 0.5,
+      "cool_time": 1.0,
+      "glow": 1.3,
+      "start": 0,
+      "life": 1.3,
+      "anchor": "target:ground",
+      "start_at": "release",
+      "charred": 0.6,
+      "embers": 0.5
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_cel_fire_burst"
+      ],
+      "grid": [
+        6,
+        6
+      ],
+      "frames": 36,
+      "count": 5,
+      "offset": [
+        0,
+        0.55,
+        0
+      ],
+      "spread": 1.25,
+      "on_ring": true,
+      "outward": 0.15,
+      "size_from": 1.2,
+      "size_to": 1.35,
+      "size_jitter": 0.25,
+      "fade_out": 0.25,
+      "delay_jitter": 0.14,
+      "random_spin": false,
+      "fb_rate": 22,
+      "start": 0.0,
+      "life": 0.7,
+      "ramp_lo": 0.42,
+      "ramp_hi": 0.98,
+      "toon": true,
+      "outline": 0.2,
+      "anchor": "target:ground",
+      "start_at": "release",
+      "pop_in": 0.06,
+      "pop_ease": "back",
+      "pop_amount": 0.45,
+      "squash": 0.25
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_cel_fire_loop"
+      ],
+      "grid": [
+        6,
+        6
+      ],
+      "frames": 36,
+      "offset": [
+        0,
+        0.85,
+        0
+      ],
+      "size_from": 1.5,
+      "size_to": 1.9,
+      "fade_in": 0.04,
+      "fade_out": 0.3,
+      "random_spin": false,
+      "fb_rate": 18,
+      "start": 0.02,
+      "life": 0.85,
+      "ramp_lo": 0.42,
+      "ramp_hi": 0.98,
+      "toon": true,
+      "outline": 0.2,
+      "anchor": "target:ground",
+      "start_at": "release",
+      "pop_in": 0.08,
+      "pop_ease": "back",
+      "pop_amount": 0.4,
+      "squash": 0.2
+    },
+    {
+      "type": "smoke",
+      "texture": "lib_sim_smoke_puff_toon",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "count": 6,
+      "emit": "point",
+      "offset": [
+        0,
+        1.3,
+        0
+      ],
+      "radius": 0.4,
+      "speed_min": 0.5,
+      "speed_max": 1.2,
+      "outward": 0.6,
+      "drag": 2.5,
+      "rise": 1.0,
+      "puff_life": 0.9,
+      "life_jitter": 0.3,
+      "size_from": 0.6,
+      "size_to": 1.3,
+      "spin": 0.3,
+      "fade_in": 0.03,
+      "fade_out": 0.5,
+      "color_at": 0.08,
+      "smoke_sat": 0.5,
+      "motion": 1,
+      "toon_steps": 3,
+      "dissolve": 0.5,
+      "start": 0.28,
+      "life": 1.1,
+      "pop_in": 0.1,
+      "pop_ease": "back",
+      "pop_amount": 0.3,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "spark_field",
+      "count": 240,
+      "emit": "ring",
+      "offset": [
+        0,
+        0.2,
+        0
+      ],
+      "radius": 0.5,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "spread": 40,
+      "speed_min": 3,
+      "speed_max": 7,
+      "gravity": 4,
+      "drag": 1.6,
+      "size": 0.025,
+      "stretch": 9,
+      "core": 0.5,
+      "core_width": 0.3,
+      "tail_fade": 1,
+      "heat_from": 0.86,
+      "heat_to": 0.5,
+      "collide": true,
+      "start": 0.0,
+      "life": 1.0,
+      "intensity": 1.8,
+      "anchor": "target:ground",
+      "start_at": "release",
+      "outward": 2
+    },
+    {
+      "type": "debris",
+      "toon": true,
+      "start": 0.12,
+      "start_at": "release",
+      "anchor": "target:ground",
+      "shape": 0,
+      "count": 6,
+      "origin": [
+        0,
+        0.2,
+        0
+      ],
+      "size": 0.22,
+      "speed_min": 3.5,
+      "speed_max": 6.5,
+      "cone_deg": 40,
+      "gravity": 15,
+      "bounce": 0.4,
+      "tumble": 10,
+      "tint": [
+        0.42,
+        0.38,
+        0.42,
+        1
+      ],
+      "spawn_pop": 0.05,
+      "land_squash": 0.5,
+      "life": 1.0
+    },
+    {
+      "type": "impact_frame",
+      "style": "none",
+      "hitstop": 0.1,
+      "start": 0,
+      "life": 0.12,
+      "start_at": "release"
+    },
+    {
+      "type": "sparks",
+      "textures": [
+        "lib_shape_ember_toon"
+      ],
+      "cells": [
+        4,
+        4
+      ],
+      "orient": 1,
+      "count": 16,
+      "origin": [
+        0,
+        0.5,
+        0
+      ],
+      "origin_radius": 1.3,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "cone_deg": 40,
+      "speed_min": 0.6,
+      "speed_max": 2.2,
+      "gravity": -0.8,
+      "drag": 0.8,
+      "life_min": 0.7,
+      "size": 0.476,
+      "size_jitter": 0.4,
+      "stretch": 1,
+      "spin_speed": 2,
+      "delay_jitter": 0.4,
+      "cell_rate": 14,
+      "heat_min": 0.75,
+      "heat_max": 1,
+      "shrink": 0.5,
+      "start": 0.5,
+      "life": 1.0,
+      "toon": true,
+      "outline": 0.22,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "shake",
+      "amplitude": 0.16,
+      "frequency": 24,
+      "life": 0.3,
+      "start_at": "release"
+    },
+    {
+      "type": "light",
+      "offset": [
+        0,
+        1.0,
+        0
+      ],
+      "energy": 3,
+      "light_range": 2.4,
+      "color_at": 0.55,
+      "pop": 0.03,
+      "hold": 0.4,
+      "decay": 0.5,
+      "start": 0,
+      "life": 1.0,
+      "follow": true,
+      "anchor": "target:ground",
+      "start_at": "release"
+    },
+    {
+      "type": "distort",
+      "shape": "heat",
+      "offset": [
+        0,
+        1.0,
+        0
+      ],
+      "size": 1.4,
+      "height": 1.6,
+      "strength": 0.3,
+      "start": 0.05,
+      "life": 1.1,
+      "anchor": "target:ground",
+      "start_at": "release"
+    }
+  ]
+}

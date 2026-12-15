@@ -1,0 +1,263 @@
+[
+ {
+  "target": "impact0",
+  "name": "pt_impact0_b",
+  "kind": "glow",
+  "seed": 1201,
+  "prompt": "an abstract cartoon hit flash made only of light: a solid white-hot star-shaped core with six sharp tapered spikes of different lengths radiating outward, chunky brush strokes, flat glowing shapes, no rock, no planet"
+ },
+ {
+  "target": "impact0",
+  "name": "pt_impact0_c",
+  "kind": "glow",
+  "seed": 2201,
+  "prompt": "an abstract cartoon hit flash made only of light: a solid white-hot star-shaped core with six sharp tapered spikes of different lengths radiating outward, chunky brush strokes, flat glowing shapes, no rock, no planet"
+ },
+ {
+  "target": "impact1",
+  "name": "pt_impact1_b",
+  "kind": "glow",
+  "seed": 1102,
+  "prompt": "a cartoon punch impact flash: a jagged star-shaped burst with eight uneven pointed rays, bright core, a few small flying fragments"
+ },
+ {
+  "target": "impact1",
+  "name": "pt_impact1_c",
+  "kind": "glow",
+  "seed": 2102,
+  "prompt": "a cartoon punch impact flash: a jagged star-shaped burst with eight uneven pointed rays, bright core, a few small flying fragments"
+ },
+ {
+  "target": "impact2",
+  "name": "pt_impact2_b",
+  "kind": "glow",
+  "seed": 1103,
+  "prompt": "a cartoon strike impact: a bright splash-shaped core with long thin sharp spikes and short wedge spikes alternating around it"
+ },
+ {
+  "target": "impact2",
+  "name": "pt_impact2_c",
+  "kind": "glow",
+  "seed": 2103,
+  "prompt": "a cartoon strike impact: a bright splash-shaped core with long thin sharp spikes and short wedge spikes alternating around it"
+ },
+ {
+  "target": "impact3",
+  "name": "pt_impact3_b",
+  "kind": "glow",
+  "seed": 1304,
+  "prompt": "a small cartoon hit spark made only of light: a solid filled white-hot blob core with five short sharp spikes, bold flat glowing shape, filled center",
+  "solid": true
+ },
+ {
+  "target": "impact3",
+  "name": "pt_impact3_c",
+  "kind": "glow",
+  "seed": 2304,
+  "prompt": "a small cartoon hit spark made only of light: a solid filled white-hot blob core with five short sharp spikes, bold flat glowing shape, filled center",
+  "solid": true
+ },
+ {
+  "target": "puff1",
+  "name": "pt_puff1_b",
+  "kind": "smoke",
+  "seed": 1311,
+  "prompt": "a cartoon smoke cloud made of four round billows in a horizontal row, wider than tall, flat bottom, cel shaded with a lighter top and a darker underside"
+ },
+ {
+  "target": "puff2",
+  "name": "pt_puff2_b",
+  "kind": "smoke",
+  "seed": 1112,
+  "prompt": "a wide flat cartoon dust cloud made of five overlapping round billows, cel shaded with a lighter top and a darker underside"
+ },
+ {
+  "target": "puff3",
+  "name": "pt_puff3_b",
+  "kind": "smoke",
+  "seed": 1113,
+  "prompt": "a chunky cartoon smoke cloud with three big round billows and two small ones, cel shaded, thick soft shapes, simple shading"
+ },
+ {
+  "target": "star5",
+  "name": "pt_star5_b",
+  "kind": "opaque",
+  "seed": 1131,
+  "prompt": "a chunky five-pointed cartoon star with rounded tips, cel shaded with a bright highlight on the upper left, thick bold shape"
+ },
+ {
+  "target": "shard",
+  "name": "pt_shard_b",
+  "kind": "opaque",
+  "seed": 1132,
+  "prompt": "a single tall narrow vertical ice crystal shard, elongated faceted diamond shape pointing up and down, sharp facets with bright highlight edges"
+ },
+ {
+  "target": "shard",
+  "name": "pt_shard_c",
+  "kind": "opaque",
+  "seed": 2132,
+  "prompt": "a single tall narrow vertical ice crystal shard, elongated faceted diamond shape pointing up and down, sharp facets with bright highlight edges"
+ },
+ {
+  "target": "leaf",
+  "name": "pt_leaf_b",
+  "kind": "opaque",
+  "seed": 1135,
+  "prompt": "a single stylized vertical leaf with a pointed tip and a center vein, cel shaded with a light side and a dark side"
+ },
+ {
+  "target": "leaf",
+  "name": "pt_leaf_c",
+  "kind": "opaque",
+  "seed": 2135,
+  "prompt": "a single stylized vertical leaf with a pointed tip and a center vein, cel shaded with a light side and a dark side"
+ },
+ {
+  "target": "coin",
+  "name": "pt_coin_b",
+  "kind": "opaque",
+  "seed": 1134,
+  "prompt": "a single round coin seen face-on, thick raised rim, a simple embossed star in the middle, cel shaded with a bright diagonal highlight"
+ },
+ {
+  "target": "drop",
+  "name": "pt_drop_b",
+  "kind": "opaque",
+  "seed": 1136,
+  "prompt": "a single liquid droplet, teardrop shape with the point at the top, glossy cel shading with a small white highlight"
+ },
+ {
+  "target": "drop",
+  "name": "pt_drop_c",
+  "kind": "opaque",
+  "seed": 2136,
+  "prompt": "a single liquid droplet, teardrop shape with the point at the top, glossy cel shading with a small white highlight"
+ },
+ {
+  "target": "ring_broken",
+  "name": "pt_ring_broken_b",
+  "kind": "glow",
+  "seed": 1121,
+  "prompt": "a thin circular energy ring painted with one quick brush stroke, uneven thickness, two small gaps and a few wisps, seen from the front"
+ },
+ {
+  "target": "puff0",
+  "name": "pt_puff0_b",
+  "kind": "smoke",
+  "seed": 1401,
+  "prompt": "a round cartoon smoke puff made of three overlapping round cloud balls, cel shaded with a lighter top and a darker underside, soft rounded shapes"
+ },
+ {
+  "target": "rune",
+  "name": "pt_rune_a",
+  "kind": "glow",
+  "seed": 1501,
+  "prompt": "a single glowing magic rune glyph, an abstract angular symbol drawn with thick bright brush strokes, invented symbol, not a letter"
+ },
+ {
+  "target": "rune",
+  "name": "pt_rune_b",
+  "kind": "glow",
+  "seed": 1502,
+  "prompt": "a single glowing circular magic sigil, a small ring with an abstract invented glyph inside, bright brush strokes"
+ },
+ {
+  "target": "bubble",
+  "name": "pt_bubble_a",
+  "kind": "opaque",
+  "seed": 1503,
+  "prompt": "a single round soap bubble, transparent look with a bright rim, a curved white highlight on the upper left, cel shaded"
+ },
+ {
+  "target": "spikes2",
+  "name": "pt_spikes2_a",
+  "kind": "glow",
+  "seed": 1504,
+  "prompt": "a frost impact burst: sharp angular ice crystal spikes radiating from a bright core, made only of light"
+ },
+ {
+  "target": "frost_decal",
+  "name": "pt_frost_decal_a",
+  "kind": "decal",
+  "seed": 1505,
+  "prompt": "a frost patch on the ground seen from directly above, jagged ice crystals spreading outward in a rough circle, cel shaded"
+ },
+ {
+  "target": "puddle",
+  "name": "pt_puddle_a",
+  "kind": "decal",
+  "seed": 1506,
+  "prompt": "a liquid splash puddle on the ground seen from directly above, a round pool with splashy droplet edges, cel shaded"
+ },
+ {
+  "target": "plus",
+  "name": "pt_plus_a",
+  "kind": "opaque",
+  "seed": 1507,
+  "prompt": "a chunky rounded plus-shaped healing cross, cel shaded with a bright highlight, thick bold shape"
+ },
+ {
+  "target": "flame",
+  "name": "pt_flame_a",
+  "kind": "glow",
+  "seed": 1508,
+  "prompt": "a single small cartoon flame tongue, teardrop flame shape with a bright core and two curling tips, made only of light"
+ },
+ {
+  "target": "flame",
+  "name": "pt_flame_b",
+  "kind": "glow",
+  "seed": 1509,
+  "prompt": "a single small cartoon flame tongue, teardrop flame shape with a bright core and two curling tips, made only of light"
+ },
+ {
+  "target": "flame",
+  "name": "pt_flame_c",
+  "kind": "glow",
+  "seed": 1510,
+  "prompt": "a single small cartoon flame tongue, teardrop flame shape with a bright core and two curling tips, made only of light"
+ },
+ {
+  "target": "snowflake",
+  "name": "pt_snowflake_a",
+  "kind": "glow",
+  "seed": 1511,
+  "prompt": "a single six-armed cartoon snowflake crystal with chunky arms, made only of light"
+ },
+ {
+  "target": "snowflake",
+  "name": "pt_snowflake_b",
+  "kind": "glow",
+  "seed": 1512,
+  "prompt": "a single six-armed cartoon snowflake crystal with chunky arms, made only of light"
+ },
+ {
+  "target": "skull",
+  "name": "pt_skull_a",
+  "kind": "opaque",
+  "seed": 1513,
+  "prompt": "a small cartoon skull icon, cute and simple, cel shaded, round shape"
+ },
+ {
+  "target": "skull",
+  "name": "pt_skull_b",
+  "kind": "opaque",
+  "seed": 1514,
+  "prompt": "a small cartoon skull icon, cute and simple, cel shaded, round shape"
+ },
+ {
+  "target": "feather",
+  "name": "pt_feather_a",
+  "kind": "opaque",
+  "seed": 1515,
+  "prompt": "a single soft white feather, cel shaded, gentle curve"
+ },
+ {
+  "target": "feather",
+  "name": "pt_feather_b",
+  "kind": "opaque",
+  "seed": 1516,
+  "prompt": "a single soft white feather, cel shaded, gentle curve"
+ }
+]

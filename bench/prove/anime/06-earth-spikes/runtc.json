@@ -1,0 +1,27 @@
+{
+ "effectId": "01a2748d-0976-721a-8de4-9749564ddbda",
+ "rounds": 8,
+ "forced": false,
+ "eye": "at",
+ "note": "Cel rock spikes rise one after another from the hero to the target and ring it; three tones now show, the spikes are separate from the side and the target stays visible, the two things that kept 96c at near. The first spikes still overlap from the main camera, and the colour is amber rather than grey rock.",
+ "exemplar": "anime__heavy_slam",
+ "recipesReturned": [],
+ "recipesUsed": [],
+ "calls": {
+  "total": 39,
+  "plan_parts": 1,
+  "get_effect_catalogue": 1,
+  "compose_effect": 1,
+  "use_exemplar": 1,
+  "edits": 8,
+  "get_effect": 6,
+  "get_stage_options": 1,
+  "update_effect_layers": 6,
+  "set_stage": 1,
+  "render_clip": 6,
+  "check_bar": 6,
+  "auto_sound": 4,
+  "finish_effect": 4,
+  "look_check": 1
+ }
+}

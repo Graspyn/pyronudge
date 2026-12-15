@@ -1,0 +1,3761 @@
+{
+  "format": "fx-library",
+  "version": 1,
+  "about": "The bundled asset library (spec 80a). Every entry is a file engine/tex/<name>.png in the engine encoding (RGB = ramp value, A = alpha); a layer uses it by its plain name. Built with: python -m fxpipe library. Painted entries were made once through make_texture and are imported, not redrawn; their cost is in source.costUsd.",
+  "entries": [
+    {
+      "name": "lib_noise_smoke",
+      "kind": "texture",
+      "description": "tileable soft cloudy noise, neutral grey, for erosion, mist planes and dissolves",
+      "tags": [
+        "noise",
+        "smoke",
+        "mist",
+        "tileable",
+        "erosion"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "noise_smoke",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_noise_cells",
+      "kind": "texture",
+      "description": "tileable cell noise with bright walls and dark centres, neutral",
+      "tags": [
+        "noise",
+        "cells",
+        "crack",
+        "crystal",
+        "tileable"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "noise_cells",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_noise_streaks",
+      "kind": "texture",
+      "description": "tileable noise stretched along its length, for trail erosion and wind streaks",
+      "tags": [
+        "noise",
+        "streak",
+        "wind",
+        "trail",
+        "tileable",
+        "erosion"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "noise_streaks",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_streak_hot",
+      "kind": "texture",
+      "description": "spark streak with a white-hot head on the right and a soft tail fading left",
+      "tags": [
+        "spark",
+        "streak",
+        "hot",
+        "motion",
+        "ember"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "streak_hot",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_streak_soft",
+      "kind": "texture",
+      "description": "soft even streak, for speed lines, falling light and wind",
+      "tags": [
+        "streak",
+        "speed-line",
+        "wind",
+        "soft"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "streak_soft",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_ring_shock",
+      "kind": "texture",
+      "description": "shock ring from above with a sharp bright leading edge and a soft inner wake",
+      "tags": [
+        "ring",
+        "shockwave",
+        "ground",
+        "sharp-edge"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "ring_shock",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_ring_shock_thick",
+      "kind": "texture",
+      "description": "thick shock ring from above, bright edge and wide inner wake",
+      "tags": [
+        "ring",
+        "shockwave",
+        "ground",
+        "wide"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "ring_shock",
+        "seed": 2,
+        "options": {
+          "thickness": 0.09,
+          "edge": 0.82
+        }
+      }
+    },
+    {
+      "name": "lib_ring_rough",
+      "kind": "texture",
+      "description": "torn broken ring with gaps and a noisy edge, for dust rings and ground shocks",
+      "tags": [
+        "ring",
+        "dust",
+        "broken",
+        "rough",
+        "ground"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "ring_rough",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_bolt_strip_a",
+      "kind": "texture",
+      "description": "lightning strip from left to right with a white core, soft glow and three forks",
+      "tags": [
+        "lightning",
+        "bolt",
+        "strip",
+        "electric",
+        "branch"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "bolt_strip",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_bolt_strip_b",
+      "kind": "texture",
+      "description": "jagged lightning strip, more forks and a rougher path",
+      "tags": [
+        "lightning",
+        "bolt",
+        "strip",
+        "electric",
+        "jagged"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "bolt_strip",
+        "seed": 7,
+        "options": {
+          "jag": 0.11,
+          "forks": 5
+        }
+      }
+    },
+    {
+      "name": "lib_spark_star4",
+      "kind": "texture",
+      "description": "four-point star glint with a round glow and faint diagonals",
+      "tags": [
+        "spark",
+        "star",
+        "glint",
+        "flash",
+        "hit"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "spark_star4",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_spark_dot",
+      "kind": "texture",
+      "description": "hot dot: small white core in a soft halo, for embers and motes",
+      "tags": [
+        "spark",
+        "dot",
+        "ember",
+        "mote",
+        "soft"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "spark_dot",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_flare_wide",
+      "kind": "texture",
+      "description": "wide lens flare, round hot centre with a long thin horizontal streak",
+      "tags": [
+        "flare",
+        "flash",
+        "streak",
+        "impact",
+        "light"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "flare_wide",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_slash_crescent",
+      "kind": "texture",
+      "description": "thick crescent slash, hard bright outer edge, thinning to both tips, neutral",
+      "tags": [
+        "slash",
+        "crescent",
+        "arc",
+        "hard-edge",
+        "weapon"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "slash_crescent",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_slash_crescent_soft",
+      "kind": "texture",
+      "description": "crescent slash with a soft smeared edge and eroded body, for realistic swings",
+      "tags": [
+        "slash",
+        "crescent",
+        "arc",
+        "soft",
+        "smear"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "slash_crescent",
+        "seed": 3,
+        "options": {
+          "soft": 1.0,
+          "thickness": 0.38
+        }
+      }
+    },
+    {
+      "name": "lib_trail_wispy",
+      "kind": "texture",
+      "description": "trail strip, bright leading line on top with a body tearing into wisps towards the tail",
+      "tags": [
+        "trail",
+        "wisp",
+        "ribbon",
+        "weapon",
+        "smear"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "trail_wispy",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_scorch_ring",
+      "kind": "texture",
+      "description": "dark burned ground disc with a torn rim and radial streaks",
+      "tags": [
+        "scorch",
+        "ground",
+        "decal",
+        "burn",
+        "dark"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "scorch_ring",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_crack_radial",
+      "kind": "texture",
+      "description": "ground cracks spreading from the centre with forks, glowing edges",
+      "tags": [
+        "crack",
+        "ground",
+        "decal",
+        "slam",
+        "radial"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "crack_radial",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_frost_ground",
+      "kind": "texture",
+      "description": "frost spreading on the ground, crystalline cells, feathered edge",
+      "tags": [
+        "frost",
+        "ice",
+        "ground",
+        "decal",
+        "crystal"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "frost_ground",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_hex_shield",
+      "kind": "texture",
+      "description": "round shield surface with a hexagon grid, bright rim, faint middle",
+      "tags": [
+        "shield",
+        "hex",
+        "dome",
+        "barrier",
+        "rim"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "hex_shield",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_plus_soft",
+      "kind": "texture",
+      "description": "soft plus sign with a glow, for healing motes",
+      "tags": [
+        "plus",
+        "heal",
+        "mote",
+        "soft",
+        "cross"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "plus_soft",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_caustic",
+      "kind": "texture",
+      "description": "tileable caustic net of thin bright wavy lines, for heal pools, water and holy light",
+      "tags": [
+        "caustic",
+        "water",
+        "heal",
+        "pool",
+        "tileable"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "caustic",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_wisp",
+      "kind": "texture",
+      "description": "curling soft wisp of smoke or gas, for poison clouds, heal motes and mist",
+      "tags": [
+        "wisp",
+        "smoke",
+        "gas",
+        "mist",
+        "soft"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "wisp",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_glow_soft",
+      "kind": "texture",
+      "description": "large very soft glow with a long smooth falloff, no edge",
+      "tags": [
+        "glow",
+        "soft",
+        "light",
+        "pool"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "glow_soft",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_fb_smoke_soft",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "soft lit smoke puff that swells and thins out, no fire",
+      "tags": [
+        "smoke",
+        "puff",
+        "soft",
+        "volume",
+        "realistic"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "bake3d",
+        "kind": "puff",
+        "seed": 3,
+        "params": {
+          "soft": 1.0
+        }
+      }
+    },
+    {
+      "name": "lib_fb_smoke_billow",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "soft billowing smoke cloud, slow swell and long thinning, no fire",
+      "tags": [
+        "smoke",
+        "cloud",
+        "billow",
+        "soft",
+        "lingering"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "bake3d",
+        "kind": "cloud",
+        "seed": 5,
+        "params": {
+          "soft": 1.0,
+          "heat": 0.0,
+          "breakup": 0.55,
+          "grow": 0.3
+        }
+      }
+    },
+    {
+      "name": "lib_fb_fire_body",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "soft fireball that cools from white-hot through orange to dark smoke and breaks apart",
+      "tags": [
+        "fire",
+        "explosion",
+        "fireball",
+        "smoke",
+        "soft"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "bake3d",
+        "kind": "burst",
+        "seed": 4,
+        "params": {
+          "soft": 1.0,
+          "lumps": 16,
+          "lump_min": 0.2,
+          "lump_max": 0.42
+        }
+      }
+    },
+    {
+      "name": "lib_fb_fire_column",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "bottom",
+      "description": "soft rising column of fire turning to smoke, built bottom-up",
+      "tags": [
+        "fire",
+        "column",
+        "pillar",
+        "plume",
+        "soft"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "bake3d",
+        "kind": "column",
+        "seed": 2,
+        "params": {
+          "soft": 1.0
+        }
+      }
+    },
+    {
+      "name": "lib_fb_dust_soft",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "bottom",
+      "description": "wide low dust cloud kicked up by a slam, soft lit, no fire",
+      "tags": [
+        "dust",
+        "slam",
+        "ground",
+        "soft",
+        "debris"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "bake3d",
+        "kind": "dust",
+        "seed": 6,
+        "params": {
+          "soft": 1.0
+        }
+      }
+    },
+    {
+      "name": "lib_fb_dust_ring_soft",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "soft ring of dust from above rushing outward, a ground sprite",
+      "tags": [
+        "dust",
+        "ring",
+        "ground",
+        "shockwave",
+        "soft"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "bake3d",
+        "kind": "ring",
+        "seed": 3,
+        "params": {
+          "soft": 1.0
+        }
+      }
+    },
+    {
+      "name": "lib_fb_hit_pop_soft",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "small quick hit puff with a short hot flash, soft lit",
+      "tags": [
+        "pop",
+        "hit",
+        "puff",
+        "spark",
+        "soft"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "bake3d",
+        "kind": "pop",
+        "seed": 8,
+        "params": {
+          "soft": 0.8
+        }
+      }
+    },
+    {
+      "name": "lib_fb_gas_soft",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "soft swelling gas cloud that lingers and drifts up, no fire, neutral colour",
+      "tags": [
+        "gas",
+        "cloud",
+        "poison",
+        "smoke",
+        "soft"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "bake3d",
+        "kind": "cloud",
+        "seed": 9,
+        "params": {
+          "soft": 1.0,
+          "heat": 0.0,
+          "rise": 0.35,
+          "breakup": 0.6,
+          "grow": 0.35,
+          "lumps": 14
+        }
+      }
+    },
+    {
+      "name": "lib_fb_smoke_toon",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "toon smoke puff with hard light bands and a hard break-up",
+      "tags": [
+        "smoke",
+        "puff",
+        "toon",
+        "stylized",
+        "volume"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "bake3d",
+        "kind": "puff",
+        "seed": 11,
+        "params": {}
+      }
+    },
+    {
+      "name": "lib_fb_fire_toon",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "toon fireball cooling to banded smoke, chunky lumps",
+      "tags": [
+        "fire",
+        "explosion",
+        "toon",
+        "stylized",
+        "fireball"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "bake3d",
+        "kind": "burst",
+        "seed": 12,
+        "params": {
+          "lumps": 12
+        }
+      }
+    },
+    {
+      "name": "lib_fb_dust_toon",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "bottom",
+      "description": "toon dust cloud, wide and low, kicked up by a slam",
+      "tags": [
+        "dust",
+        "slam",
+        "toon",
+        "stylized",
+        "ground"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "bake3d",
+        "kind": "dust",
+        "seed": 13,
+        "params": {}
+      }
+    },
+    {
+      "name": "lib_fb_gas_toon",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "toon gas cloud, round lumps that swell and break apart, no fire",
+      "tags": [
+        "gas",
+        "cloud",
+        "poison",
+        "toon",
+        "stylized"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "bake3d",
+        "kind": "cloud",
+        "seed": 14,
+        "params": {
+          "heat": 0.0,
+          "rise": 0.3,
+          "grow": 0.35
+        }
+      }
+    },
+    {
+      "name": "lib_pt_slash_energy",
+      "kind": "texture",
+      "description": "energy slash crescent with a hard bright edge and inner speed streaks, wispy tips, neutral colour",
+      "tags": [
+        "slash",
+        "crescent",
+        "energy",
+        "streaks",
+        "weapon"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "paint",
+        "via": "make_texture over MCP",
+        "textureKind": "crescent",
+        "model": "fal-ai/nano-banana",
+        "prompt": "one wide curved energy slash, a bright hard leading edge, fine speed streaks inside, thinning and breaking into wisps at both tips, made only of light",
+        "costUsd": 0.0398
+      }
+    },
+    {
+      "name": "lib_pt_slash_brush",
+      "kind": "texture",
+      "description": "bold brush-stroke crescent slash, hard clean edges, dry-brush tail, neutral colour",
+      "tags": [
+        "slash",
+        "crescent",
+        "brush",
+        "toon",
+        "weapon"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "paint",
+        "via": "make_texture over MCP",
+        "textureKind": "crescent",
+        "model": "fal-ai/nano-banana",
+        "prompt": "one bold curved brush-stroke slash, thick at the middle, hard clean edges, dry-brush gaps at the tail, cel-shaded, made only of paint",
+        "costUsd": 0.0398
+      }
+    },
+    {
+      "name": "lib_pt_impact_burst",
+      "kind": "texture",
+      "description": "spiky cartoon impact star, sharp uneven spikes, bright round centre, neutral colour",
+      "tags": [
+        "impact",
+        "burst",
+        "star",
+        "spiky",
+        "hit"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "paint",
+        "via": "make_texture over MCP",
+        "textureKind": "glow",
+        "model": "fal-ai/nano-banana",
+        "prompt": "one spiky cartoon impact burst, eight sharp uneven spikes around a round bright centre, clean hard outline, made only of light",
+        "costUsd": 0.0398
+      }
+    },
+    {
+      "name": "lib_pt_impact_flash",
+      "kind": "texture",
+      "description": "hot impact flash, white core with thin radiating streaks and soft bloom, neutral colour",
+      "tags": [
+        "impact",
+        "flash",
+        "streaks",
+        "hit",
+        "bloom"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "paint",
+        "via": "make_texture over MCP",
+        "textureKind": "glow",
+        "model": "fal-ai/nano-banana",
+        "prompt": "one hot photographic impact flash, white-hot core, thin radiating light streaks and a soft bloom, made only of light",
+        "costUsd": 0.0398
+      }
+    },
+    {
+      "name": "lib_pt_smoke_wisp",
+      "kind": "texture",
+      "description": "a curling smoke wisp next to a small round puff, soft-shaded, neutral colour (use one with a sprite's crop or as a pair)",
+      "tags": [
+        "smoke",
+        "wisp",
+        "soft",
+        "curl",
+        "mist"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "paint",
+        "via": "make_texture over MCP",
+        "textureKind": "smoke",
+        "model": "fal-ai/nano-banana",
+        "prompt": "one soft realistic wisp of smoke curling upward, thin feathered edges, translucent, no fire",
+        "costUsd": 0.0398
+      }
+    },
+    {
+      "name": "lib_pt_dust_cloud",
+      "kind": "texture",
+      "description": "billowing dust cloud, dense base and soft top, neutral colour",
+      "tags": [
+        "dust",
+        "cloud",
+        "slam",
+        "ground",
+        "billow"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "paint",
+        "via": "make_texture over MCP",
+        "textureKind": "smoke",
+        "model": "fal-ai/nano-banana",
+        "prompt": "one billowing cloud of fine dust kicked up from the ground, dense at the bottom, soft at the top, realistic",
+        "costUsd": 0.0398
+      }
+    },
+    {
+      "name": "lib_pt_flame_tongue",
+      "kind": "texture",
+      "description": "single rising flame tongue, hot base and thin flickering tip, neutral colour",
+      "tags": [
+        "fire",
+        "flame",
+        "tongue",
+        "rising",
+        "flicker"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "paint",
+        "via": "make_texture over MCP",
+        "textureKind": "glow",
+        "model": "fal-ai/nano-banana",
+        "prompt": "one single flame tongue rising, flickering shape with a bright hot base and a thin tip, made only of light",
+        "costUsd": 0.0398
+      }
+    },
+    {
+      "name": "lib_pt_ice_shard",
+      "kind": "texture",
+      "description": "sharp faceted ice shard with edge highlights, neutral colour",
+      "tags": [
+        "ice",
+        "shard",
+        "crystal",
+        "debris",
+        "frost"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "paint",
+        "via": "make_texture over MCP",
+        "textureKind": "opaque",
+        "model": "fal-ai/nano-banana",
+        "prompt": "one sharp ice crystal shard, long and pointed with flat facets and a bright edge highlight, no ground",
+        "costUsd": 0.0398
+      }
+    },
+    {
+      "name": "lib_pt_rock_chunk",
+      "kind": "texture",
+      "description": "jagged broken rock chunk with a lit top face, neutral colour",
+      "tags": [
+        "rock",
+        "debris",
+        "stone",
+        "chunk",
+        "slam"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "paint",
+        "via": "make_texture over MCP",
+        "textureKind": "opaque",
+        "model": "fal-ai/nano-banana",
+        "prompt": "one jagged chunk of broken stone rock, sharp corners and a lit top face, no ground",
+        "costUsd": 0.0398
+      }
+    },
+    {
+      "name": "lib_pt_crater_crack",
+      "kind": "texture",
+      "description": "cracked ground crater from above, dark centre and radiating deep cracks, neutral colour",
+      "tags": [
+        "crack",
+        "crater",
+        "ground",
+        "decal",
+        "slam"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "paint",
+        "via": "make_texture over MCP",
+        "textureKind": "decal",
+        "model": "fal-ai/nano-banana",
+        "prompt": "cracked ground crater seen from directly above, a dark broken centre with deep cracks radiating outward, no objects",
+        "costUsd": 0.0398
+      }
+    },
+    {
+      "name": "lib_pt_frost_patch",
+      "kind": "texture",
+      "description": "frost patch on the ground from above with feathery crystal edges, neutral colour",
+      "tags": [
+        "frost",
+        "ice",
+        "ground",
+        "decal",
+        "crystal"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "paint",
+        "via": "make_texture over MCP",
+        "textureKind": "decal",
+        "model": "fal-ai/nano-banana",
+        "prompt": "a patch of frost and ice crystals spreading on the ground seen from directly above, feathery crystal edges",
+        "costUsd": 0.0398
+      }
+    },
+    {
+      "name": "lib_pt_magic_circle",
+      "kind": "texture",
+      "description": "glowing circular sigil, two rings with geometric runes, thin lines, neutral colour",
+      "tags": [
+        "circle",
+        "sigil",
+        "rune",
+        "magic",
+        "ground"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "paint",
+        "via": "make_texture over MCP",
+        "textureKind": "glow",
+        "model": "fal-ai/nano-banana",
+        "prompt": "one glowing circular magic sigil seen from above, two concentric rings with simple geometric runes between them, thin clean lines, made only of light",
+        "costUsd": 0.0398
+      }
+    },
+    {
+      "name": "lib_pt_lightning_branch",
+      "kind": "texture",
+      "description": "horizontal branching lightning bolt with a thin hot core, neutral colour",
+      "tags": [
+        "lightning",
+        "bolt",
+        "branch",
+        "electric",
+        "strip"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "paint",
+        "via": "make_texture over MCP",
+        "textureKind": "strip",
+        "model": "fal-ai/nano-banana",
+        "prompt": "one horizontal branching lightning bolt from left to right, thin white-hot core with small side branches, made only of light",
+        "costUsd": 0.0398
+      }
+    },
+    {
+      "name": "lib_pt_energy_trail",
+      "kind": "texture",
+      "description": "energy trail ribbon, bright head fading into torn wisps at the tail, neutral colour",
+      "tags": [
+        "trail",
+        "ribbon",
+        "energy",
+        "wisp",
+        "weapon"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "paint",
+        "via": "make_texture over MCP",
+        "textureKind": "strip",
+        "model": "fal-ai/nano-banana",
+        "prompt": "one horizontal energy trail ribbon, bright solid head on the right fading into torn wisps on the left, made only of light",
+        "costUsd": 0.0398
+      }
+    },
+    {
+      "name": "lib_pt_bubble",
+      "kind": "texture",
+      "description": "swirling round orb inside a broken ring of blobs, neutral colour (for bubbles, gas pops and magic orbs)",
+      "tags": [
+        "bubble",
+        "poison",
+        "round",
+        "rim",
+        "gas"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "paint",
+        "via": "make_texture over MCP",
+        "textureKind": "glow",
+        "model": "fal-ai/nano-banana",
+        "prompt": "one glossy round bubble with a thin bright rim and a small highlight, transparent middle, made only of light",
+        "costUsd": 0.0398
+      }
+    },
+    {
+      "name": "lib_pt_leaf",
+      "kind": "texture",
+      "description": "small stylized leaf with a clean outline and one vein, neutral colour",
+      "tags": [
+        "leaf",
+        "nature",
+        "heal",
+        "mote",
+        "toon"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "paint",
+        "via": "make_texture over MCP",
+        "textureKind": "opaque",
+        "model": "fal-ai/nano-banana",
+        "prompt": "one small stylized leaf with a clean outline and a single vein, no stem shadow",
+        "costUsd": 0.0398
+      }
+    },
+    {
+      "name": "lib_pt_shield_ripple",
+      "kind": "texture",
+      "description": "concentric ripple rings over a round shield surface, thin bright rings, neutral colour",
+      "tags": [
+        "shield",
+        "ripple",
+        "rings",
+        "barrier",
+        "hit"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "paint",
+        "via": "make_texture over MCP",
+        "textureKind": "glow",
+        "model": "fal-ai/nano-banana",
+        "prompt": "concentric ripple rings spreading over a round energy shield surface seen head on, bright thin rings, made only of light",
+        "costUsd": 0.0398
+      }
+    },
+    {
+      "name": "lib_pt_scorch",
+      "kind": "texture",
+      "description": "burned scorch mark from above, soot spray from a dark centre, neutral colour",
+      "tags": [
+        "scorch",
+        "burn",
+        "ground",
+        "decal",
+        "soot"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "paint",
+        "via": "make_texture over MCP",
+        "textureKind": "decal",
+        "model": "fal-ai/nano-banana",
+        "prompt": "a burned scorch mark on stone ground seen from directly above, soot spray radiating from a dark centre",
+        "costUsd": 0.0398
+      }
+    },
+    {
+      "name": "lib_sim_fire_body",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "simulated fireball: a lumpy ball of fire rolls upward, cools and turns into curling dark smoke; soft, lit by its baked normals; smooth with motion blending",
+      "tags": [
+        "fire",
+        "fireball",
+        "smoke",
+        "simulated",
+        "volume"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "companions": [
+        "normals",
+        "motion"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "fire_body",
+        "seed": 1,
+        "style": "realistic",
+        "grid": 96
+      }
+    },
+    {
+      "name": "lib_sim_fire_body_toon",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "toon simulated fireball: a lumpy ball of fire rolls upward, cools and turns into curling dark smoke; hard edges, three light bands",
+      "tags": [
+        "fire",
+        "fireball",
+        "smoke",
+        "simulated",
+        "toon",
+        "stylized"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "companions": [
+        "motion"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "fire_body",
+        "seed": 1,
+        "style": "toon",
+        "grid": 96
+      }
+    },
+    {
+      "name": "lib_sim_explosion",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "simulated explosion: a flash of fire punches outward, then rolls up into a billowing smoke cloud; soft, lit by its baked normals; smooth with motion blending",
+      "tags": [
+        "explosion",
+        "fire",
+        "blast",
+        "smoke",
+        "simulated"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "companions": [
+        "normals",
+        "motion"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "explosion",
+        "seed": 1,
+        "style": "realistic",
+        "grid": 96
+      }
+    },
+    {
+      "name": "lib_sim_explosion_toon",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "toon simulated explosion: a flash of fire punches outward, then rolls up into a billowing smoke cloud; hard edges, three light bands",
+      "tags": [
+        "explosion",
+        "fire",
+        "blast",
+        "smoke",
+        "toon",
+        "stylized"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "companions": [
+        "motion"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "explosion",
+        "seed": 1,
+        "style": "toon",
+        "grid": 96
+      }
+    },
+    {
+      "name": "lib_sim_smoke_puff",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "simulated smoke puff: a push of smoke billows out, curls and thins away, no fire; soft, lit by its baked normals; smooth with motion blending",
+      "tags": [
+        "smoke",
+        "puff",
+        "poof",
+        "simulated",
+        "volume"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "companions": [
+        "normals",
+        "motion"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "smoke_puff",
+        "seed": 1,
+        "style": "realistic",
+        "grid": 96
+      }
+    },
+    {
+      "name": "lib_sim_smoke_puff_toon",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "toon simulated smoke puff: a push of smoke billows out, curls and thins away, no fire; hard edges, three light bands",
+      "tags": [
+        "smoke",
+        "puff",
+        "poof",
+        "simulated",
+        "toon",
+        "stylized"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "companions": [
+        "motion"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "smoke_puff",
+        "seed": 1,
+        "style": "toon",
+        "grid": 96
+      }
+    },
+    {
+      "name": "lib_sim_dust",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "bottom",
+      "description": "simulated dust: a slam pushes dust out along the ground, it rolls and settles low; soft, lit by its baked normals; smooth with motion blending",
+      "tags": [
+        "dust",
+        "ground",
+        "slam",
+        "simulated",
+        "debris"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "companions": [
+        "normals",
+        "motion"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "dust",
+        "seed": 1,
+        "style": "realistic",
+        "grid": 96
+      }
+    },
+    {
+      "name": "lib_sim_dust_toon",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "bottom",
+      "description": "toon simulated dust: a slam pushes dust out along the ground, it rolls and settles low; hard edges, three light bands",
+      "tags": [
+        "dust",
+        "ground",
+        "slam",
+        "simulated",
+        "toon",
+        "stylized"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "companions": [
+        "motion"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "dust",
+        "seed": 1,
+        "style": "toon",
+        "grid": 96
+      }
+    },
+    {
+      "name": "lib_sim_wisp",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "simulated magic wisp: a thin glowing trail spirals up, curls and fades; soft, lit by its baked normals; smooth with motion blending",
+      "tags": [
+        "magic",
+        "wisp",
+        "trail",
+        "swirl",
+        "simulated"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "companions": [
+        "normals",
+        "motion"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "wisp",
+        "seed": 1,
+        "style": "realistic",
+        "grid": 96
+      }
+    },
+    {
+      "name": "lib_sim_wisp_toon",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "toon simulated magic wisp: a thin glowing trail spirals up, curls and fades; hard edges, three light bands",
+      "tags": [
+        "magic",
+        "wisp",
+        "trail",
+        "swirl",
+        "toon",
+        "stylized"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "companions": [
+        "motion"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "wisp",
+        "seed": 1,
+        "style": "toon",
+        "grid": 96
+      }
+    },
+    {
+      "name": "lib_sim_splash",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "bottom",
+      "description": "simulated water splash: a crown of water thrown up from an impact breaks into drops, then a rebound jet; soft, lit by its baked normals; smooth with motion blending",
+      "tags": [
+        "water",
+        "splash",
+        "liquid",
+        "drops",
+        "simulated"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "companions": [
+        "normals",
+        "motion"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "splash",
+        "seed": 1,
+        "style": "realistic",
+        "grid": 96
+      }
+    },
+    {
+      "name": "lib_sim_splash_toon",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "bottom",
+      "description": "toon simulated water splash: a crown of water thrown up from an impact breaks into drops, then a rebound jet; hard edges, three light bands",
+      "tags": [
+        "water",
+        "splash",
+        "liquid",
+        "drops",
+        "toon",
+        "stylized"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "companions": [
+        "motion"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "splash",
+        "seed": 1,
+        "style": "toon",
+        "grid": 96
+      }
+    },
+    {
+      "name": "lib_shape_spark",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "elongated hot sparks with a white core and a coloured tail, head to the right; 16 variants, use as streaks (cells: one per particle)",
+      "tags": [
+        "spark",
+        "streak",
+        "hot",
+        "ember",
+        "shape"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "spark",
+        "style": "realistic",
+        "seed": 1,
+        "cell": 128,
+        "cells": "variants"
+      }
+    },
+    {
+      "name": "lib_shape_spark_toon",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "toon elongated hot sparks with a white core and a coloured tail, head to the right; 16 variants, use as streaks (cells: one per particle)",
+      "tags": [
+        "spark",
+        "streak",
+        "hot",
+        "ember",
+        "shape",
+        "toon"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "spark",
+        "style": "toon",
+        "seed": 1,
+        "cell": 128,
+        "cells": "variants"
+      }
+    },
+    {
+      "name": "lib_shape_rock",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "a rendered 3D rock chunk in 16 rotations: play the cells in order for a tumble (cells: play in order)",
+      "tags": [
+        "rock",
+        "debris",
+        "chunk",
+        "tumble",
+        "3d",
+        "shape"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "rock",
+        "style": "realistic",
+        "seed": 1,
+        "cell": 128,
+        "cells": "frames"
+      }
+    },
+    {
+      "name": "lib_shape_rock_toon",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "toon a rendered 3D rock chunk in 16 rotations: play the cells in order for a tumble (cells: play in order)",
+      "tags": [
+        "rock",
+        "debris",
+        "chunk",
+        "tumble",
+        "3d",
+        "shape",
+        "toon"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "rock",
+        "style": "toon",
+        "seed": 1,
+        "cell": 128,
+        "cells": "frames"
+      }
+    },
+    {
+      "name": "lib_shape_debris",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "16 rendered 3D debris chunks: slabs, wedges and splinters (cells: one per particle)",
+      "tags": [
+        "debris",
+        "rubble",
+        "chunk",
+        "3d",
+        "shape"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "debris",
+        "style": "realistic",
+        "seed": 1,
+        "cell": 128,
+        "cells": "variants"
+      }
+    },
+    {
+      "name": "lib_shape_debris_toon",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "toon 16 rendered 3D debris chunks: slabs, wedges and splinters (cells: one per particle)",
+      "tags": [
+        "debris",
+        "rubble",
+        "chunk",
+        "3d",
+        "shape",
+        "toon"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "debris",
+        "style": "toon",
+        "seed": 1,
+        "cell": 128,
+        "cells": "variants"
+      }
+    },
+    {
+      "name": "lib_shape_crystal",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "a rendered 3D crystal shard (pointed prism, see-through with glints) in 16 rotations (cells: play in order)",
+      "tags": [
+        "shard",
+        "crystal",
+        "gem",
+        "tumble",
+        "3d",
+        "shape"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "crystal",
+        "style": "realistic",
+        "seed": 1,
+        "cell": 128,
+        "cells": "frames"
+      }
+    },
+    {
+      "name": "lib_shape_crystal_toon",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "toon a rendered 3D crystal shard (pointed prism, see-through with glints) in 16 rotations (cells: play in order)",
+      "tags": [
+        "shard",
+        "crystal",
+        "gem",
+        "tumble",
+        "3d",
+        "shape",
+        "toon"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "crystal",
+        "style": "toon",
+        "seed": 1,
+        "cell": 128,
+        "cells": "frames"
+      }
+    },
+    {
+      "name": "lib_shape_glass",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "16 thin glass shards, see-through with bright edges and glints (cells: one per particle)",
+      "tags": [
+        "shard",
+        "glass",
+        "shatter",
+        "3d",
+        "shape"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "glass",
+        "style": "realistic",
+        "seed": 1,
+        "cell": 128,
+        "cells": "variants"
+      }
+    },
+    {
+      "name": "lib_shape_glass_toon",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "toon 16 thin glass shards, see-through with bright edges and glints (cells: one per particle)",
+      "tags": [
+        "shard",
+        "glass",
+        "shatter",
+        "3d",
+        "shape",
+        "toon"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "glass",
+        "style": "toon",
+        "seed": 1,
+        "cell": 128,
+        "cells": "variants"
+      }
+    },
+    {
+      "name": "lib_shape_ice",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "16 rendered ice chunks, faceted and half see-through (cells: one per particle)",
+      "tags": [
+        "shard",
+        "ice",
+        "frost",
+        "chunk",
+        "3d",
+        "shape"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "ice",
+        "style": "realistic",
+        "seed": 1,
+        "cell": 128,
+        "cells": "variants"
+      }
+    },
+    {
+      "name": "lib_shape_ice_toon",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "toon 16 rendered ice chunks, faceted and half see-through (cells: one per particle)",
+      "tags": [
+        "shard",
+        "ice",
+        "frost",
+        "chunk",
+        "3d",
+        "shape",
+        "toon"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "ice",
+        "style": "toon",
+        "seed": 1,
+        "cell": 128,
+        "cells": "variants"
+      }
+    },
+    {
+      "name": "lib_shape_ember",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "one irregular ember flickering over 16 frames: its glow breathes and its outline shifts (cells: play in order)",
+      "tags": [
+        "ember",
+        "flicker",
+        "glow",
+        "fire",
+        "shape"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "ember",
+        "style": "realistic",
+        "seed": 1,
+        "cell": 128,
+        "cells": "frames"
+      }
+    },
+    {
+      "name": "lib_shape_ember_toon",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "toon one irregular ember flickering over 16 frames: its glow breathes and its outline shifts (cells: play in order)",
+      "tags": [
+        "ember",
+        "flicker",
+        "glow",
+        "fire",
+        "shape",
+        "toon"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "ember",
+        "style": "toon",
+        "seed": 1,
+        "cell": 128,
+        "cells": "frames"
+      }
+    },
+    {
+      "name": "lib_shape_wisp",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "16 curling wisps and tendrils, tapered at both ends (cells: one per particle)",
+      "tags": [
+        "wisp",
+        "tendril",
+        "curl",
+        "magic",
+        "smoke",
+        "shape"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "wisp",
+        "style": "realistic",
+        "seed": 1,
+        "cell": 128,
+        "cells": "variants"
+      }
+    },
+    {
+      "name": "lib_shape_wisp_toon",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "toon 16 curling wisps and tendrils, tapered at both ends (cells: one per particle)",
+      "tags": [
+        "wisp",
+        "tendril",
+        "curl",
+        "magic",
+        "smoke",
+        "shape",
+        "toon"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "wisp",
+        "style": "toon",
+        "seed": 1,
+        "cell": 128,
+        "cells": "variants"
+      }
+    },
+    {
+      "name": "lib_shape_leaf",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "a leaf with veins tumbling in 3D over 16 frames (cells: play in order)",
+      "tags": [
+        "leaf",
+        "nature",
+        "tumble",
+        "wind",
+        "shape"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "leaf",
+        "style": "realistic",
+        "seed": 1,
+        "cell": 128,
+        "cells": "frames"
+      }
+    },
+    {
+      "name": "lib_shape_leaf_toon",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "toon a leaf with veins tumbling in 3D over 16 frames (cells: play in order)",
+      "tags": [
+        "leaf",
+        "nature",
+        "tumble",
+        "wind",
+        "shape",
+        "toon"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "leaf",
+        "style": "toon",
+        "seed": 1,
+        "cell": 128,
+        "cells": "frames"
+      }
+    },
+    {
+      "name": "lib_shape_petal",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "a flower petal tumbling in 3D over 16 frames (cells: play in order)",
+      "tags": [
+        "petal",
+        "flower",
+        "nature",
+        "tumble",
+        "holy",
+        "shape"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "petal",
+        "style": "realistic",
+        "seed": 1,
+        "cell": 128,
+        "cells": "frames"
+      }
+    },
+    {
+      "name": "lib_shape_petal_toon",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "toon a flower petal tumbling in 3D over 16 frames (cells: play in order)",
+      "tags": [
+        "petal",
+        "flower",
+        "nature",
+        "tumble",
+        "holy",
+        "shape",
+        "toon"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "petal",
+        "style": "toon",
+        "seed": 1,
+        "cell": 128,
+        "cells": "frames"
+      }
+    },
+    {
+      "name": "lib_shape_ash",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "16 ash flakes tumbling (every other one with a glowing burnt edge) (cells: play in order)",
+      "tags": [
+        "ash",
+        "flake",
+        "burnt",
+        "fire",
+        "shape"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "ash",
+        "style": "realistic",
+        "seed": 1,
+        "cell": 128,
+        "cells": "frames"
+      }
+    },
+    {
+      "name": "lib_shape_ash_toon",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "toon 16 ash flakes tumbling (every other one with a glowing burnt edge) (cells: play in order)",
+      "tags": [
+        "ash",
+        "flake",
+        "burnt",
+        "fire",
+        "shape",
+        "toon"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "ash",
+        "style": "toon",
+        "seed": 1,
+        "cell": 128,
+        "cells": "frames"
+      }
+    },
+    {
+      "name": "lib_shape_arc",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "16 electric arcs with branches, white core and glow; cycle them for a flicker (cells: one per particle)",
+      "tags": [
+        "arc",
+        "electric",
+        "lightning",
+        "zap",
+        "shape"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "arc",
+        "style": "realistic",
+        "seed": 1,
+        "cell": 128,
+        "cells": "variants"
+      }
+    },
+    {
+      "name": "lib_shape_arc_toon",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "toon 16 electric arcs with branches, white core and glow; cycle them for a flicker (cells: one per particle)",
+      "tags": [
+        "arc",
+        "electric",
+        "lightning",
+        "zap",
+        "shape",
+        "toon"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "arc",
+        "style": "toon",
+        "seed": 1,
+        "cell": 128,
+        "cells": "variants"
+      }
+    },
+    {
+      "name": "lib_shape_droplet",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "16 liquid drops stretched along their fall, with a highlight, falling down the cell (cells: one per particle)",
+      "tags": [
+        "droplet",
+        "water",
+        "liquid",
+        "drop",
+        "shape"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "droplet",
+        "style": "realistic",
+        "seed": 1,
+        "cell": 128,
+        "cells": "variants"
+      }
+    },
+    {
+      "name": "lib_shape_droplet_toon",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "toon 16 liquid drops stretched along their fall, with a highlight, falling down the cell (cells: one per particle)",
+      "tags": [
+        "droplet",
+        "water",
+        "liquid",
+        "drop",
+        "shape",
+        "toon"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "droplet",
+        "style": "toon",
+        "seed": 1,
+        "cell": 128,
+        "cells": "variants"
+      }
+    },
+    {
+      "name": "lib_shape_splat",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "16 liquid splats seen from above with satellite drops, for the ground (cells: one per particle)",
+      "tags": [
+        "splat",
+        "liquid",
+        "ground",
+        "water",
+        "blood",
+        "shape"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "splat",
+        "style": "realistic",
+        "seed": 1,
+        "cell": 128,
+        "cells": "variants"
+      }
+    },
+    {
+      "name": "lib_shape_splat_toon",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "toon 16 liquid splats seen from above with satellite drops, for the ground (cells: one per particle)",
+      "tags": [
+        "splat",
+        "liquid",
+        "ground",
+        "water",
+        "blood",
+        "shape",
+        "toon"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "splat",
+        "style": "toon",
+        "seed": 1,
+        "cell": 128,
+        "cells": "variants"
+      }
+    },
+    {
+      "name": "lib_shape_flare",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "16 soft flares: a glow with 2 to 8 rays, some with a faint ring (cells: one per particle)",
+      "tags": [
+        "flare",
+        "glint",
+        "star",
+        "glow",
+        "shape"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "flare",
+        "style": "realistic",
+        "seed": 1,
+        "cell": 128,
+        "cells": "variants"
+      }
+    },
+    {
+      "name": "lib_shape_flare_toon",
+      "kind": "texture",
+      "grid": [
+        4,
+        4
+      ],
+      "description": "toon 16 soft flares: a glow with 2 to 8 rays, some with a faint ring (cells: one per particle)",
+      "tags": [
+        "flare",
+        "glint",
+        "star",
+        "glow",
+        "shape",
+        "toon"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "shapes",
+        "shape": "flare",
+        "style": "toon",
+        "seed": 1,
+        "cell": 128,
+        "cells": "variants"
+      }
+    },
+    {
+      "name": "lib_speed_lines",
+      "kind": "texture",
+      "description": "radial speed lines around an empty centre, thin tapered rays, neutral grey",
+      "tags": [
+        "speed-lines",
+        "radial",
+        "anime",
+        "impact",
+        "dash",
+        "rays"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "speed_lines",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_scanlines",
+      "kind": "texture",
+      "description": "tileable horizontal scan lines with a faint noise band, for hologram surfaces",
+      "tags": [
+        "scanlines",
+        "hologram",
+        "tileable",
+        "screen",
+        "sci-fi"
+      ],
+      "styles": [
+        "stylized",
+        "realistic"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "scanlines",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_holo_grid",
+      "kind": "texture",
+      "description": "tileable square grid of thin bright lines with brighter crossings",
+      "tags": [
+        "grid",
+        "hologram",
+        "tileable",
+        "sci-fi",
+        "floor"
+      ],
+      "styles": [
+        "stylized",
+        "realistic"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "holo_grid",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_spiral",
+      "kind": "texture",
+      "description": "spiral of soft arms winding into a dark centre, for portals and vortices",
+      "tags": [
+        "spiral",
+        "portal",
+        "vortex",
+        "swirl",
+        "summon"
+      ],
+      "styles": [
+        "stylized",
+        "realistic"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "spiral",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_rune_ring",
+      "kind": "texture",
+      "description": "ground ring of angular glyphs between thin circles with an inner triangle",
+      "tags": [
+        "runes",
+        "circle",
+        "summon",
+        "curse",
+        "ward",
+        "ground"
+      ],
+      "styles": [
+        "stylized",
+        "realistic"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "rune_ring",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_brush_dab",
+      "kind": "texture",
+      "description": "single paint dab, oval stroke with bristle streaks and a dry broken edge",
+      "tags": [
+        "brush",
+        "paint",
+        "painterly",
+        "stroke",
+        "dab"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "brush_dab",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_ink_burst",
+      "kind": "texture",
+      "description": "spiky starburst with a thick dark outline and a light core",
+      "tags": [
+        "burst",
+        "ink",
+        "anime",
+        "comic",
+        "impact",
+        "star"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "ink_burst",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_tentacle_skin",
+      "kind": "texture",
+      "description": "tileable wet tentacle skin for a tube (U round, V along): two rows of round suckers on the underside, fine wrinkles, darker mottled back, opaque neutral grey",
+      "tags": [
+        "tentacle",
+        "skin",
+        "suckers",
+        "organic",
+        "tileable",
+        "tendril"
+      ],
+      "styles": [
+        "realistic",
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "tentacle_skin",
+        "seed": 1
+      }
+    },
+    {
+      "name": "lib_lit_fire_burst",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "simulated fire burst: a ball of fire flashes outward and burns out fast, little smoke; six-way lit (lit by the scene's lights from any side), smooth with motion blending",
+      "tags": [
+        "fire",
+        "burst",
+        "blast",
+        "explosion",
+        "simulated",
+        "lit"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "companions": [
+        "motion",
+        "sixway"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "fire_burst",
+        "seed": 1,
+        "style": "realistic",
+        "grid": 112,
+        "upres": 2
+      }
+    },
+    {
+      "name": "lib_lit_fire_loop",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "bottom",
+      "description": "simulated fire that keeps burning: flames lick up from the floor and break into curls; loops; six-way lit (lit by the scene's lights from any side), smooth with motion blending",
+      "tags": [
+        "fire",
+        "flame",
+        "loop",
+        "burning",
+        "simulated",
+        "lit"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "companions": [
+        "motion",
+        "sixway"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "fire_loop",
+        "seed": 1,
+        "style": "realistic",
+        "grid": 112,
+        "upres": 2
+      }
+    },
+    {
+      "name": "lib_lit_smoke_puff",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "simulated smoke puff: a push of smoke billows out, curls and thins away; six-way lit (lit by the scene's lights from any side), smooth with motion blending",
+      "tags": [
+        "smoke",
+        "puff",
+        "poof",
+        "simulated",
+        "lit"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "companions": [
+        "motion",
+        "sixway"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "smoke_puff",
+        "seed": 1,
+        "style": "realistic",
+        "grid": 112,
+        "upres": 2,
+        "params": {
+          "detail": 0.7
+        }
+      }
+    },
+    {
+      "name": "lib_lit_smoke_column",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "bottom",
+      "description": "simulated smoke column: dark smoke rises steadily, widens and curls; loops; six-way lit (lit by the scene's lights from any side), smooth with motion blending",
+      "tags": [
+        "smoke",
+        "column",
+        "plume",
+        "loop",
+        "simulated",
+        "lit"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "companions": [
+        "motion",
+        "sixway"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "smoke_column",
+        "seed": 1,
+        "style": "realistic",
+        "grid": 112,
+        "upres": 2
+      }
+    },
+    {
+      "name": "lib_lit_dust_burst",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "bottom",
+      "description": "simulated dust burst: an impact throws a wall of dust up and out, it billows and settles; six-way lit (lit by the scene's lights from any side), smooth with motion blending",
+      "tags": [
+        "dust",
+        "burst",
+        "impact",
+        "ground",
+        "simulated",
+        "lit"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "companions": [
+        "motion",
+        "sixway"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "dust_burst",
+        "seed": 1,
+        "style": "realistic",
+        "grid": 112,
+        "upres": 2
+      }
+    },
+    {
+      "name": "lib_lit_dust_ring",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "simulated ground dust ring seen from above: a shock pushes a ring of dust out along the floor (lay it flat); six-way lit (lit by the scene's lights from any side), smooth with motion blending",
+      "tags": [
+        "dust",
+        "ring",
+        "ground",
+        "shockwave",
+        "simulated",
+        "lit"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "companions": [
+        "motion",
+        "sixway"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "dust_ring",
+        "seed": 1,
+        "style": "realistic",
+        "grid": 112,
+        "upres": 2
+      }
+    },
+    {
+      "name": "lib_lit_explosion",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "simulated explosion: a flash of fire punches outward, then rolls up into a billowing smoke cloud; six-way lit (lit by the scene's lights from any side), smooth with motion blending",
+      "tags": [
+        "explosion",
+        "fire",
+        "blast",
+        "smoke",
+        "simulated",
+        "lit"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "companions": [
+        "motion",
+        "sixway"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "explosion",
+        "seed": 1,
+        "style": "realistic",
+        "grid": 112,
+        "upres": 2,
+        "params": {
+          "detail": 0.7
+        }
+      }
+    },
+    {
+      "name": "lib_lit_ichor_burst",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "simulated blood or ichor burst: droplets and strings spray up and out from a hit, then fall; six-way lit (lit by the scene's lights from any side), smooth with motion blending",
+      "tags": [
+        "blood",
+        "ichor",
+        "spray",
+        "droplets",
+        "simulated",
+        "lit"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "companions": [
+        "motion",
+        "sixway"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "ichor_burst",
+        "seed": 1,
+        "style": "realistic",
+        "grid": 112,
+        "upres": 2
+      }
+    },
+    {
+      "name": "lib_lit_poison_gas",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "bottom",
+      "description": "simulated poison gas: heavy gas seeps from the floor and rolls along it in slow curls; loops; six-way lit (lit by the scene's lights from any side), smooth with motion blending",
+      "tags": [
+        "poison",
+        "gas",
+        "toxic",
+        "cloud",
+        "loop",
+        "simulated",
+        "lit"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "companions": [
+        "motion",
+        "sixway"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "poison_gas",
+        "seed": 1,
+        "style": "realistic",
+        "grid": 112,
+        "upres": 2
+      }
+    },
+    {
+      "name": "lib_lit_ice_mist",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "bottom",
+      "description": "simulated cold mist: freezing mist falls, hits the floor and spreads out low; six-way lit (lit by the scene's lights from any side), smooth with motion blending",
+      "tags": [
+        "ice",
+        "frost",
+        "mist",
+        "cold",
+        "simulated",
+        "lit"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "companions": [
+        "motion",
+        "sixway"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "ice_mist",
+        "seed": 1,
+        "style": "realistic",
+        "grid": 112,
+        "upres": 2
+      }
+    },
+    {
+      "name": "lib_lit_plasma",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "simulated lightning plasma: glowing filaments whirl and fold inside a ball; loops; six-way lit (lit by the scene's lights from any side), smooth with motion blending",
+      "tags": [
+        "lightning",
+        "plasma",
+        "energy",
+        "loop",
+        "simulated",
+        "lit"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "companions": [
+        "motion",
+        "sixway"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "plasma",
+        "seed": 1,
+        "style": "realistic",
+        "grid": 112,
+        "upres": 2
+      }
+    },
+    {
+      "name": "lib_lit_magic_swirl",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "simulated magic swirl: two glowing trails spiral up around a centre and curl apart; six-way lit (lit by the scene's lights from any side), smooth with motion blending",
+      "tags": [
+        "magic",
+        "swirl",
+        "spiral",
+        "aura",
+        "simulated",
+        "lit"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "companions": [
+        "motion",
+        "sixway"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "magic_swirl",
+        "seed": 1,
+        "style": "realistic",
+        "grid": 112,
+        "upres": 2
+      }
+    },
+    {
+      "name": "lib_decal_molten",
+      "kind": "texture",
+      "description": "packed ground decal, shattered crater whose cracks glow molten and cool (lit ground mark: mark molten); R shade, G glow distance, B height, A coverage (not the grey encoding)",
+      "tags": [
+        "crack",
+        "crater",
+        "fire",
+        "ground",
+        "decal"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "decal",
+        "kind": "molten",
+        "seed": 1,
+        "size": 1024
+      }
+    },
+    {
+      "name": "lib_decal_burn",
+      "kind": "texture",
+      "description": "packed ground decal, scorch mark with glowing embers (lit ground mark: mark burn); R shade, G glow distance, B height, A coverage (not the grey encoding)",
+      "tags": [
+        "scorch",
+        "burn",
+        "fire",
+        "ground",
+        "decal"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "decal",
+        "kind": "burn",
+        "seed": 1,
+        "size": 1024
+      }
+    },
+    {
+      "name": "lib_decal_frost_pool",
+      "kind": "texture",
+      "description": "packed ground decal, glossy sheet of ice with glinting cracks and frost feathers (lit ground mark: mark frost_pool); R shade, G glow distance, B height, A coverage (not the grey encoding)",
+      "tags": [
+        "frost",
+        "ice",
+        "pool",
+        "ground",
+        "decal"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "decal",
+        "kind": "frost_pool",
+        "seed": 1,
+        "size": 1024
+      }
+    },
+    {
+      "name": "lib_decal_poison_pool",
+      "kind": "texture",
+      "description": "packed ground decal, pool of glowing poison with bubbles (lit ground mark: mark poison_pool); R shade, G glow distance, B height, A coverage (not the grey encoding)",
+      "tags": [
+        "poison",
+        "toxic",
+        "pool",
+        "ground",
+        "decal"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "decal",
+        "kind": "poison_pool",
+        "seed": 1,
+        "size": 1024
+      }
+    },
+    {
+      "name": "lib_decal_blood_pool",
+      "kind": "texture",
+      "description": "packed ground decal, glossy splatter of blood with drops and streaks (lit ground mark: mark blood_pool); R shade, G glow distance, B height, A coverage (not the grey encoding)",
+      "tags": [
+        "blood",
+        "splatter",
+        "pool",
+        "ground",
+        "decal"
+      ],
+      "styles": [
+        "realistic"
+      ],
+      "source": {
+        "tool": "decal",
+        "kind": "blood_pool",
+        "seed": 1,
+        "size": 1024
+      }
+    },
+    {
+      "name": "lib_anime_petal",
+      "kind": "texture",
+      "description": "4 x 4 sheet of a cel-shaded blossom petal with a notched tip tumbling: lit half, shade half, darker base, thin edge line, neutral grey",
+      "tags": [
+        "petal",
+        "blossom",
+        "cel",
+        "anime",
+        "nature",
+        "tumble"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "anime_motes",
+        "seed": 3,
+        "options": {
+          "shape": "petal"
+        }
+      }
+    },
+    {
+      "name": "lib_anime_leaf",
+      "kind": "texture",
+      "description": "4 x 4 sheet of a cel-shaded pointed leaf with a midrib tumbling: two flat tones, thin edge line, neutral grey",
+      "tags": [
+        "leaf",
+        "wind",
+        "nature",
+        "cel",
+        "anime",
+        "tumble"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "anime_motes",
+        "seed": 4,
+        "options": {
+          "shape": "leaf"
+        }
+      }
+    },
+    {
+      "name": "lib_anime_feather",
+      "kind": "texture",
+      "description": "4 x 4 sheet of a cel-shaded feather with a bright quill and notched vanes tumbling, two flat tones, neutral grey",
+      "tags": [
+        "feather",
+        "wind",
+        "holy",
+        "cel",
+        "anime",
+        "tumble"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "anime_motes",
+        "seed": 5,
+        "options": {
+          "shape": "feather"
+        }
+      }
+    },
+    {
+      "name": "lib_anime_shard",
+      "kind": "texture",
+      "description": "4 x 4 sheet of a crystal shard with a lit facet, a mid facet and a shade facet, turning; neutral grey",
+      "tags": [
+        "shard",
+        "crystal",
+        "ice",
+        "earth",
+        "cel",
+        "anime"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "anime_motes",
+        "seed": 6,
+        "options": {
+          "shape": "shard"
+        }
+      }
+    },
+    {
+      "name": "lib_anime_spark",
+      "kind": "texture",
+      "description": "4 x 4 sheet of crisp square and diamond sparks with a bright core, turning: lightning and fire sparks; neutral grey",
+      "tags": [
+        "spark",
+        "square",
+        "diamond",
+        "lightning",
+        "cel",
+        "anime"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "anime_motes",
+        "seed": 7,
+        "options": {
+          "shape": "spark"
+        }
+      }
+    },
+    {
+      "name": "lib_anime_bubble",
+      "kind": "texture",
+      "description": "4 x 4 sheet of a clean bubble: bright ring, see-through middle, round highlight, squashing as it wobbles; neutral grey",
+      "tags": [
+        "bubble",
+        "water",
+        "foam",
+        "cel",
+        "anime"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "anime_motes",
+        "seed": 8,
+        "options": {
+          "shape": "bubble"
+        }
+      }
+    },
+    {
+      "name": "lib_anime_droplet",
+      "kind": "texture",
+      "description": "4 x 4 sheet of a cel-shaded water droplet (teardrop) tumbling, two flat tones and an edge line; neutral grey",
+      "tags": [
+        "droplet",
+        "water",
+        "splash",
+        "cel",
+        "anime",
+        "tumble"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "anime_motes",
+        "seed": 9,
+        "options": {
+          "shape": "droplet"
+        }
+      }
+    },
+    {
+      "name": "lib_glyph_circle_a",
+      "kind": "texture",
+      "description": "magic circle: two bright rings, a twelve-point star, tick marks, six dots and an inner ring, lines of three weights, neutral grey",
+      "tags": [
+        "glyph",
+        "magic circle",
+        "star",
+        "cast",
+        "anime",
+        "rune"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "glyph_circle",
+        "seed": 11,
+        "options": {
+          "style": "a"
+        }
+      }
+    },
+    {
+      "name": "lib_glyph_circle_b",
+      "kind": "texture",
+      "description": "magic circle: three rings with a band of angular glyphs between the outer two and an inner pair of squares, neutral grey",
+      "tags": [
+        "glyph",
+        "magic circle",
+        "rune",
+        "cast",
+        "anime",
+        "seal"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "glyph_circle",
+        "seed": 12,
+        "options": {
+          "style": "b"
+        }
+      }
+    },
+    {
+      "name": "lib_glyph_circle_c",
+      "kind": "texture",
+      "description": "magic circle of eight petal arcs between an outer and an inner ring, with dots: nature and water casts, neutral grey",
+      "tags": [
+        "glyph",
+        "magic circle",
+        "petal",
+        "nature",
+        "water",
+        "anime"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "glyph_circle",
+        "seed": 13,
+        "options": {
+          "style": "c"
+        }
+      }
+    },
+    {
+      "name": "lib_cel_fire_burst",
+      "kind": "flipbook",
+      "grid": [
+        6,
+        6
+      ],
+      "frames": 36,
+      "anchor": "bottom",
+      "description": "cel fire tongues that leap up, lick and break apart into rising pieces: a white core inside hot tongues inside the element colour, three flat tones, crisp edge (toon true adds a dark outline)",
+      "tags": [
+        "fire",
+        "flame",
+        "tongues",
+        "burst",
+        "cel",
+        "anime"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "celfb",
+        "kind": "fire_burst",
+        "seed": 1,
+        "cell": 170,
+        "cols": 6
+      }
+    },
+    {
+      "name": "lib_cel_fire_loop",
+      "kind": "flipbook",
+      "grid": [
+        6,
+        6
+      ],
+      "frames": 36,
+      "anchor": "bottom",
+      "description": "cel fire tongues burning steadily and swaying, loops: a white core inside hot tongues inside the element colour, three flat tones, crisp edge (toon true adds a dark outline)",
+      "tags": [
+        "fire",
+        "flame",
+        "tongues",
+        "loop",
+        "cel",
+        "anime"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "celfb",
+        "kind": "fire_loop",
+        "seed": 1,
+        "cell": 170,
+        "cols": 6
+      }
+    },
+    {
+      "name": "lib_cel_fire_pop",
+      "kind": "flipbook",
+      "grid": [
+        6,
+        6
+      ],
+      "frames": 36,
+      "anchor": "center",
+      "description": "cel fire hit: tongues of flame burst out all round from a white-hot centre, the centre burns out first and the tongues fly apart; three flat tones, crisp edge (toon true adds a dark outline)",
+      "tags": [
+        "fire",
+        "hit",
+        "burst",
+        "explosion",
+        "cel",
+        "anime"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "celfb",
+        "kind": "fire_pop",
+        "seed": 1,
+        "cell": 170,
+        "cols": 6
+      }
+    },
+    {
+      "name": "lib_cel_water_ribbon",
+      "kind": "flipbook",
+      "grid": [
+        6,
+        6
+      ],
+      "frames": 36,
+      "anchor": "center",
+      "description": "cel water ribbon: a crescent band of water sweeps round with a bright leading rim and a shaded inner edge, its tail breaking into droplets; three flat tones",
+      "tags": [
+        "water",
+        "ribbon",
+        "swirl",
+        "droplets",
+        "cel",
+        "anime"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "celfb",
+        "kind": "water_ribbon",
+        "seed": 1,
+        "cell": 170,
+        "cols": 6
+      }
+    },
+    {
+      "name": "lib_cel_wind_swirl",
+      "kind": "flipbook",
+      "grid": [
+        6,
+        6
+      ],
+      "frames": 36,
+      "anchor": "center",
+      "description": "cel wind swirl: three tapered strokes spiral out with a bright core line and a shade stroke beside each, turn and thin away from the tail",
+      "tags": [
+        "wind",
+        "swirl",
+        "gust",
+        "spiral",
+        "cel",
+        "anime"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "celfb",
+        "kind": "wind_swirl",
+        "seed": 1,
+        "cell": 170,
+        "cols": 6
+      }
+    },
+    {
+      "name": "lib_cel_electric_burst",
+      "kind": "flipbook",
+      "grid": [
+        6,
+        6
+      ],
+      "frames": 36,
+      "anchor": "center",
+      "description": "cel electric burst: a bright ball pops and six jagged bolts with branches crackle outward (new jags every two frames), then drop out one by one",
+      "tags": [
+        "lightning",
+        "electric",
+        "burst",
+        "bolt",
+        "cel",
+        "anime"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "celfb",
+        "kind": "electric_burst",
+        "seed": 1,
+        "cell": 170,
+        "cols": 6
+      }
+    },
+    {
+      "name": "lib_cel_petal_swirl",
+      "kind": "flipbook",
+      "grid": [
+        6,
+        6
+      ],
+      "frames": 36,
+      "anchor": "bottom",
+      "description": "cel blossom petals tumbling up a vortex, darker on its far side; flat tones, crisp edges",
+      "tags": [
+        "petal",
+        "blossom",
+        "swirl",
+        "vortex",
+        "cel",
+        "anime"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "celfb",
+        "kind": "petal_swirl",
+        "seed": 1,
+        "cell": 170,
+        "cols": 6
+      }
+    },
+    {
+      "name": "lib_cel_leaf_swirl",
+      "kind": "flipbook",
+      "grid": [
+        6,
+        6
+      ],
+      "frames": 36,
+      "anchor": "bottom",
+      "description": "cel leaves tumbling up a vortex, darker on its far side; flat tones, crisp edges",
+      "tags": [
+        "leaf",
+        "nature",
+        "swirl",
+        "vortex",
+        "cel",
+        "anime"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "celfb",
+        "kind": "leaf_swirl",
+        "seed": 1,
+        "cell": 170,
+        "cols": 6
+      }
+    },
+    {
+      "name": "lib_cel_smoke_puff",
+      "kind": "flipbook",
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "anchor": "center",
+      "description": "cel simulated smoke puff: billows out, curls and thins away in three flat tones (lit top, mid, shade) with a crisp silhouette; pick the colour with ramp_lo and ramp_hi",
+      "tags": [
+        "smoke",
+        "puff",
+        "cloud",
+        "simulated",
+        "cel",
+        "anime"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "companions": [
+        "motion"
+      ],
+      "source": {
+        "tool": "sim3d",
+        "kind": "smoke_puff",
+        "seed": 1,
+        "style": "cel",
+        "grid": 96,
+        "cell": 128
+      }
+    },
+    {
+      "name": "lib_cel_splash",
+      "kind": "flipbook",
+      "grid": [
+        6,
+        6
+      ],
+      "frames": 36,
+      "anchor": "bottom",
+      "description": "cel crown splash: a ring of water jets thrown up and out of a scalloped crown, their tips swelling into drops that break off and fall back; three flat tones, crisp edge",
+      "tags": [
+        "water",
+        "splash",
+        "crown",
+        "drops",
+        "cel",
+        "anime"
+      ],
+      "styles": [
+        "stylized"
+      ],
+      "source": {
+        "tool": "celfb",
+        "kind": "splash",
+        "seed": 1,
+        "cell": 170,
+        "cols": 6
+      }
+    },
+    {
+      "name": "lib_creature_silhouette",
+      "kind": "texture",
+      "description": "hulking horned creature from the front, dark body with a hard bright rim and glowing eyes, fading out at the bottom: a summon rising out of a portal",
+      "tags": [
+        "creature",
+        "silhouette",
+        "summon",
+        "monster",
+        "rise"
+      ],
+      "styles": [
+        "stylized",
+        "realistic"
+      ],
+      "source": {
+        "tool": "procedural",
+        "recipe": "creature_silhouette",
+        "seed": 1,
+        "options": {
+          "size": 512
+        }
+      }
+    }
+  ],
+  "made": "2026-11-21"
+}

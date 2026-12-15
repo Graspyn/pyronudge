@@ -1,0 +1,16 @@
+{
+ "rounds": 7,
+ "score": 9.6,
+ "verdict": "at the bar",
+ "criteria": {
+  "shape": 10,
+  "palette": 10,
+  "timing": 10,
+  "density": 10,
+  "readability": 10,
+  "perf": 7.5
+ },
+ "eye": "near",
+ "note": "smaller, thinner than north stars",
+ "sheet": "before/anime_01-water-whip.jpg"
+}

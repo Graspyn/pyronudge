@@ -1,0 +1,11 @@
+{
+ "brief": "A fire serpent coils round the caster, then lunges at the target",
+ "look": "semi_real",
+ "changes": [
+  "Grit at the lunge: a lit fire burst, grey smoke that darkens the candy-orange body, molten rock chunks, GPU sparks and a scorched ground.",
+  "Heat shimmer round the coils while the serpent circles the caster.",
+  "Timing: the strike now trails smoke and embers to the end instead of stopping."
+ ],
+ "verdict": "better",
+ "note": "The stress set is all semi-real (realistic pack): the first builds had the hard shapes but little of the look (few layers, no grit, tails that stopped at the last frame). The after builds keep the shapes and add the grit the look asks for."
+}

@@ -1,0 +1,269 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "06-goo-ball",
+ "name": "goo ball",
+ "style_pack": "realistic",
+ "target": "desktop",
+ "class": "hero",
+ "role": "area",
+ "palette": "nature",
+ "seed": 7,
+ "scale": 1,
+ "tier": 2,
+ "length": 3.0,
+ "impact": 0.35,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [],
+ "layers": [
+  {
+   "type": "light",
+   "life": 3.0
+  },
+  {
+   "type": "blobs",
+   "start": 0.3,
+   "life": 2.6,
+   "mode": "erupt",
+   "count": 12,
+   "offset": [
+    0,
+    0.2,
+    0
+   ],
+   "radius": 0.2,
+   "speed": 4.2,
+   "cone_deg": 45,
+   "gather": [
+    [
+     0,
+     0
+    ],
+    [
+     0.45,
+     0
+    ],
+    [
+     0.85,
+     1
+    ]
+   ],
+   "gather_grow": 1.0,
+   "bumps": 0.03,
+   "ramp_lo": 0.25,
+   "ramp_hi": 0.85,
+   "shrink_out": 0.1,
+   "fade_out": 0.35
+  },
+  {
+   "type": "ground_mark",
+   "start": 0.3,
+   "life": 2.7,
+   "mark": "scorch",
+   "size": 2.6,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "fade_out": 0.35
+  },
+  {
+   "type": "shake",
+   "start": 0.35,
+   "life": 0.35,
+   "amplitude": 0.07
+  },
+  {
+   "type": "light",
+   "start": 0.35,
+   "life": 1.2,
+   "offset": [
+    0,
+    0.6,
+    0
+   ],
+   "energy": 3.0,
+   "pop": 0.02,
+   "decay": 0.5,
+   "light_range": 4.5
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "darken"
+   ],
+   "mode": 1,
+   "offset": [
+    0,
+    0.01,
+    0
+   ],
+   "size_from": 2.2399999999999998,
+   "size_to": 2.8,
+   "size_ease": 6,
+   "fade_in": 0.03,
+   "fade_out": 0.5,
+   "start": 0.3,
+   "life": 2.6,
+   "opacity": 0.55,
+   "priority": -2,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "spark_field",
+   "count": 450,
+   "offset": [
+    0,
+    0.3,
+    0
+   ],
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "spread": 55,
+   "speed_min": 3,
+   "speed_max": 7,
+   "gravity": 9.8,
+   "drag": 1.2,
+   "size": 0.016,
+   "stretch": 6,
+   "heat_from": 0.7,
+   "heat_to": 0.3,
+   "start": 0.3,
+   "life": 0.8,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_dust_burst",
+   "count": 6,
+   "emit": "ring",
+   "offset": [
+    0,
+    0.3,
+    0
+   ],
+   "radius": 0.8,
+   "speed_min": 0.0,
+   "speed_max": 0.3,
+   "outward": 1.3,
+   "drag": 2.0,
+   "rise": 0.15,
+   "puff_life": 1.1700000000000002,
+   "life_jitter": 0.2,
+   "size_from": 1.0,
+   "size_to": 2.4,
+   "size_jitter": 0.3,
+   "fade_in": 0.05,
+   "fade_out": 0.5,
+   "color_at": 0.1,
+   "smoke_sat": 0.25,
+   "motion": 1,
+   "six_way": 1,
+   "emit_time": 0.08,
+   "start": 0.3,
+   "life": 1.3,
+   "opacity": 0.7,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "debris",
+   "count": 8,
+   "origin": [
+    0,
+    0.15,
+    0
+   ],
+   "speed_min": 3,
+   "speed_max": 7,
+   "cone_deg": 50,
+   "gravity": 15,
+   "bounce": 0.3,
+   "size": 0.16,
+   "size_jitter": 0.5,
+   "tumble": 10,
+   "color_at": 0.12,
+   "start": 0.3,
+   "life": 1.2,
+   "anchor": "target:ground",
+   "chunk": "rock",
+   "id": "chunks"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_poison_gas",
+   "count": 5,
+   "emit": "ring",
+   "offset": [
+    0,
+    0.25,
+    0
+   ],
+   "radius": 0.8,
+   "speed_min": 0.0,
+   "speed_max": 0.3,
+   "outward": 0.8,
+   "drag": 2.0,
+   "rise": 0.1,
+   "puff_life": 2.07,
+   "life_jitter": 0.2,
+   "size_from": 0.9,
+   "size_to": 1.8,
+   "size_jitter": 0.3,
+   "fade_in": 0.05,
+   "fade_out": 0.6,
+   "color_at": 0.35,
+   "smoke_sat": 0.35,
+   "motion": 1,
+   "six_way": 1,
+   "emit_time": 0.08,
+   "start": 0.5,
+   "life": 2.3,
+   "opacity": 0.45,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "embers",
+   "count": 220,
+   "offset": [
+    0,
+    0.6,
+    0
+   ],
+   "extents": [
+    1.4,
+    0.6,
+    1.4
+   ],
+   "gravity": 0.3,
+   "heat_from": 0.6,
+   "heat_to": 0.4,
+   "start": 0.5,
+   "life": 2.4,
+   "anchor": "target:ground",
+   "fade_out": 0.35
+  }
+ ],
+ "stage": {
+  "target": {
+   "animation": "hit_heavy",
+   "motions": [
+    {
+     "type": "lift",
+     "start": 0.4,
+     "end": 0.9,
+     "height": 0.5,
+     "ease": 2,
+     "back": 0.5
+    }
+   ]
+  }
+ }
+}

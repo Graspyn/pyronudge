@@ -1,0 +1,424 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "anime__spin_strike",
+ "name": "Wind tornado",
+ "style_pack": "anime",
+ "target": "mobile",
+ "class": "medium",
+ "role": "area",
+ "palette": "anime_wind",
+ "seed": 7,
+ "scale": 1.2,
+ "tier": 2,
+ "length": 2.8,
+ "impact": 0.45,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [
+  "spin_strike",
+  "anime",
+  "wind"
+ ],
+ "stage": {
+  "ground": "calm",
+  "target": {
+   "motions": [
+    {
+     "bob": 0.06,
+     "end": 2.2,
+     "back": 0.35,
+     "ease": 3,
+     "tilt": -12,
+     "type": "lift",
+     "start": 0.5,
+     "height": 0.9
+    },
+    {
+     "deg": 720,
+     "end": 2.5,
+     "ease": 0.8,
+     "type": "spin",
+     "start": 0.5
+    }
+   ],
+   "animation": "hit_heavy",
+   "character": "default:target"
+  },
+  "backdrop": "calm",
+  "performer": {
+   "animation": "cast",
+   "character": "default:fighter"
+  }
+ },
+ "sounds": [
+  {
+   "bus": "impact",
+   "gain": -1.4,
+   "asset": "lib:boom",
+   "start": 0.45
+  },
+  {
+   "bus": "ambience",
+   "asset": "lib:leaves",
+   "start": 0.65
+  },
+  {
+   "bus": "ambience",
+   "gain": -1.4,
+   "asset": "lib:leaves",
+   "pitch": 0.04,
+   "start": 0.85
+  }
+ ],
+ "finish": true,
+ "layers": [
+  {
+   "type": "sprite",
+   "textures": [
+    "lib_cel_wind_swirl"
+   ],
+   "mode": 1,
+   "grid": [
+    6,
+    6
+   ],
+   "frames": 36,
+   "offset": [
+    0,
+    0.12,
+    0
+   ],
+   "size_from": 2.6,
+   "size_to": 3.6,
+   "size_ease": 3,
+   "fade_out": 0.2,
+   "random_spin": false,
+   "spin_speed": -4,
+   "fb_rate": 0,
+   "start": 0.1,
+   "life": 1.6,
+   "ramp_lo": 0.45,
+   "ramp_hi": 1,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "sweep",
+   "curves": [
+    {
+     "to": [
+      0,
+      3.2,
+      0
+     ],
+     "from": [
+      0,
+      0,
+      0
+     ],
+     "mods": [
+      {
+       "in": 0.3,
+       "type": "grow"
+      }
+     ],
+     "source": "line"
+    }
+   ],
+   "sides": 24,
+   "width": 0.3,
+   "tip": 0.3,
+   "width_keys": [
+    [
+     0,
+     0.35
+    ],
+    [
+     0.5,
+     1.2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "twist": 300,
+   "twist_speed": 240,
+   "shading": "unshaded",
+   "fade_out": 0.7,
+   "material": {
+    "base": {
+     "tex": "noise_fbm",
+     "scale": [
+      2,
+      1
+     ],
+     "scroll": [
+      0.6,
+      0.4
+     ]
+    }
+   },
+   "start": -0.05,
+   "life": 2.2,
+   "additive": true,
+   "ramp_lo": 0.35,
+   "ramp_hi": 0.85,
+   "opacity": 0.35,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "instances",
+   "curves": [
+    {
+     "spin": 260,
+     "turns": 3,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "source": "spiral",
+     "height_to": 3,
+     "radius_to": 1.5,
+     "height_from": 0.1,
+     "radius_from": 0.45
+    }
+   ],
+   "count": 34,
+   "shape": "spike",
+   "size": [
+    0.04,
+    0.26,
+    0.04
+   ],
+   "orient": "tangent",
+   "flow": 0.7,
+   "shading": "unshaded",
+   "start": 0,
+   "life": 2.1,
+   "additive": true,
+   "ramp_lo": 0.6,
+   "ramp_hi": 1,
+   "intensity": 1.3,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "slash",
+   "radius": 0.7,
+   "arc_deg": 320,
+   "width": 0.25,
+   "curl": 0.1,
+   "cross": 0.4,
+   "offset": [
+    0,
+    0.3,
+    0
+   ],
+   "tilt_deg": 4,
+   "sweep_in": 0.25,
+   "hold": 0.3,
+   "count": 2,
+   "count_yaw": 160,
+   "count_delay": 0.12,
+   "start": 0,
+   "life": 1,
+   "ramp_lo": 0.45,
+   "ramp_hi": 0.9,
+   "intensity": 1.3,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "slash",
+   "radius": 1,
+   "arc_deg": 320,
+   "width": 0.25,
+   "curl": 0.1,
+   "cross": 0.4,
+   "offset": [
+    0,
+    1.4,
+    0
+   ],
+   "tilt_deg": 4,
+   "sweep_in": 0.25,
+   "hold": 0.3,
+   "count": 2,
+   "count_yaw": 160,
+   "count_delay": 0.12,
+   "start": 0.6,
+   "life": 1,
+   "ramp_lo": 0.45,
+   "ramp_hi": 0.9,
+   "intensity": 1.3,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "slash",
+   "radius": 1.35,
+   "arc_deg": 320,
+   "width": 0.25,
+   "curl": 0.1,
+   "cross": 0.4,
+   "offset": [
+    0,
+    2.5,
+    0
+   ],
+   "tilt_deg": 4,
+   "sweep_in": 0.25,
+   "hold": 0.3,
+   "count": 2,
+   "count_yaw": 160,
+   "count_delay": 0.12,
+   "start": 1.1,
+   "life": 1,
+   "ramp_lo": 0.45,
+   "ramp_hi": 0.9,
+   "intensity": 1.3,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_anime_leaf"
+   ],
+   "orient": 1,
+   "count": 23,
+   "origin": [
+    0,
+    0.6,
+    0
+   ],
+   "origin_radius": 1.2,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 40,
+   "speed_min": 0.6,
+   "speed_max": 2,
+   "gravity": 0.8,
+   "drag": 1.5,
+   "life_min": 0.6,
+   "size": 0.4,
+   "stretch": 1,
+   "spin_speed": 8,
+   "heat_min": 0.5,
+   "heat_max": 0.85,
+   "cells": [
+    4,
+    4
+   ],
+   "cell_rate": 10,
+   "vortex": 1,
+   "vortex_center": [
+    0,
+    1,
+    0
+   ],
+   "vortex_pull": 4,
+   "turbulence": 1,
+   "start": 0.2,
+   "life": 2,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_anime_leaf"
+   ],
+   "orient": 1,
+   "count": 30,
+   "origin": [
+    0,
+    0.6,
+    0
+   ],
+   "origin_radius": 1.2,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 40,
+   "speed_min": 1,
+   "speed_max": 3,
+   "gravity": 0.6,
+   "drag": 2.5,
+   "life_min": 0.6,
+   "size": 0.12,
+   "size_jitter": 0.5,
+   "stretch": 1,
+   "spin_speed": 8,
+   "heat_min": 0.5,
+   "heat_max": 0.85,
+   "cells": [
+    4,
+    4
+   ],
+   "cell_rate": 18,
+   "vortex": 1,
+   "vortex_center": [
+    0,
+    1,
+    0
+   ],
+   "vortex_pull": 4,
+   "turbulence": 1,
+   "start": 0.4,
+   "life": 2,
+   "anchor": "target:ground",
+   "start_at": "release"
+  },
+  {
+   "type": "impact_frame",
+   "style": "none",
+   "hitstop": 0.06,
+   "start": 0,
+   "life": 0.1,
+   "start_at": "release"
+  },
+  {
+   "type": "shake",
+   "amplitude": 0.09,
+   "start": 0,
+   "life": 0.2,
+   "start_at": "release"
+  },
+  {
+   "type": "grade",
+   "lift": [
+    0,
+    0,
+    0.01
+   ],
+   "gamma": [
+    1,
+    1,
+    1
+   ],
+   "gain": [
+    1.03,
+    1,
+    0.99
+   ],
+   "saturation": 1.12,
+   "contrast": 1.05,
+   "amount": 1,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "start": 0,
+   "life": 2.8
+  }
+ ]
+}

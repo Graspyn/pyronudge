@@ -1,0 +1,75 @@
+# The nightly knowledge pack (spec 94c). Reads everyone's contributions from the R2 bucket (read-only token), builds
+# the pack (no model runs, nothing is generated), signs it and publishes it as GitHub release assets:
+#   knowledge-v<pack>   the pack file and its report, one release per pack that changed
+#   knowledge-latest    latest.json (the pointer installs read on start) and the latest report
+# The training export (spec 97a, docs/training-export.md) is counted in every report; its files are kept as a run
+# artifact for 30 days only when the variable KNOWLEDGE_TRAINING_EXPORT is "on". They are never part of a release.
+# Off until the repository variable KNOWLEDGE_NIGHTLY is "on". Setup: infra/collect/README.md and knowledge/README.md.
+name: Knowledge pack (nightly)
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: knowledge-nightly
+  cancel-in-progress: false
+
+jobs:
+  pack:
+    if: vars.KNOWLEDGE_NIGHTLY == 'on'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Build and sign the pack
+        env:
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          KNOWLEDGE_SIGNING_KEY: ${{ secrets.KNOWLEDGE_SIGNING_KEY }}
+        run: >-
+          npm run knowledge:aggregate -- --from r2 --out knowledge-out
+          --base-url "https://github.com/${{ github.repository }}/releases/download/knowledge-v{pack}"
+      - name: Keep the training export (only when KNOWLEDGE_TRAINING_EXPORT is on; 30 days; not part of the pack)
+        if: vars.KNOWLEDGE_TRAINING_EXPORT == 'on'
+        uses: actions/upload-artifact@v4
+        with:
+          name: training-export
+          path: knowledge-out/training/
+          retention-days: 30
+          if-no-files-found: ignore
+      - name: Publish when the pack changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat knowledge-out/report.md >> "$GITHUB_STEP_SUMMARY"
+          if [ ! -f knowledge-out/latest.json ]; then
+            echo "Not signed (no KNOWLEDGE_SIGNING_KEY secret): nothing published." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          if ! gh release view knowledge-latest >/dev/null 2>&1; then
+            gh release create knowledge-latest --title "Latest knowledge pack" --latest=false \
+              --notes "latest.json here points to the newest signed knowledge pack. Installs read it on start (spec 94c)."
+          fi
+          rm -rf previous && mkdir previous
+          gh release download knowledge-latest --pattern digest.txt --dir previous 2>/dev/null || true
+          if [ -f previous/digest.txt ] && cmp -s previous/digest.txt knowledge-out/digest.txt; then
+            echo "Nothing new since the last pack: nothing published." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          PACK="$(cat knowledge-out/pack.txt)"
+          gh release create "knowledge-v$PACK" "knowledge-out/fx-knowledge-$PACK.json.gz" knowledge-out/report.md \
+            --title "Knowledge pack $PACK" --notes-file knowledge-out/report.md --latest=false
+          gh release upload knowledge-latest knowledge-out/latest.json knowledge-out/report.md knowledge-out/digest.txt --clobber
+          echo "Published knowledge pack $PACK." >> "$GITHUB_STEP_SUMMARY"

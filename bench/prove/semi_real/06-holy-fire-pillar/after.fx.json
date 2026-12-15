@@ -1,0 +1,343 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "realistic__campfire",
+ "name": "Holy fire pillar",
+ "style_pack": "realistic",
+ "target": "desktop",
+ "class": "medium",
+ "role": "area",
+ "palette": "gold",
+ "seed": 7,
+ "scale": 1,
+ "tier": 2,
+ "length": 2.6,
+ "impact": 0.4,
+ "focus": [
+  0,
+  0.6,
+  0
+ ],
+ "tags": [
+  "campfire",
+  "realistic"
+ ],
+ "stage": {
+  "ground": "grit",
+  "target": {
+   "motions": [
+    {
+     "end": 0.9,
+     "back": 0.35,
+     "type": "lift",
+     "start": 0.4,
+     "height": 0.45
+    }
+   ],
+   "animation": "hit_heavy",
+   "character": "default:target"
+  },
+  "backdrop": "grit",
+  "performer": {
+   "animation": "cast",
+   "character": "default:fighter"
+  }
+ },
+ "layers": [
+  {
+   "type": "ground_mark",
+   "mark": "burn",
+   "size": 1.6,
+   "grow": 0.5,
+   "fade_out": 0.9,
+   "cool_time": 1.4,
+   "erode": 0.4,
+   "start": 0,
+   "life": 2.3,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "spark_field",
+   "count": 250,
+   "emit": "volume",
+   "offset": [
+    0,
+    0.3,
+    0
+   ],
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "spread": 30,
+   "speed_min": 0.3,
+   "speed_max": 1.2,
+   "gravity": -1,
+   "drag": 0.5,
+   "size": 0.012,
+   "stretch": 3,
+   "heat_from": 0.8,
+   "heat_to": 1,
+   "start": 0,
+   "life": 0.45,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "light",
+   "offset": [
+    0,
+    0.3,
+    0
+   ],
+   "energy": 1.2,
+   "light_range": 2.5,
+   "color_at": 0.7,
+   "pop": 0.35,
+   "hold": 0.05,
+   "decay": 0.05,
+   "start": 0,
+   "life": 0.42,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_fire_burst",
+   "count": 28,
+   "emit": "column",
+   "offset": [
+    0,
+    0.1,
+    0
+   ],
+   "radius": 0.3,
+   "height": 2.6,
+   "emit_time": 0.8,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "spread": 10,
+   "speed_min": 0.6,
+   "speed_max": 1.4,
+   "drag": 1,
+   "rise": 0.6,
+   "puff_life": 0.45,
+   "life_jitter": 0.3,
+   "size_from": 0.55,
+   "size_to": 0.8,
+   "fade_in": 0.05,
+   "fade_out": 0.35,
+   "color_at": 0.35,
+   "smoke_sat": 0.7,
+   "motion": 1,
+   "six_way": 1,
+   "sheet_glow": 2.2,
+   "glow_hi": 0.95,
+   "upright": true,
+   "start": 0.4,
+   "life": 1.3,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_fire_burst",
+   "count": 3,
+   "emit": "point",
+   "offset": [
+    0,
+    0.3,
+    0
+   ],
+   "radius": 0.3,
+   "speed_min": 0.3,
+   "speed_max": 1,
+   "drag": 2,
+   "rise": 0.6,
+   "puff_life": 0.8,
+   "size_from": 1,
+   "size_to": 1.4,
+   "color_at": 0.3,
+   "smoke_sat": 0.7,
+   "motion": 1,
+   "six_way": 1,
+   "sheet_glow": 1.5,
+   "glow_hi": 0.95,
+   "start": 0.4,
+   "life": 0.9,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "spark_field",
+   "count": 900,
+   "emit": "volume",
+   "offset": [
+    0,
+    0.1,
+    0
+   ],
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "spread": 6,
+   "speed_min": 6,
+   "speed_max": 12,
+   "gravity": -2,
+   "drag": 0.4,
+   "size": 0.014,
+   "stretch": 8,
+   "heat_from": 1,
+   "heat_to": 0.9,
+   "start": 0.4,
+   "life": 1,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_shape_ember"
+   ],
+   "orient": 1,
+   "count": 30,
+   "origin": [
+    0,
+    0.5,
+    0
+   ],
+   "origin_radius": 0.5,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 30,
+   "speed_min": 0.8,
+   "speed_max": 2.2,
+   "gravity": -0.6,
+   "drag": 0.8,
+   "life_min": 1,
+   "size": 0.14,
+   "size_jitter": 0.4,
+   "delay_jitter": 0.5,
+   "heat_min": 0.8,
+   "heat_max": 1,
+   "shrink": 0.5,
+   "cells": [
+    4,
+    4
+   ],
+   "cell_rate": 14,
+   "gpu": "on",
+   "start": 0.6,
+   "life": 1.7,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "flare",
+   "offset": [
+    0,
+    0.4,
+    0
+   ],
+   "size": 1.4,
+   "streak": 2.5,
+   "pop": 0.02,
+   "decay": 0.08,
+   "start": 0.4,
+   "life": 0.14,
+   "intensity": 2.8,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "light",
+   "offset": [
+    0,
+    1,
+    0.3
+   ],
+   "energy": 3,
+   "light_range": 4,
+   "color_at": 0.75,
+   "pop": 0.02,
+   "hold": 0.6,
+   "decay": 0.6,
+   "flicker": 0.3,
+   "start": 0.4,
+   "life": 1.5,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "hitflash",
+   "strength": 0.3,
+   "start": 0.4,
+   "life": 0.1
+  },
+  {
+   "type": "shake",
+   "amplitude": 0.1,
+   "frequency": 24,
+   "start": 0.4,
+   "life": 0.35
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_dust_burst",
+   "count": 5,
+   "emit": "ring",
+   "offset": [
+    0,
+    0.1,
+    0
+   ],
+   "radius": 0.6,
+   "speed_min": 0.4,
+   "speed_max": 1,
+   "outward": 0.8,
+   "drag": 2,
+   "rise": 0.15,
+   "puff_life": 1.4,
+   "size_from": 0.7,
+   "size_to": 1.1,
+   "fade_out": 0.6,
+   "color_at": 0.15,
+   "smoke_sat": 0.2,
+   "motion": 1,
+   "six_way": 1,
+   "start": 0.42,
+   "life": 1.5,
+   "opacity": 0.7,
+   "anchor": "target:ground"
+  },
+  {
+   "type": "smoke",
+   "texture": "lib_lit_smoke_column",
+   "count": 4,
+   "emit": "column",
+   "offset": [
+    0,
+    0.4,
+    0
+   ],
+   "radius": 0.3,
+   "height": 1.2,
+   "speed_min": 0.3,
+   "speed_max": 0.8,
+   "rise": 0.6,
+   "puff_life": 1.4,
+   "size_from": 0.8,
+   "size_to": 1.8,
+   "fade_out": 0.9,
+   "color_at": 0.15,
+   "smoke_sat": 0.15,
+   "motion": 1,
+   "six_way": 1,
+   "start": 1.1,
+   "life": 1.5,
+   "opacity": 0.6,
+   "anchor": "target:ground"
+  }
+ ]
+}

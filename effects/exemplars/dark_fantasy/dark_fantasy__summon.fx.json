@@ -1,0 +1,388 @@
+{
+  "format": "fxgraph",
+  "version": "0.2",
+  "id": "dark_fantasy__summon",
+  "name": "dark_fantasy__summon",
+  "style_pack": "dark_fantasy",
+  "target": "desktop",
+  "class": "heavy",
+  "role": "cast",
+  "palette": "soulfire",
+  "seed": 7,
+  "scale": 1,
+  "tier": 2,
+  "length": 2.2,
+  "impact": 0.95,
+  "focus": [
+    0,
+    0.9,
+    0
+  ],
+  "tags": [
+    "summon",
+    "dark_fantasy"
+  ],
+  "stage": {
+    "target": {
+      "character": "none"
+    },
+    "performer": {
+      "position": [
+        -2.3,
+        0,
+        1
+      ],
+      "animation": "cast",
+      "character": "default:fighter"
+    },
+    "ground": "grit",
+    "backdrop": "grit"
+  },
+  "layers": [
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_glow_soft"
+      ],
+      "size_from": 0.1,
+      "size_to": 0.6,
+      "size_ease": 0.6,
+      "fade_out": 0.1,
+      "start": 0.05,
+      "life": 0.45,
+      "additive": true,
+      "ramp_lo": 0.55,
+      "anchor": "hand_r",
+      "anchor_follow": "continuous",
+      "start_at": "windup"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_rune_ring"
+      ],
+      "mode": 1,
+      "offset": [
+        0.2,
+        0.03,
+        0
+      ],
+      "size_from": 0.4,
+      "size_to": 2.8,
+      "size_ease": 4,
+      "pop": 0.1,
+      "fade_in": 0.05,
+      "fade_out": 0.25,
+      "erosion_from": 0.9,
+      "erosion_to": 0,
+      "erosion_ease": 2,
+      "random_spin": false,
+      "spin_speed": 0.6,
+      "start": 0.25,
+      "life": 1.8,
+      "additive": true,
+      "ramp_lo": 0.5,
+      "intensity": 1.8
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_pt_magic_circle"
+      ],
+      "mode": 1,
+      "offset": [
+        0.2,
+        0.04,
+        0
+      ],
+      "size_from": 1.4,
+      "size_to": 1.9,
+      "size_ease": 4,
+      "fade_in": 0.2,
+      "fade_out": 0.3,
+      "random_spin": false,
+      "spin_speed": -1,
+      "start": 0.45,
+      "life": 1.5,
+      "additive": true,
+      "ramp_lo": 0.45,
+      "opacity": 0.8
+    },
+    {
+      "type": "spark_field",
+      "count": 700,
+      "emit": "ring",
+      "offset": [
+        0.2,
+        0.05,
+        0
+      ],
+      "radius": 1.2,
+      "emit_time": 0.6,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "spread": 8,
+      "speed_min": 0.8,
+      "speed_max": 2,
+      "gravity": 0,
+      "drag": 0.2,
+      "collide": false,
+      "size": 0.016,
+      "stretch": 1,
+      "heat_from": 0.9,
+      "heat_to": 0.6,
+      "core": 1,
+      "start": 0.35,
+      "life": 0.8
+    },
+    {
+      "type": "light",
+      "offset": [
+        0.2,
+        0.4,
+        0
+      ],
+      "energy": 2,
+      "light_range": 3,
+      "color_at": 0.8,
+      "pop": 0.01,
+      "hold": 0.5,
+      "decay": 0.2,
+      "start": 0.3,
+      "life": 0.7,
+      "anchor": "none"
+    },
+    {
+      "type": "sprite",
+      "textures": [
+        "lib_fb_fire_column"
+      ],
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "offset": [
+        0.2,
+        1.5,
+        0
+      ],
+      "size_from": 2.6,
+      "size_to": 3.4,
+      "fade_out": 0.5,
+      "random_spin": false,
+      "fb_rate": 26,
+      "motion": 1,
+      "start": 0.95,
+      "life": 0.6,
+      "additive": true,
+      "ramp_lo": 0.55,
+      "intensity": 1.6
+    },
+    {
+      "type": "beam",
+      "from": [
+        0.2,
+        0,
+        0
+      ],
+      "to": [
+        0.2,
+        6,
+        0
+      ],
+      "grow": 0.05,
+      "width": 0.25,
+      "glow_width": 1.2,
+      "glow_opacity": 0.5,
+      "rings": 3,
+      "ring_size": 1,
+      "ring_speed": 10,
+      "source_size": 1.4,
+      "splash_size": 0,
+      "start": 0.92,
+      "life": 0.4,
+      "additive": true,
+      "intensity": 2.4
+    },
+    {
+      "type": "flare",
+      "offset": [
+        0.2,
+        0.9,
+        0
+      ],
+      "size": 1.8,
+      "streak": 3.0,
+      "pop": 0.01,
+      "decay": 0.06,
+      "start": 0.95,
+      "life": 0.18,
+      "intensity": 3.2,
+      "anchor": "none"
+    },
+    {
+      "type": "distort",
+      "shape": "ring",
+      "offset": [
+        0.2,
+        0.9,
+        0
+      ],
+      "size": 2.6,
+      "size_from": 0.2,
+      "grow": 2.5,
+      "strength": 1.1,
+      "chroma": 0.1,
+      "start": 0.95,
+      "life": 0.35,
+      "anchor": "none"
+    },
+    {
+      "type": "smoke",
+      "texture": "lib_sim_smoke_puff",
+      "count": 12,
+      "emit": "ring",
+      "offset": [
+        0.2,
+        0.2,
+        0
+      ],
+      "radius": 0.4,
+      "spread": 70,
+      "speed_min": 0.3,
+      "speed_max": 1.2,
+      "outward": 2.5,
+      "rise": 0.3,
+      "puff_life": 1.04,
+      "size_from": 0.6,
+      "size_to": 1.8,
+      "color_at": 0.6,
+      "smoke_sat": 0.4,
+      "motion": 1,
+      "normal_map": 1,
+      "start": 0.97,
+      "life": 1.3,
+      "opacity": 0.7,
+      "anchor": "none"
+    },
+    {
+      "type": "spark_field",
+      "count": 2000,
+      "offset": [
+        0.2,
+        0.3,
+        0
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "spread": 50,
+      "speed_min": 3,
+      "speed_max": 9,
+      "gravity": 7,
+      "drag": 1.4,
+      "size": 0.012,
+      "stretch": 6,
+      "heat_from": 1,
+      "heat_to": 0.5,
+      "core": 1,
+      "tail_fade": 0.9,
+      "start": 0.96,
+      "life": 1
+    },
+    {
+      "type": "light",
+      "offset": [
+        0.2,
+        1.2,
+        0.5
+      ],
+      "energy": 6,
+      "light_range": 5,
+      "color_at": 0.8,
+      "pop": 0.01,
+      "hold": 0.1,
+      "decay": 0.3,
+      "start": 0.95,
+      "life": 0.8,
+      "anchor": "none"
+    },
+    {
+      "type": "ground_mark",
+      "mark": "rune",
+      "offset": [
+        0.2,
+        0,
+        0
+      ],
+      "size": 2.6,
+      "grow": 0.2,
+      "cool_time": 1,
+      "start": 0.95,
+      "life": 1.2
+    },
+    {
+      "type": "impact_frame",
+      "style": "flash",
+      "frames": 1,
+      "strength": 0.35,
+      "color_at": 0.9,
+      "tint_from_palette": true,
+      "max_px": 1,
+      "hitstop": 0.06,
+      "start": 0.95,
+      "life": 0.1
+    },
+    {
+      "type": "shake",
+      "amplitude": 0.08,
+      "frequency": 24,
+      "start": 0.95,
+      "life": 0.3
+    },
+    {
+      "type": "grade",
+      "lift": [
+        0,
+        0,
+        0
+      ],
+      "gamma": [
+        0.9,
+        0.95,
+        0.92
+      ],
+      "gain": [
+        0.96,
+        1,
+        0.94
+      ],
+      "saturation": 0.72,
+      "contrast": 1.22,
+      "amount": 1,
+      "fade_in": 0,
+      "fade_out": 0.15,
+      "start": 0,
+      "life": 2.2
+    },
+    {
+      "type": "stylize",
+      "amount": 1,
+      "fade_in": 0,
+      "fade_out": 0.15,
+      "edges": 0.45,
+      "edge_threshold": 0.22,
+      "ink_from_palette": false,
+      "grain": 0.16,
+      "boil": 12,
+      "start": 0,
+      "life": 2.2
+    }
+  ]
+}

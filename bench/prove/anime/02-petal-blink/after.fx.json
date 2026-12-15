@@ -1,0 +1,410 @@
+{
+ "format": "fxgraph",
+ "version": "0.2",
+ "id": "stylized__death_dissolve",
+ "name": "Petal blink",
+ "style_pack": "anime",
+ "target": "mobile",
+ "class": "medium",
+ "role": "buff",
+ "palette": "anime_sakura",
+ "seed": 7,
+ "scale": 1,
+ "tier": 2,
+ "length": 1.7,
+ "impact": 0.3,
+ "focus": [
+  0,
+  0.9,
+  0
+ ],
+ "tags": [
+  "death_dissolve",
+  "stylized"
+ ],
+ "stage": {
+  "ground": "calm",
+  "target": {
+   "position": [
+    -1.3,
+    0,
+    0
+   ],
+   "animation": "knockdown",
+   "character": "none"
+  },
+  "backdrop": "calm",
+  "performer": {
+   "motions": [
+    {
+     "to": 0.02,
+     "end": 0.36,
+     "type": "scale",
+     "start": 0.3
+    },
+    {
+     "end": 0.66,
+     "face": false,
+     "type": "drag",
+     "curve": {
+      "to": [
+       1.5,
+       0,
+       -0.2
+      ],
+      "arc": 0.5,
+      "from": [
+       0,
+       0,
+       0
+      ],
+      "source": "path"
+     },
+     "start": 0.36,
+     "relative": true
+    },
+    {
+     "to": 50,
+     "end": 0.72,
+     "type": "scale",
+     "start": 0.66
+    }
+   ],
+   "position": [
+    -0.7,
+    0,
+    0.1
+   ],
+   "animation": "idle",
+   "character": "default:fighter"
+  }
+ },
+ "layers": [
+  {
+   "type": "sprite",
+   "textures": [
+    "lib_cel_petal_swirl"
+   ],
+   "grid": [
+    6,
+    6
+   ],
+   "frames": 36,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "size_from": 2.08,
+   "size_to": 2.6,
+   "size_ease": 4,
+   "fade_out": 0.2,
+   "random_spin": false,
+   "fb_rate": 0,
+   "start": 0.28,
+   "life": 0.55,
+   "ramp_lo": 0.3,
+   "ramp_hi": 1,
+   "toon": true,
+   "outline": 0.5,
+   "anchor": "chest",
+   "anchor_follow": "spawn"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_anime_petal"
+   ],
+   "orient": 1,
+   "count": 36,
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "origin_radius": 0.35,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 180,
+   "speed_min": 2.25,
+   "speed_max": 4.5,
+   "gravity": 0.6,
+   "drag": 1.6,
+   "life_min": 0.6,
+   "size": 0.24,
+   "size_jitter": 0.4,
+   "spin_speed": 5,
+   "cells": [
+    4,
+    4
+   ],
+   "vortex": 5,
+   "turbulence": 0.6,
+   "start": 0.3,
+   "life": 1,
+   "ramp_lo": 0.35,
+   "ramp_hi": 1,
+   "toon": true,
+   "outline": 0.4,
+   "anchor": "chest",
+   "anchor_follow": "spawn"
+  },
+  {
+   "type": "glint",
+   "count": 1,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "radius": 0.05,
+   "size": 2.2,
+   "points": 4,
+   "glint_life": 0.18,
+   "start": 0.29,
+   "life": 0.22,
+   "intensity": 1.4,
+   "anchor": "chest"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_anime_petal"
+   ],
+   "orient": 1,
+   "count": 26,
+   "origin": [
+    0,
+    0.6,
+    0
+   ],
+   "origin_radius": 0.35,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 60,
+   "speed_min": 0.4,
+   "speed_max": 0.8,
+   "gravity": 0.6,
+   "drag": 1.6,
+   "life_min": 0.48,
+   "size": 0.2,
+   "size_jitter": 0.4,
+   "spin_speed": 5,
+   "delay_jitter": 0.28,
+   "cells": [
+    4,
+    4
+   ],
+   "vortex": 2,
+   "turbulence": 0.6,
+   "start": 0.36,
+   "life": 0.8,
+   "ramp_lo": 0.35,
+   "ramp_hi": 1,
+   "toon": true,
+   "outline": 0.4,
+   "anchor": "ground",
+   "anchor_follow": "continuous"
+  },
+  {
+   "type": "sprite",
+   "textures": [
+    "lib_cel_petal_swirl"
+   ],
+   "grid": [
+    6,
+    6
+   ],
+   "frames": 36,
+   "offset": [
+    0,
+    0.95,
+    0
+   ],
+   "size_from": 2.5600000000000005,
+   "size_to": 3.6,
+   "size_ease": 4,
+   "fade_out": 0.2,
+   "random_spin": false,
+   "fb_rate": 0,
+   "start": 0.64,
+   "life": 0.6,
+   "ramp_lo": 0.3,
+   "ramp_hi": 1,
+   "toon": true,
+   "outline": 0.5,
+   "anchor": "ground",
+   "anchor_follow": "spawn"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_anime_petal"
+   ],
+   "orient": 1,
+   "count": 48,
+   "origin": [
+    0,
+    0.95,
+    0
+   ],
+   "origin_radius": 0.35,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 180,
+   "speed_min": 2.75,
+   "speed_max": 5.5,
+   "gravity": 0.6,
+   "drag": 1.6,
+   "life_min": 0.66,
+   "size": 0.26,
+   "size_jitter": 0.4,
+   "spin_speed": 5,
+   "cells": [
+    4,
+    4
+   ],
+   "vortex": 5,
+   "turbulence": 0.6,
+   "start": 0.66,
+   "life": 1.1,
+   "ramp_lo": 0.35,
+   "ramp_hi": 1,
+   "toon": true,
+   "outline": 0.4,
+   "anchor": "ground",
+   "anchor_follow": "spawn"
+  },
+  {
+   "type": "glint",
+   "count": 1,
+   "offset": [
+    0,
+    1,
+    0
+   ],
+   "radius": 0.05,
+   "size": 2.8,
+   "points": 4,
+   "glint_life": 0.18,
+   "start": 0.66,
+   "life": 0.22,
+   "intensity": 1.4,
+   "anchor": "ground"
+  },
+  {
+   "type": "glint",
+   "count": 6,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "radius": 0.8,
+   "size": 0.35,
+   "points": 4,
+   "start": 0.7,
+   "life": 0.9,
+   "intensity": 1.2,
+   "anchor": "chest",
+   "anchor_follow": "continuous"
+  },
+  {
+   "type": "impact_frame",
+   "style": "none",
+   "hitstop": 0.05,
+   "start": 0.66,
+   "life": 0.1
+  },
+  {
+   "type": "grade",
+   "lift": [
+    0.01,
+    0,
+    0.01
+   ],
+   "gamma": [
+    1,
+    1,
+    1
+   ],
+   "gain": [
+    1.03,
+    1,
+    1.01
+   ],
+   "saturation": 1.12,
+   "contrast": 1.05,
+   "amount": 1,
+   "fade_in": 0,
+   "fade_out": 0.15,
+   "start": 0,
+   "life": 1.7
+  },
+  {
+   "type": "glint",
+   "count": 7,
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "radius": 0.75,
+   "size": 0.5,
+   "points": 4,
+   "start": 0,
+   "life": 0.32,
+   "intensity": 1.3,
+   "anchor": "chest"
+  },
+  {
+   "type": "sparks",
+   "textures": [
+    "lib_anime_petal"
+   ],
+   "orient": 1,
+   "count": 14,
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "origin_radius": 0.9,
+   "direction": [
+    0,
+    1,
+    0
+   ],
+   "cone_deg": 180,
+   "speed_min": 0.2,
+   "speed_max": 0.5,
+   "gravity": 0,
+   "drag": 0.5,
+   "life_min": 0.25,
+   "size": 0.18,
+   "spin_speed": 5,
+   "cells": [
+    4,
+    4
+   ],
+   "vortex": 6,
+   "vortex_pull": 3,
+   "start": 0.02,
+   "life": 0.3,
+   "ramp_lo": 0.35,
+   "ramp_hi": 1,
+   "toon": true,
+   "outline": 0.4,
+   "anchor": "chest"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "effectId": "01a2748d-1110-724b-b8b4-4c0322082a2c",
+ "rounds": 5,
+ "forced": false,
+ "eye": "at",
+ "note": "The recipe almost as it is: glossy dark red streams with highlights run from the chest to the hand over a pool, with more droplets and a dark mist at the wound. The pale puff at the hand that 96c noted is gone; late in the effect the tip stops just short of the hand.",
+ "exemplar": "realistic__beam",
+ "recipesReturned": [
+  "liquid_stream"
+ ],
+ "recipesUsed": [
+  "liquid_stream"
+ ],
+ "calls": {
+  "total": 25,
+  "plan_parts": 1,
+  "get_effect_catalogue": 1,
+  "compose_effect": 1,
+  "use_exemplar": 1,
+  "edits": 5,
+  "get_effect": 5,
+  "update_effect_layers": 4,
+  "set_stage": 1,
+  "render_clip": 3,
+  "check_bar": 3,
+  "refused": 1,
+  "auto_sound": 2,
+  "finish_effect": 2,
+  "look_check": 1
+ }
+}

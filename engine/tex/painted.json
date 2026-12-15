@@ -1,0 +1,235 @@
+{
+ "magic_circle": [
+  "fal_circle_1",
+  "pt_circle_arcane_a",
+  "pt_circle_arcane_b"
+ ],
+ "spikes": [
+  "fal_impact_1"
+ ],
+ "sparkle": [
+  "fal_flare_1",
+  "fal_flare_1_v1",
+  "fal_flare_1_v2",
+  "fal_flare_1_v3"
+ ],
+ "crack": [
+  "fal_crack_1",
+  "crack"
+ ],
+ "puff0": [
+  "fal_smoke_1",
+  "pt_puff0_b"
+ ],
+ "impact0": [
+  "pt_impact0",
+  "pt_impact0_b",
+  "pt_impact0_c"
+ ],
+ "impact1": [
+  "pt_impact1",
+  "pt_impact1_b",
+  "pt_impact1_c"
+ ],
+ "impact2": [
+  "pt_impact2",
+  "pt_impact2_b",
+  "pt_impact2_c"
+ ],
+ "impact3": [
+  "pt_impact3"
+ ],
+ "puff1": [
+  "pt_puff1",
+  "pt_puff1_b",
+  "pt_puff1_d"
+ ],
+ "puff2": [
+  "pt_puff2",
+  "pt_puff2_b"
+ ],
+ "puff3": [
+  "pt_puff3",
+  "pt_puff3_b",
+  "pt_puff3_c",
+  "pt_puff3_d"
+ ],
+ "ring_broken": [
+  "pt_ring_broken",
+  "pt_ring_broken_b"
+ ],
+ "star5": [
+  "pt_star5",
+  "pt_star5_v1",
+  "pt_star5_v2",
+  "pt_star5_v3"
+ ],
+ "shard": [
+  "pt_shard",
+  "pt_shard_b",
+  "pt_shard_c"
+ ],
+ "scorch_soft": [
+  "pt_scorch",
+  "pt_scorch_b",
+  "pt_scorch_c"
+ ],
+ "coin": [
+  "pt_coin",
+  "pt_coin_b"
+ ],
+ "leaf": [
+  "pt_leaf",
+  "pt_leaf_c"
+ ],
+ "drop": [
+  "pt_drop",
+  "pt_drop_b"
+ ],
+ "rune": [
+  "pt_rune_b"
+ ],
+ "bubble": [
+  "pt_bubble_a"
+ ],
+ "spikes2": [
+  "pt_spikes2_a"
+ ],
+ "flame": [
+  "pt_flame_a",
+  "pt_flame_b",
+  "pt_flame_c"
+ ],
+ "snowflake": [
+  "pt_snowflake_b"
+ ],
+ "feather": [
+  "pt_feather_a",
+  "pt_feather_b"
+ ],
+ "flame__new": [
+  1
+ ],
+ "snowflake__new": [
+  1
+ ],
+ "feather__new": [
+  1
+ ],
+ "burn_zap__new": [
+  1
+ ],
+ "burn_zap": [
+  "pt_burn_zap_a",
+  "pt_burn_zap_b"
+ ],
+ "circle_holy__new": [
+  1
+ ],
+ "circle_holy": [
+  "pt_circle_holy_a",
+  "pt_circle_holy_b"
+ ],
+ "frost_decal": [
+  "pt_frost_b",
+  "pt_frost_c"
+ ],
+ "puddle": [
+  "pt_puddle_b",
+  "pt_puddle_c"
+ ],
+ "grass_ring__new": [
+  1
+ ],
+ "grass_ring": [
+  "pt_grass_ring_b"
+ ],
+ "gold_glyph__new": [
+  1
+ ],
+ "gold_glyph": [
+  "pt_gold_glyph_a"
+ ],
+ "dizzy__new": [
+  1
+ ],
+ "dizzy": [
+  "pt_dizzy_a",
+  "pt_dizzy_b"
+ ],
+ "dome_shine__new": [
+  1
+ ],
+ "dome_shine": [
+  "pt_dome_shine_a"
+ ],
+ "fb_burst": [
+  "fb_burst_sty1",
+  "fb_burst_sty2"
+ ],
+ "glint": [
+  "glint",
+  "glint_v1",
+  "glint_v2",
+  "glint_v3"
+ ],
+ "glow_hard": [
+  "glow_hard",
+  "glow_hard_v1",
+  "glow_hard_v2",
+  "glow_hard_v3"
+ ],
+ "glow": [
+  "glow",
+  "glow_v1",
+  "glow_v2",
+  "glow_v3"
+ ],
+ "pool": [
+  "pool",
+  "pool_v1",
+  "pool_v2",
+  "pool_v3"
+ ],
+ "darken": [
+  "darken",
+  "darken_v1",
+  "darken_v2",
+  "darken_v3"
+ ],
+ "ring": [
+  "ring",
+  "ring_v1",
+  "ring_v2",
+  "ring_v3"
+ ],
+ "shock": [
+  "shock",
+  "shock_v1",
+  "shock_v2",
+  "shock_v3"
+ ],
+ "spark": [
+  "spark",
+  "spark_v1",
+  "spark_v2",
+  "spark_v3"
+ ],
+ "plus": [
+  "plus",
+  "plus_v1",
+  "plus_v2",
+  "plus_v3"
+ ],
+ "rays": [
+  "rays",
+  "rays_v1",
+  "rays_v2",
+  "rays_v3"
+ ],
+ "fb_cloud": [
+  "fb_cloud",
+  "fb_cloud_sty1",
+  "fb_cloud_sty2"
+ ]
+}
