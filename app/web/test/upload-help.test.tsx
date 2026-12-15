@@ -16,7 +16,7 @@ describe('character upload help', () => {
     for (const [ext, words] of REFUSED_EXTENSIONS) {
       if (!UNPACKED_ON_UPLOAD.has(ext)) expect(help.toLowerCase()).toContain(words.toLowerCase());
     }
-    expect(help).toContain('Draco and meshopt mesh compression are fine');
+    expect(help).toContain('Draco and meshopt mesh compression and WebP or AVIF textures are fine');
   });
 
   it('every bone name it gives as an example is found by the automatic mapping', () => {

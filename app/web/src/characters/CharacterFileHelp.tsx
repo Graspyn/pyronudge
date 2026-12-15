@@ -33,7 +33,7 @@ export function CharacterFileHelp({ open = false }: { open?: boolean }) {
         {refused.length > 0 && (
           <div>
             <dt>Not supported</dt>
-            <dd>{list(refused)}: the player cannot read it. Draco and meshopt mesh compression are fine: they are unpacked on upload.</dd>
+            <dd>{list(refused)}: the player cannot read it. Draco and meshopt mesh compression and WebP or AVIF textures are fine: they are unpacked on upload.</dd>
           </div>
         )}
         <div>
