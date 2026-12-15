@@ -30,7 +30,7 @@ const KIND_SINGULAR: Record<string, string> = {
   character: 'Character',
 };
 const PROVIDER_LABELS: Record<string, string> = { fal: 'fal.ai', elevenlabs: 'ElevenLabs' };
-const ACCEPT = 'image/png,image/jpeg,image/webp,video/mp4,video/webm,video/quicktime,.mov,model/gltf-binary,.glb';
+const ACCEPT = 'image/png,image/jpeg,image/webp,video/mp4,video/webm,video/quicktime,.mov,model/gltf-binary,.glb,.fbx';
 const PARALLEL_UPLOADS = 2;
 
 type UploadItem = {

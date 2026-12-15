@@ -208,3 +208,41 @@ describe('characters', () => {
     expect(bad.json.error.message).toContain('It has: idle, swing');
   });
 });
+
+describe('FBX characters', () => {
+  // the first bytes of a binary FBX file; the converter is a stand-in, the engine's own is engine/tools/fbx_to_glb.gd
+  const fbx = Buffer.concat([Buffer.from('Kaydara FBX Binary  \0\x1a\0', 'latin1'), Buffer.alloc(5000)]);
+
+  it('refuses an .fbx with a hint when there is no engine to convert it', async () => {
+    const r = await post('Two Hand Spell Casting.fbx', fbx);
+    expect(r.status).toBe(503);
+    expect(r.json.error.message).toMatch(/^Two Hand Spell Casting\.fbx: FBX files are converted by Godot.*Export the model as \.glb\.$/);
+  });
+
+  it('converts an .fbx to .glb and stores it as a character', async () => {
+    const plain = await fixture('characters/test_profile.glb');
+    const seen: Buffer[] = [];
+    const app = await makeApp({
+      fbx: async (bytes) => {
+        seen.push(bytes);
+        return plain;
+      },
+    });
+    try {
+      const id = (await call(app.app, { method: 'POST', url: '/api/projects', payload: { name: 'FBX' } })).json.id;
+      const r = await call(app.app, { method: 'POST', url: `/api/projects/${id}/assets`, ...multipart('Two Hand Spell Casting.fbx', fbx) });
+      expect(r.status, JSON.stringify(r.json)).toBe(201);
+      expect(seen).toHaveLength(1);
+      expect(seen[0]!.equals(fbx)).toBe(true);
+      expect(r.json.kind).toBe('character');
+      expect(r.json.mime).toBe('model/gltf-binary');
+      expect(r.json.fileName).toBe('Two Hand Spell Casting.glb');
+      expect(r.json.bytes).toBe(plain.length);
+      expect(r.json.meta.character.bones.length).toBeGreaterThan(0);
+      const stored = await call(app.app, { method: 'GET', url: `/api/assets/${r.json.id}/file` });
+      expect(stored.body.equals(plain)).toBe(true);
+    } finally {
+      await app.close();
+    }
+  });
+});
