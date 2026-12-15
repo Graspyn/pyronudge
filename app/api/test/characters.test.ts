@@ -90,6 +90,45 @@ describe('characters', () => {
     }
   });
 
+  it('turns WebP and AVIF textures, which the player cannot read, into PNG', async () => {
+    const { NodeIO } = await import('@gltf-transform/core');
+    const { ALL_EXTENSIONS, EXTTextureWebP, EXTTextureAVIF } = await import('@gltf-transform/extensions');
+    const sharp = (await import('sharp')).default;
+    const io = new NodeIO().registerExtensions(ALL_EXTENSIONS);
+    const plain = await fixture('characters/test_profile.glb');
+    const before = (await post('plain-textured.glb', plain)).json.meta.character;
+
+    for (const [ext, type, format] of [
+      [EXTTextureWebP, 'image/webp', 'webp'],
+      [EXTTextureAVIF, 'image/avif', 'avif'],
+    ] as const) {
+      const doc = await io.readBinary(new Uint8Array(plain));
+      const pixels = await sharp({ create: { width: 8, height: 8, channels: 4, background: { r: 200, g: 120, b: 40, alpha: 1 } } })
+        .toFormat(format)
+        .toBuffer();
+      const tex = doc.createTexture('skin').setImage(new Uint8Array(pixels)).setMimeType(type);
+      for (const m of doc.getRoot().listMaterials()) m.setBaseColorTexture(tex);
+      if (doc.getRoot().listMaterials().length === 0) {
+        const m = doc.createMaterial('body').setBaseColorTexture(tex);
+        for (const mesh of doc.getRoot().listMeshes()) for (const prim of mesh.listPrimitives()) prim.setMaterial(m);
+      }
+      if (ext === EXTTextureWebP) doc.createExtension(EXTTextureWebP).setRequired(true);
+      else doc.createExtension(EXTTextureAVIF).setRequired(true);
+      const packed = Buffer.from(await io.writeBinary(doc));
+      expect(packed.toString('latin1')).toContain(ext.EXTENSION_NAME);
+
+      const r = await post(`textured-${format}.glb`, packed);
+      expect(r.status, JSON.stringify(r.json)).toBe(201);
+      expect(r.json.meta.character.bones).toEqual(before.bones);
+      const stored = await call(t.app, { method: 'GET', url: `/api/assets/${r.json.id}/file` });
+      expect(stored.body.toString('latin1')).not.toContain(ext.EXTENSION_NAME);
+      const back = await io.readBinary(new Uint8Array(stored.body));
+      const types = back.getRoot().listTextures().map((x) => x.getMimeType());
+      expect(types).toContain('image/png');
+      expect(types).not.toContain(type);
+    }
+  });
+
   it('refuses a Draco file whose compressed data cannot be decoded, saying so', async () => {
     const broken = glb({
       asset: { version: '2.0' },
@@ -104,7 +143,7 @@ describe('characters', () => {
     const r = await post('broken.glb', broken);
     expect(r.status).toBe(422);
     expect(r.json.error.code).toBe('character_refused');
-    expect(r.json.error.message).toMatch(/^broken\.glb: the compressed meshes \(KHR_draco_mesh_compression\) could not be decoded/);
+    expect(r.json.error.message).toMatch(/^broken\.glb: the compressed data \(KHR_draco_mesh_compression\) could not be decoded/);
   });
 
   it('takes a mapping, loops and events from the mapping screen and checks them', async () => {
