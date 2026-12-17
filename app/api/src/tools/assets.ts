@@ -10,6 +10,7 @@ import {
   AI_ASSET_KINDS,
   assetListQuery,
   characterPatchInput,
+  CHARACTER_LIMITS,
   checkGlb,
   checkMapping,
   MB,
@@ -28,6 +29,7 @@ import { assets, characters } from '../db/schema';
 import { ApiError, badRequest, notFound } from '../errors';
 import { isId, newId } from '../ids';
 import { decompressGlb } from '../glb-decompress';
+import { fitGlb } from '../glb-fit';
 import { pictureInfo, sniffType, SNIFF_BYTES, videoInfo } from '../media';
 import { safeFileName, type ByteRange } from '../storage';
 import { parseInput } from './input';
@@ -308,8 +310,16 @@ export function assetTools(deps: ToolDeps) {
             bytes = plain.byteLength;
             await writeFile(tmp, plain);
           }
+          // over the size limit: textures made smaller first (most of a large character is its pictures)
+          const fitted = await fitGlb(glb, CHARACTER_LIMITS.bytes);
+          if (fitted) {
+            glb = fitted.bytes;
+            bytes = fitted.bytes.byteLength;
+            await writeFile(tmp, fitted.bytes);
+          }
           const check = checkGlb(glb);
           if (!check.ok) throw new ApiError(422, 'character_refused', `${fileName}: ${check.errors[0]}`, check.errors);
+          if (fitted) check.info.warnings.unshift(fitted.note);
           characterMeta = { character: check.info };
           info = { width: null, height: null, durationS: null, thumb: null };
         } else if (media === 'picture') {
