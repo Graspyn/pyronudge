@@ -83,7 +83,8 @@ export type TextureBrief = {
 };
 export type BriefOptions = { mode?: FlipbookMode | undefined; layout?: string | undefined; subject?: string | undefined };
 
-export const BAKE3D_INSTALL_HINT = '3D flipbooks need the bpy module. Install pipeline/requirements-3d.txt.';
+export const BAKE3D_INSTALL_HINT =
+  '3D flipbooks need Blender as a Python module (large, optional). Install it with npm run setup -- --with-3d, then restart the studio. Everything else works without it.';
 
 /**
  * The texture and flipbook tools (pipeline/fxpipe). Pictures go in and come out as files; the package never sees a key.
