@@ -92,7 +92,7 @@ describe.skipIf(!hasPipeline || hasBpy)('render3d over MCP without Blender', () 
       expect(jsonOf(await s.call('describe_flipbook_kinds'))).toMatchObject({ available: false });
       const r = await s.call('make_flipbook', { projectId: s.projectId, effectId: s.effectId, source: 'render3d', description: 'a rendered cloud of dust', tags: ['dust', 'cloud'] });
       expect(r.isError).toBe(true);
-      expect(textOf(r)).toContain('Install pipeline/requirements-3d.txt');
+      expect(textOf(r)).toContain('npm run setup -- --with-3d');
     } finally {
       await s.env.close();
     }

@@ -101,7 +101,7 @@ A Tick effect is built like this and nothing more: one flash (white core + colou
 Texture source:
 
 - **Procedural (forge code):** rings, discs, simple bursts, sparks, ramps. Free, always crisp.
-- **Blender flipbook:** anything volumetric that must look 3D and consistent: explosions, smoke, flames. Best quality. Needs Blender (`pip install -r pipeline/requirements-3d.txt`).
+- **Blender flipbook:** anything volumetric that must look 3D and consistent: explosions, smoke, flames. Best quality. Needs Blender as a module (`npm run setup -- --with-3d`); without it `make_flipbook` with `render3d` answers that hint, so offer the simulated flipbook instead and tell the user how to add Blender.
 - **AI flipbook (`tools/imagegen/ai_flipbook.py`):** stylised hand-drawn bursts, splashes, magic puffs when Blender is not available. Check the sheet by eye before using.
 - **Painted single sprite (fx-texture-gen):** icons and motifs: coins, stars, shards, leaves, runes.
 

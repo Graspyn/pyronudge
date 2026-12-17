@@ -169,8 +169,8 @@ each effect whose saved graph points at the asset. Deleting an effect keeps the 
 an AI asset that another effect uses is refused (409 `asset_in_use`) with the names of those effects. Assets are never
 edited in place, so sharing one is safe.
 
-3D flipbooks need the optional Blender module on the server: `pip install -r pipeline/requirements-3d.txt` into the
-Python of `PYTHON_PATH` (`app/README.md`, "3D flipbooks"). Without it `make_flipbook` with `render3d` answers the install
+3D flipbooks need the optional Blender module on the server: `npm run setup -- --with-3d` (which runs
+`pip install -r pipeline/requirements-3d.txt` into the Python of `PYTHON_PATH`) (`app/README.md`, "3D flipbooks"). Without it `make_flipbook` with `render3d` answers the install
 hint and everything else works.
 
 Read-only tools carry `readOnlyHint`, `delete_effect` carries `destructiveHint`.

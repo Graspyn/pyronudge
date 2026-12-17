@@ -76,10 +76,12 @@ run Claude Code inside the repository.
 
 On Windows use `"npm.cmd"` and a path like `C:\\Users\\you\\pyronudge`. Restart Claude Desktop.
 
-The MCP server reads the same `.env` as the app (setup wrote `GODOT_PATH` there). With the default database (PGlite)
-only one process can open it, so either let the studio's server handle MCP over HTTP (make a token in Settings > Keys,
-or set `MCP_HTTP_TOKEN` in `.env`, then `claude mcp add --transport http pyronudge http://127.0.0.1:3001/mcp --header "Authorization: Bearer <token>"`), or
-stop `npm run dev` while a stdio client runs. All tools: [docs/mcp.md](docs/mcp.md).
+The MCP server reads the same `.env` as the app (setup wrote `GODOT_PATH` there). While `npm run dev` runs,
+`npm run mcp` passes everything through to the studio's server, so the studio and your Claude work on the same data
+and the studio shows what the client does. Without a running studio it opens the data itself. You can also connect
+over HTTP directly: make a token in Settings > Keys (or set `MCP_HTTP_TOKEN` in `.env`), then
+`claude mcp add --transport http pyronudge http://127.0.0.1:3001/mcp --header "Authorization: Bearer <token>"`.
+All tools: [docs/mcp.md](docs/mcp.md).
 
 ### Option 2: your own API key
 
@@ -185,8 +187,9 @@ after a change in `engine/` or a Godot update.
 **Python tools are off.** Install Python 3.11+ and run `npm run setup` again. On Debian or Ubuntu also
 `sudo apt install python3-venv`. 3D flipbooks need `npm run setup -- --with-3d` (Blender as a module, large).
 
-**MCP: the client cannot connect, or the database is locked.** PGlite allows one process: use MCP over HTTP through the
-running studio (see Option 1), or stop `npm run dev` while a stdio client runs. In Claude Code, `/mcp` shows the
+**MCP: the client cannot connect, or the database is locked.** Start the studio (`npm run dev`) first, then the client:
+`npm run mcp` then passes through to it. The database (PGlite) allows one process, so a second stdio server started
+on its own, or two studios, cannot open it. In Claude Code, `/mcp` shows the
 server's state; `claude mcp list` checks the command.
 
 **The AI box says no AI is set up.** Connect an MCP client (Option 1) or put `ANTHROPIC_API_KEY` in `.env` and restart
