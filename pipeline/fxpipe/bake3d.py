@@ -32,7 +32,10 @@ from scipy.ndimage import gaussian_filter
 
 from .common import Array, FxPipeError, to_image
 
-INSTALL_HINT = "3D flipbooks need the bpy module. Install pipeline/requirements-3d.txt."
+INSTALL_HINT = (
+    "3D flipbooks need Blender as a Python module (large, optional). Install it with npm run setup -- --with-3d, "
+    "then restart the studio. Everything else works without it."
+)
 #: Exit code of the command when bpy is missing (2 is a bad input, as elsewhere).
 EXIT_NO_BPY = 3
 DEFAULT_TIMEOUT_S = 120.0
