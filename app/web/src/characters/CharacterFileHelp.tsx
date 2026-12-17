@@ -41,7 +41,8 @@ export function CharacterFileHelp({ open = false }: { open?: boolean }) {
           <dt>Limits</dt>
           <dd>
             Up to {L.bytes / (1024 * 1024)} MB, {n(L.triangles)} triangles, {L.bones} bones, {L.animations} animations and{' '}
-            {L.materials} materials. Textures as PNG or JPEG. Sizes in metres (a person is about 1.8 tall).
+            {L.materials} materials. Textures as PNG or JPEG; a larger file has its textures made smaller (at most 2048 px)
+            to fit. Sizes in metres (a person is about 1.8 tall).
           </dd>
         </div>
         <div>
