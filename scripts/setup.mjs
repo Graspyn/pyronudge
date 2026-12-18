@@ -6,7 +6,7 @@
 // options: --no-download   never download Godot or templates (use what is installed)
 //          --no-python     skip the Python environment
 //          --with-judge    also install the judge's CLIP runtime (pipeline/requirements-judge.txt)
-//          --with-3d       also install Blender as a module for 3D flipbooks (pipeline/requirements-3d.txt, large)
+//          --with-3d       also install Blender as a module for 3D flipbooks (pipeline/requirements-3d.txt, large; Python 3.13)
 //          --full-templates  download the whole 1.3 GB template archive (for proxies that refuse range requests)
 //          --yes           answer yes to every question
 //          --json          print the report as JSON (with --check)
@@ -120,6 +120,9 @@ else {
   report = collect({ root });
 }
 
+/** The Python version that pipeline/requirements-3d.txt (bpy) is built for. */
+const BPY_PYTHON = '3.13';
+
 // 4. Python for the texture and flipbook tools (optional)
 step(4, 'Python environment for the texture tools (optional)');
 if (flag('--no-python')) say('  skipped (--no-python)');
@@ -178,25 +181,52 @@ function setupPython() {
       return;
     }
   }
-  const files = ['pipeline/requirements.txt'];
-  if (flag('--with-judge')) files.push('pipeline/requirements-judge.txt');
-  if (flag('--with-3d')) files.push('pipeline/requirements-3d.txt');
-  say(`  installing ${files.join(', ')} ...`);
-  const r = spawnSync(venv, ['-m', 'pip', 'install', '--disable-pip-version-check', '-q', ...files.flatMap((f) => ['-r', join(root, f)])], { stdio: 'inherit' });
-  if (r.status !== 0) {
-    problems.push(`pip could not install ${files.join(', ')} (see above). The studio works without it; the texture tools stay off.`);
+  // The base tools first, on their own: an optional extra that fails must not take them down.
+  if (!pipInstall(venv, 'pipeline/requirements.txt')) {
+    problems.push('pip could not install pipeline/requirements.txt (see above). The studio works without it; the texture tools stay off.');
     return;
   }
   writeEnv('PYTHON_PATH', venv);
+  if (flag('--with-judge') && !pipInstall(venv, 'pipeline/requirements-judge.txt')) {
+    problems.push('pip could not install pipeline/requirements-judge.txt (see above). Everything else works without it.');
+  }
+  if (flag('--with-3d')) {
+    // Blender as a module (bpy) is built for exactly one Python version.
+    const v = pythonVersion([venv]);
+    if (v && !v.startsWith(`${BPY_PYTHON}.`)) {
+      problems.push(
+        `3D flipbooks: Blender as a module needs Python ${BPY_PYTHON}, and .venv has Python ${v}. ` +
+          `Install Python ${BPY_PYTHON}, delete the .venv folder and run npm run setup -- --with-3d again ` +
+          `(setup then picks python${BPY_PYTHON}). Everything else works without it.`,
+      );
+    } else if (!pipInstall(venv, 'pipeline/requirements-3d.txt')) {
+      problems.push('pip could not install pipeline/requirements-3d.txt (see above). Everything except 3D flipbooks works.');
+    }
+  }
+}
+
+/** pip install -r <file> into the environment; true when it worked. */
+function pipInstall(venv, file) {
+  say(`  installing ${file} ...`);
+  const r = spawnSync(venv, ['-m', 'pip', 'install', '--disable-pip-version-check', '-q', '-r', join(root, file)], { stdio: 'inherit' });
+  return r.status === 0;
+}
+
+/** "3.13.2" for a Python command, or null. */
+function pythonVersion(cmd) {
+  const r = spawnSync(cmd[0], [...cmd.slice(1), '-c', 'import sys; print("%d.%d.%d" % sys.version_info[:3])'], { encoding: 'utf8', windowsHide: true });
+  return r.status === 0 ? r.stdout.trim() : null;
 }
 
 /** The first Python 3.11+ on this machine: { cmd: [program, ...args], version }. */
 function findPython() {
-  const candidates = win ? [['py', '-3'], ['python'], ['python3']] : [['python3'], ['python']];
+  // With --with-3d, the Python that Blender's module is built for comes first.
+  const exact = flag('--with-3d') ? (win ? [['py', `-${BPY_PYTHON}`]] : [[`python${BPY_PYTHON}`]]) : [];
+  const candidates = [...exact, ...(win ? [['py', '-3'], ['python'], ['python3']] : [['python3'], ['python']])];
   for (const cmd of candidates) {
-    const r = spawnSync(cmd[0], [...cmd.slice(1), '-c', 'import sys; print("%d.%d.%d" % sys.version_info[:3])'], { encoding: 'utf8', windowsHide: true });
-    const m = r.status === 0 && /^(\d+)\.(\d+)\.\d+/.exec(r.stdout.trim());
-    if (m && (Number(m[1]) > 3 || (Number(m[1]) === 3 && Number(m[2]) >= 11))) return { cmd, version: r.stdout.trim() };
+    const version = pythonVersion(cmd);
+    const m = version && /^(\d+)\.(\d+)\.\d+/.exec(version);
+    if (m && (Number(m[1]) > 3 || (Number(m[1]) === 3 && Number(m[2]) >= 11))) return { cmd, version };
   }
   return null;
 }

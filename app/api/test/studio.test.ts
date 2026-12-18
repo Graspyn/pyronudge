@@ -77,6 +77,29 @@ describe('studio tabs and the open effect', () => {
     await call(t.app, { method: 'DELETE', url: '/api/studio/tabs/tab-bbbb-1' });
   });
 
+  it('a report sent before the goodbye but landing after it does not open the tab again', async () => {
+    const e = await newEffect('Late report');
+    const tab = 'tab-late-1';
+    const send = (seq: number) =>
+      call(t.app, { method: 'PUT', url: `/api/studio/tabs/${tab}`, payload: { ...e, version: 1 }, headers: { 'x-studio-tab': tab, 'x-studio-seq': String(seq) } });
+    const ids = async () => {
+      const o = (await open()).json;
+      return o.open ? [o.effect.id, ...o.otherTabs.map((x: { effectId: string }) => x.effectId)] : [];
+    };
+    await send(100);
+    expect(await ids()).toContain(e.effectId);
+    await call(t.app, { method: 'DELETE', url: `/api/studio/tabs/${tab}`, headers: { 'x-studio-seq': '102' } });
+    // the report numbered 101 left before the goodbye (102): it still gets an answer, but the tab stays closed
+    const late = await send(101);
+    expect(late.status).toBe(200);
+    expect(late.json.latest).toMatchObject({ number: 1 });
+    expect(await ids()).not.toContain(e.effectId);
+    // the same tab opening the studio again later counts
+    await send(103);
+    expect(await ids()).toContain(e.effectId);
+    await call(t.app, { method: 'DELETE', url: `/api/studio/tabs/${tab}` });
+  });
+
   it('says which tab saved the newest version: this one, another one, or the AI', async () => {
     const e = await newEffect('Spin strike');
     const tab = 'tab-cccc-1';

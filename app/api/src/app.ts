@@ -5,6 +5,7 @@ import Fastify, { type FastifyInstance, type FastifyReply, type FastifyRequest }
 import multipart from '@fastify/multipart';
 import { registerMcpHttp, tokenMatches } from '@fx/mcp/http';
 import { MAX_UPLOAD_BYTES, praiseInput, type ApiErrorBody, type EffectVersion } from '@fx/shared';
+import { STUDIO_SEQ_HEADER } from '@fx/shared/constants';
 import { currentUser, requireCaller } from './auth';
 import { createAgent, DEFAULT_AGENT_MODEL, DEFAULT_LIMIT_USD_PER_RUN, type Agent, type AgentOptions } from './agent';
 import { createJudge, type Judge, type JudgeOptions } from './judge';
@@ -308,6 +309,11 @@ export async function buildApp(opts: AppOptions): Promise<FastifyInstance> {
   await app.register(
     async (api) => {
       const user = currentUser;
+      /** A studio tab's sequence number (STUDIO_SEQ_HEADER), when it sent one. */
+      const studioSeq = (req: Req) => {
+        const n = Number(req.headers[STUDIO_SEQ_HEADER]);
+        return Number.isFinite(n) && n > 0 ? n : undefined;
+      };
 
       api.get('/health', async () => ({ ok: true }));
       // Settings > Keys (spec 95a): this computer only; keys never come back, only whether one is set
@@ -748,8 +754,8 @@ export async function buildApp(opts: AppOptions): Promise<FastifyInstance> {
 
       // what each open studio tab shows, for get_open_effect; the answer names the newest version of the open effect
       api.put('/studio/tabs/:tab', async (req: Req) =>
-        tools.reportStudioTab(await user(req), { ...(req.body as object), tabId: req.params.tab! }));
-      api.delete('/studio/tabs/:tab', async (req: Req) => tools.closeStudioTab(await user(req), { tabId: req.params.tab! }));
+        tools.reportStudioTab(await user(req), { ...(req.body as object), tabId: req.params.tab! }, studioSeq(req)));
+      api.delete('/studio/tabs/:tab', async (req: Req) => tools.closeStudioTab(await user(req), { tabId: req.params.tab! }, studioSeq(req)));
       api.get('/studio/open', async (req: Req) => tools.getOpenEffect(await user(req)));
 
       // the global library: the user's switch and terms, what they shared, withdrawing; the admin's review list

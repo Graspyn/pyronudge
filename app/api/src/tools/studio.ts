@@ -24,6 +24,8 @@ const changeKey = (s: StudioState) => JSON.stringify({ ...s, playhead: s.playing
 
 export function studioTools(deps: ToolDeps, now: () => Date = () => new Date()) {
   const { db } = deps;
+  /** Per user and tab, the sequence number of its goodbye: a report sent before it that lands later is ignored. */
+  const closedAt = new Map<string, number>();
 
   async function latestOf(effectId: string) {
     const [v] = await db
@@ -40,7 +42,7 @@ export function studioTools(deps: ToolDeps, now: () => Date = () => new Date()) 
      * A studio tab says what it shows. Called when that changes and every few seconds while the tab is open; the
      * answer names the newest saved version of the effect, so the tab sees a version the AI saved.
      */
-    async reportStudioTab(user: CurrentUser, input: { tabId: string } & Record<string, unknown>): Promise<StudioReportAnswer> {
+    async reportStudioTab(user: CurrentUser, input: { tabId: string } & Record<string, unknown>, seq?: number): Promise<StudioReportAnswer> {
       const { tabId: rawTab, ...rest } = input;
       const tabId = parseInput(studioTabId, rawTab);
       const state = parseInput(studioStateInput, rest);
@@ -51,18 +53,24 @@ export function studioTools(deps: ToolDeps, now: () => Date = () => new Date()) 
         .where(and(eq(effects.id, state.effectId), eq(effects.ownerId, user.id), eq(effects.projectId, state.projectId), isNull(effects.deletedAt)));
       if (!eff) throw notFound('Effect');
 
-      const t = now();
-      const [before] = await db
-        .select({ state: studioTabs.state })
-        .from(studioTabs)
-        .where(and(eq(studioTabs.userId, user.id), eq(studioTabs.tabId, tabId)));
-      const changed = !before || changeKey(studioStateInput.parse(before.state)) !== changeKey(state);
-      const row = { projectId: state.projectId, effectId: state.effectId, state, seenAt: t, ...(changed ? { changedAt: t } : {}) };
-      await db
-        .insert(studioTabs)
-        .values({ userId: user.id, tabId, ...row, changedAt: t })
-        .onConflictDoUpdate({ target: [studioTabs.userId, studioTabs.tabId], set: row });
-      await db.delete(studioTabs).where(and(eq(studioTabs.userId, user.id), lt(studioTabs.seenAt, new Date(t.getTime() - FORGET_MS))));
+      // a report that left before this tab's goodbye but lands after it must not mark the tab open again
+      const key = `${user.id}:${tabId}`;
+      const closed = closedAt.get(key);
+      if (seq === undefined || closed === undefined || seq > closed) {
+        closedAt.delete(key);
+        const t = now();
+        const [before] = await db
+          .select({ state: studioTabs.state })
+          .from(studioTabs)
+          .where(and(eq(studioTabs.userId, user.id), eq(studioTabs.tabId, tabId)));
+        const changed = !before || changeKey(studioStateInput.parse(before.state)) !== changeKey(state);
+        const row = { projectId: state.projectId, effectId: state.effectId, state, seenAt: t, ...(changed ? { changedAt: t } : {}) };
+        await db
+          .insert(studioTabs)
+          .values({ userId: user.id, tabId, ...row, changedAt: t })
+          .onConflictDoUpdate({ target: [studioTabs.userId, studioTabs.tabId], set: row });
+        await db.delete(studioTabs).where(and(eq(studioTabs.userId, user.id), lt(studioTabs.seenAt, new Date(t.getTime() - FORGET_MS))));
+      }
 
       const v = await latestOf(eff.id);
       return {
@@ -73,8 +81,14 @@ export function studioTools(deps: ToolDeps, now: () => Date = () => new Date()) 
     },
 
     /** The tab closed (or left the studio). */
-    async closeStudioTab(user: CurrentUser, input: { tabId: string }): Promise<{ closed: boolean }> {
+    async closeStudioTab(user: CurrentUser, input: { tabId: string }, seq?: number): Promise<{ closed: boolean }> {
       const tabId = parseInput(studioTabId, input.tabId);
+      if (seq !== undefined) {
+        const key = `${user.id}:${tabId}`;
+        closedAt.set(key, Math.max(seq, closedAt.get(key) ?? 0));
+        // tab ids are new per page load: keep the newest goodbyes only
+        if (closedAt.size > 1000) closedAt.delete(closedAt.keys().next().value!);
+      }
       const gone = await db
         .delete(studioTabs)
         .where(and(eq(studioTabs.userId, user.id), eq(studioTabs.tabId, tabId)))
