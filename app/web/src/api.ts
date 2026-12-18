@@ -57,7 +57,7 @@ import type {
   KeyTestResult,
 } from '@fx/shared';
 // from the constants file, not the package index, so the first screen does not load zod and every schema
-import { KEYS_WRITE_HEADER, STUDIO_TAB_HEADER } from '@fx/shared/constants';
+import { KEYS_WRITE_HEADER, STUDIO_SEQ_HEADER, STUDIO_TAB_HEADER } from '@fx/shared/constants';
 
 /**
  * This page's tab id, sent with every request: a version saved from here is this tab's own, one saved elsewhere shows
@@ -68,6 +68,10 @@ export const STUDIO_TAB: string = (() => {
   if (c && typeof c.randomUUID === 'function') return c.randomUUID();
   return `tab-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}`;
 })();
+
+/** The next number for STUDIO_SEQ_HEADER: the clock, but always more than the last one. */
+let studioSeq = 0;
+const nextStudioSeq = () => String((studioSeq = Math.max(Date.now(), studioSeq + 1)));
 
 /** A hero exemplar in the gallery (GET /api/exemplars). */
 export type ExemplarItem = {
@@ -262,10 +266,14 @@ export const api = {
   effect: (id: string) => request<Effect>(`/effects/${id}`),
   /** What this tab shows, for get_open_effect; the answer names the newest saved version of the effect. */
   reportStudio: (tab: string, state: StudioStateInput) =>
-    request<StudioReportAnswer>(`/studio/tabs/${tab}`, { method: 'PUT', body: json(state) }),
+    request<StudioReportAnswer>(`/studio/tabs/${tab}`, { method: 'PUT', body: json(state), headers: { [STUDIO_SEQ_HEADER]: nextStudioSeq() } }),
   /** The tab closes: keepalive, so it still goes out while the page unloads. */
   closeStudio: (tab: string) => {
-    void fetch(`/api/studio/tabs/${tab}`, { method: 'DELETE', keepalive: true, headers: { [STUDIO_TAB_HEADER]: tab } }).catch(() => undefined);
+    void fetch(`/api/studio/tabs/${tab}`, {
+      method: 'DELETE',
+      keepalive: true,
+      headers: { [STUDIO_TAB_HEADER]: tab, [STUDIO_SEQ_HEADER]: nextStudioSeq() },
+    }).catch(() => undefined);
   },
   latestVersion: (effectId: string) => request<EffectVersion>(`/effects/${effectId}/versions/latest`),
   versions: (effectId: string) =>
