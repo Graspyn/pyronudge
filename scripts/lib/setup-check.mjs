@@ -305,7 +305,7 @@ export function collect({ root, platform = process.platform, env = process.env, 
     const py = tool(pythons, ['-c', 'import numpy, PIL, scipy, cv2; print("python " + __import__("sys").version.split()[0])'], run);
     checks.push({ id: 'python', title: 'Python pipeline', ok: Boolean(py), required: false, detail: py ? `${py.version} (${py.name})` : 'Python with pipeline/requirements.txt not found: no texture and flipbook tools. Run npm run setup.' });
     const bpy = py ? run(py.name, ['-c', 'import bpy; print("bpy " + bpy.app.version_string)']) : null;
-    checks.push({ id: 'bpy', title: 'bpy (3D flipbooks)', ok: Boolean(bpy), required: false, detail: bpy ? bpy.trim() : 'not installed: no 3D flipbooks (pip install -r pipeline/requirements-3d.txt)' });
+    checks.push({ id: 'bpy', title: 'bpy (3D flipbooks)', ok: Boolean(bpy), required: false, detail: bpy ? bpy.trim() : 'not installed: no 3D flipbooks (npm run setup -- --with-3d, needs Python 3.13)' });
   }
 
   const ready = checks.filter((c) => c.required).every((c) => c.ok);

@@ -185,7 +185,7 @@ Godot 4.7.2 and its export templates yourself, set `GODOT_PATH` in `.env` and ru
 after a change in `engine/` or a Godot update.
 
 **Python tools are off.** Install Python 3.11+ and run `npm run setup` again. On Debian or Ubuntu also
-`sudo apt install python3-venv`. 3D flipbooks need `npm run setup -- --with-3d` (Blender as a module, large).
+`sudo apt install python3-venv`. 3D flipbooks need `npm run setup -- --with-3d` (Blender as a module, large; it needs Python 3.13 exactly, so with another Python install 3.13, delete `.venv` and run it again).
 
 **MCP: the client cannot connect, or the database is locked.** Start the studio (`npm run dev`) first, then the client:
 `npm run mcp` then passes through to it. The database (PGlite) allows one process, so a second stdio server started
